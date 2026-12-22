@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제아코 부자만들기 도구 모음 | 무료 재테크·세금 계산기</title>
+<meta name="description" content="세금과 절세, 배당금 계산을 누구나 쉽게 해볼 수 있도록 만든 무료 생활·재테크 계산 도구 모음입니다. 미국주식 배당·세금 계산기와 준비 중인 도구, 블로그 글을 한곳에서 안내합니다.">
+<meta name="keywords" content="재테크 계산기, 세금 계산기, 미국주식 배당 세금 계산기, 금융소득종합과세, 목표 월배당, 절세, 제아코 부자만들기">
+<meta name="author" content="제아코 부자만들기">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="제아코 부자만들기 도구 모음">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jeako1504-lgtm.github.io/">
+<link rel="canonical" href="https://jeako1504-lgtm.github.io/" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318059730534516" crossorigin="anonymous"></script>
+<meta property="og:title" content="제아코 부자만들기 도구 모음 | 무료 재테크·세금 계산기">
+<meta property="og:description" content="미국주식 배당·세금 계산기 등 돈 계산을 쉽게 해보는 무료 도구 모음. 로그인·개인정보 입력 없이 모바일과 PC에서 바로 사용하세요.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="제아코 부자만들기 도구 모음 | 무료 재테크·세금 계산기">
+<meta name="twitter:description" content="미국주식 배당·세금 계산기 등 돈 계산을 쉽게 해보는 무료 도구 모음.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M14 44l10-12 8 7 14-18' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='21' r='4' fill='%23fbbf24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "제아코 부자만들기 도구 모음",
+      "url": "https://jeako1504-lgtm.github.io/",
+      "inLanguage": "ko-KR",
+      "description": "세금과 절세, 배당금 계산을 누구나 쉽게 해볼 수 있도록 만든 무료 생활·재테크 계산 도구 모음."
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "제아코 부자만들기 도구 모음",
+      "url": "https://jeako1504-lgtm.github.io/",
+      "inLanguage": "ko-KR",
+      "hasPart": [
+        {
+          "@type": "WebApplication",
+          "name": "미국주식 배당·세금 계산기",
+          "url": "https://jeako1504-lgtm.github.io/us-dividend-calculator/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "All",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f2f5fb;
+    --surface:#ffffff;
+    --surface-2:#f7f9fd;
+    --ink:#0e1b33;
+    --ink-2:#33415c;
+    --muted:#64748b;
+    --line:#dfe6f1;
+    --line-2:#eef2f8;
+    --brand:#1d4ed8;
+    --brand-dark:#173ea8;
+    --brand-soft:#e8efff;
+    --teal:#0f766e;
+    --teal-bright:#0d9488;
+    --teal-soft:#e6f7f4;
+    --amber:#b45309;
+    --amber-soft:#fff6e5;
+    --radius:20px;
+    --shadow:0 12px 32px rgba(16,38,96,.08), 0 2px 6px rgba(16,38,96,.04);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 380px at 50% -120px, #dbe8ff 0%, rgba(219,232,255,0) 100%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  h1,h2,h3,h4{line-height:1.3; margin:0; letter-spacing:-.03em}
+  p{margin:0}
+  a{color:var(--brand); text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible, summary:focus-visible{outline:3px solid #93b4ff; outline-offset:3px; border-radius:8px}
+  ul{margin:0; padding:0; list-style:none}
+
+  .wrap{width:min(1080px, 100% - 32px); margin-inline:auto}
+
+  /* ---------- Header ---------- */
+  .site-head{background:rgba(255,255,255,.82); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); position:sticky; top:0; z-index:20}
+  .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .brand{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#2563eb,#1e3a8a); display:grid; place-items:center; flex:none; box-shadow:0 4px 10px rgba(29,78,216,.28)}
+  .brand-mark svg{width:20px; height:20px}
+  .brand-text{display:flex; flex-direction:column; line-height:1.2}
+  .brand-text strong{font-size:15px; letter-spacing:-.02em}
+  .brand-text small{font-size:11px; color:var(--muted); letter-spacing:0}
+  .head-nav{display:flex; align-items:center; gap:4px; flex-wrap:wrap}
+  .head-nav a{padding:7px 11px; border-radius:999px; font-size:13px; font-weight:700; color:var(--ink-2)}
+  .head-nav a:hover{background:var(--brand-soft); color:var(--brand-dark); text-decoration:none}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:44px 4px 26px}
+  .eyebrow{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:800; letter-spacing:.02em; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff; padding:5px 12px; border-radius:999px}
+  .hero h1{font-size:clamp(30px, 5.4vw, 46px); font-weight:800; letter-spacing:-.04em; margin-top:14px}
+  .hero h1 em{font-style:normal; color:var(--brand)}
+  .lead{margin-top:14px; max-width:760px; font-size:clamp(15px, 1.7vw, 17px); color:var(--ink-2)}
+  .lead strong{color:var(--ink); font-weight:700}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+  .chips li{font-size:12.5px; font-weight:700; color:var(--ink-2); background:var(--surface); border:1px solid var(--line); padding:6px 12px; border-radius:999px; box-shadow:0 2px 6px rgba(16,38,96,.04)}
+
+  /* ---------- Sections ---------- */
+  section{scroll-margin-top:76px}
+  .sec-head{margin:26px 4px 14px}
+  .sec-head h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .sec-head p{margin-top:6px; color:var(--muted); font-size:14.5px}
+
+  /* ---------- Tool card ---------- */
+  .tool-card{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:28px 28px 26px; overflow:hidden}
+  .tool-card::before{content:""; position:absolute; inset:0 0 auto 0; height:5px; background:linear-gradient(90deg, #2563eb, #0d9488)}
+  .tool-top{display:flex; flex-wrap:wrap; gap:8px}
+  .tag{display:inline-flex; align-items:center; font-size:11.5px; font-weight:800; padding:4px 10px; border-radius:999px; letter-spacing:.01em}
+  .tag-live{color:#fff; background:var(--brand)}
+  .tag-free{color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .tag-soon{color:var(--amber); background:var(--amber-soft); border:1px solid #f4dcb4}
+  .tag-blog{color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .tool-card h3{font-size:clamp(22px, 3vw, 29px); font-weight:800; letter-spacing:-.035em; margin-top:12px}
+  .tool-desc{margin-top:10px; max-width:800px; color:var(--ink-2); font-size:15.5px}
+  .tool-desc strong{color:var(--ink)}
+  .feat{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px; margin-top:20px}
+  .feat li{background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; padding:13px 15px; font-size:14.5px; font-weight:700; color:var(--ink); display:flex; flex-direction:column; gap:2px}
+  .feat li::before{content:"✓"; color:var(--teal-bright); font-weight:900; margin-right:4px}
+  .feat small{font-size:12.5px; font-weight:500; color:var(--muted); padding-left:17px}
+  .cta{display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-top:22px; background:var(--brand); color:#fff !important; font-weight:800; font-size:15.5px; padding:13px 22px; border-radius:14px; box-shadow:0 8px 20px rgba(29,78,216,.24); transition:transform .15s ease, background .15s ease; text-decoration:none}
+  .cta:hover{background:var(--brand-dark); transform:translateY(-1px); text-decoration:none}
+  .cta span{font-size:18px; line-height:1}
+  .cta-ghost{background:var(--surface); color:var(--brand-dark) !important; border:1px solid #cfdcff; box-shadow:none; margin-top:0; white-space:nowrap}
+  .cta-ghost:hover{background:var(--brand-soft)}
+
+  /* ---------- Upcoming ---------- */
+  .up-grid{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px}
+  .up-card{background:var(--surface); border:1px dashed #cdd8e8; border-radius:18px; padding:20px 20px 18px; display:flex; flex-direction:column; gap:8px}
+  .up-card h3{font-size:17px; font-weight:800; letter-spacing:-.02em; margin-top:2px}
+  .up-card p{font-size:13.5px; color:var(--ink-2); flex:1}
+  .up-card small{font-size:12px; font-weight:700; color:var(--muted)}
+
+  /* ---------- Blog ---------- */
+  .blog-card{margin-top:34px; display:flex; align-items:center; justify-content:space-between; gap:18px; background:linear-gradient(135deg, #e9f7f4 0%, #eef4ff 100%); border:1px solid #cfe5e1; border-radius:var(--radius); padding:24px 26px}
+  .blog-card h2{font-size:clamp(19px, 2.4vw, 23px); font-weight:800; letter-spacing:-.03em; margin-top:10px}
+  .blog-card p{margin-top:8px; max-width:640px; font-size:14.5px; color:var(--ink-2)}
+
+  /* ---------- Info cards ---------- */
+  .info-grid{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px; margin-top:14px}
+  .info-card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:22px 24px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .info-card.wide{grid-column:1 / -1}
+  .info-card h2{font-size:18px; font-weight:800; letter-spacing:-.025em; display:flex; align-items:center; gap:8px}
+  .info-card h2 .ico{width:26px; height:26px; border-radius:8px; background:var(--brand-soft); color:var(--brand-dark); display:grid; place-items:center; font-size:13px; flex:none}
+  .info-card p{margin-top:9px; font-size:14.5px; color:var(--ink-2)}
+  .info-card p + p{margin-top:8px}
+  .info-card .dot{margin-top:10px; display:flex; flex-direction:column; gap:7px}
+  .info-card .dot li{position:relative; padding-left:15px; font-size:14px; color:var(--ink-2)}
+  .info-card .dot li::before{content:""; position:absolute; left:2px; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--teal-bright)}
+  .info-card .dot li strong{color:var(--ink)}
+  .info-card .note{margin-top:10px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:12px; padding:11px 13px; font-size:13px; color:var(--muted)}
+  .info-card a{text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Footer ---------- */
+  .site-foot{margin-top:44px; padding:26px 0 34px; border-top:1px solid var(--line); background:rgba(255,255,255,.6)}
+  .foot-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; font-size:13px; color:var(--muted)}
+  .foot-links{display:flex; flex-wrap:wrap; gap:14px}
+  .foot-links a{color:var(--ink-2); font-weight:600; font-size:13px}
+
+  @media (max-width: 760px){
+    .hero{padding:30px 2px 18px}
+    .head-nav a{padding:6px 8px; font-size:12.5px}
+    .tool-card{padding:22px 18px 20px}
+    .feat{grid-template-columns:1fr}
+    .up-grid{grid-template-columns:1fr}
+    .blog-card{flex-direction:column; align-items:flex-start; padding:20px 18px}
+    .info-grid{grid-template-columns:1fr}
+    .info-card{padding:19px 18px}
+    .cta{width:100%}
+    .cta-ghost{width:auto}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .cta{transition:none}
+    .cta:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="제아코 부자만들기 도구 모음 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 3.5L20 6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="6" r="2" fill="#fbbf24"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>제아코 부자만들기</strong>
+        <small>도구 모음</small>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="바로가기">
+      <a href="#tools">도구</a>
+      <a href="#upcoming">준비 중</a>
+      <a href="#guide">이용 안내</a>
+      <a href="#about">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <span class="eyebrow">무료 생활·재테크 계산 도구</span>
+    <h1 id="hero-title">제아코 부자만들기 <em>도구 모음</em></h1>
+    <p class="lead">세금과 절세, 배당금처럼 헷갈리는 돈 계산을 누구나 쉽게 해볼 수 있도록 만든 <strong>무료 계산 도구 모음</strong>입니다. 로그인이나 개인정보 입력 없이, 모바일과 PC 브라우저에서 바로 사용하세요.</p>
+    <ul class="chips">
+      <li>무료 · 회원가입 없음</li>
+      <li>2026년 12월 기준 세법 반영</li>
+      <li>입력값은 브라우저에서만 계산</li>
+      <li>모바일·PC 반응형</li>
+    </ul>
+  </section>
+
+  <section id="tools" aria-labelledby="tools-title">
+    <div class="sec-head">
+      <h2 id="tools-title">지금 바로 쓸 수 있는 도구</h2>
+      <p>지금 공개된 계산기입니다. 버튼을 누르면 바로 계산 화면으로 이동합니다.</p>
+    </div>
+
+    <article class="tool-card">
+      <div class="tool-top">
+        <span class="tag tag-live">사용 가능</span>
+        <span class="tag tag-free">무료</span>
+      </div>
+      <h3>미국주식 배당·세금 계산기</h3>
+      <p class="tool-desc">미국주식·미국 ETF 배당금에서 떼이는 <strong>미국 원천징수 15%</strong>를 반영해 세후 실수령 배당금을 계산하고, <strong>금융소득종합과세 2,000만 원</strong> 기준에 해당하는지도 함께 확인할 수 있습니다. 받고 싶은 <strong>목표 월배당</strong>에 필요한 투자 원금을 역산하는 기능도 들어 있습니다.</p>
+      <ul class="feat">
+        <li>세후 배당금 계산<small>월·분기·반기·연 배당 주기별 세후 실수령액</small></li>
+        <li>미국 원천징수 15% 반영<small>한미 조세조약 제한세율 기준</small></li>
+        <li>금융소득종합과세 2,000만 원 체크<small>다른 금융소득을 합산해 기준 초과 여부 안내</small></li>
+        <li>목표 월배당 역산<small>원하는 세후 월배당에 필요한 투자금 계산</small></li>
+      </ul>
+      <a class="cta" href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">미국주식 배당·세금 계산기 열기 <span aria-hidden="true">→</span></a>
+    </article>
+  </section>
+
+  <section id="upcoming" aria-labelledby="upcoming-title">
+    <div class="sec-head">
+      <h2 id="upcoming-title">준비 중인 도구</h2>
+      <p>아래 도구들은 아직 공개 전입니다. 완성되면 이 페이지에서 바로 연결해 드릴게요.</p>
+    </div>
+    <div class="up-grid">
+      <article class="up-card">
+        <span class="tag tag-soon">준비 중</span>
+        <h3>연말정산 체크 도구</h3>
+        <p>환급금 예상과 놓치기 쉬운 공제 항목을 한 번에 점검할 수 있는 연말정산 체크 도구를 준비하고 있습니다.</p>
+        <small>공개 예정</small>
+      </article>
+      <article class="up-card">
+        <span class="tag tag-soon">준비 중</span>
+        <h3>금융·절세 계산기</h3>
+        <p>예금·적금 이자 세금, ISA·연금저축 등 절세 계좌 비교처럼 자주 궁금한 금융 계산을 준비하고 있습니다.</p>
+        <small>공개 예정</small>
+      </article>
+      <article class="up-card">
+        <span class="tag tag-soon">준비 중</span>
+        <h3>생활 계산 도구</h3>
+        <p>일상에서 자주 쓰는 비율·단위·금액 계산 도구도 하나씩 추가할 예정입니다.</p>
+        <small>공개 예정</small>
+      </article>
+    </div>
+  </section>
+
+  <section class="blog-card" id="blog" aria-labelledby="blog-title">
+    <div>
+      <span class="tag tag-blog">블로그</span>
+      <h2 id="blog-title">제아코 부자만들기 티스토리 블로그</h2>
+      <p>계산기 뒤에 숨은 세법·절세·경제·생활정보 이야기를 알기 쉽게 풀어 씁니다. 계산하다 궁금한 점이 생기면 블로그 글을 함께 읽어 보세요.</p>
+    </div>
+    <a class="cta cta-ghost" href="https://jeako.tistory.com/" target="_blank" rel="noopener">블로그 방문하기 <span aria-hidden="true">→</span></a>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="sec-head">
+      <h2 id="about-title">사이트 소개</h2>
+    </div>
+    <div class="info-grid">
+      <article class="info-card wide">
+        <h2><span class="ico" aria-hidden="true">₩</span>제아코 부자만들기 도구 모음은?</h2>
+        <p>제아코 부자만들기 도구 모음은 일상에서 자주 만나는 돈 계산을 누구나 쉽게 해볼 수 있도록 만든 무료 도구 사이트입니다. 첫 도구로 미국주식 배당금의 세금과 목표 월배당 역산을 다루는 <strong>미국주식 배당·세금 계산기</strong>를 공개했습니다.</p>
+        <p>앞으로 연말정산 점검, 금융·절세 계산처럼 실제 생활에 도움이 되는 도구를 꾸준히 추가할 예정입니다. 모든 도구는 별도 설치나 회원가입 없이 웹 브라우저에서 바로 사용할 수 있고, 계산 결과는 참고용으로만 제공합니다.</p>
+      </article>
+
+      <article class="info-card" id="guide">
+        <h2><span class="ico" aria-hidden="true">i</span>이용 안내</h2>
+        <ul class="dot">
+          <li><strong>회원가입·로그인이 필요 없습니다.</strong> 누구나 무료로 바로 사용할 수 있습니다.</li>
+          <li><strong>입력한 값은 저장되지 않습니다.</strong> 계산기에 입력한 금액·비율 등은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</li>
+          <li><strong>결과는 참고용입니다.</strong> 실제 세금·환율·금융 상품 조건에 따라 금액이 달라질 수 있습니다.</li>
+          <li><strong>외부 링크 안내.</strong> 블로그 등 외부 페이지는 새 창에서 열립니다.</li>
+          <li><strong>사용 환경.</strong> 최신 Chrome, Edge, Safari, Firefox와 모바일 브라우저에서 사용할 수 있습니다.</li>
+        </ul>
+      </article>
+
+      <article class="info-card" id="privacy">
+        <h2><span class="ico" aria-hidden="true">✓</span>개인정보 처리방침 요약</h2>
+        <ul class="dot">
+          <li>본 사이트는 회원가입 절차가 없으며, 이름·이메일·전화번호 등 <strong>개인정보를 직접 수집하거나 저장하지 않습니다.</strong></li>
+          <li>계산기에 입력한 금액·비율 등은 <strong>브라우저에서만 처리</strong>되며 서버로 전송되지 않습니다.</li>
+          <li>본 사이트에 연결된 외부 서비스(Google AdSense 등)는 <strong>쿠키를 사용해</strong> 이용자의 관심에 맞는 광고를 표시할 수 있습니다. 이 과정에서 Google 등 제3자 제공업체가 쿠키를 사용할 수 있습니다.</li>
+          <li>광고 쿠키는 <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google 광고 설정</a>에서 관리하거나 해제할 수 있고, 브라우저 설정에서 쿠키를 차단할 수도 있습니다.</li>
+        </ul>
+        <p class="note">이 요약은 사이트 운영 방식을 알기 쉽게 설명한 것으로, 자세한 내용은 관련 법령과 각 외부 서비스의 개인정보 처리방침을 함께 확인해 주세요.</p>
+      </article>
+
+      <article class="info-card wide" id="disclaimer">
+        <h2><span class="ico" aria-hidden="true">!</span>면책 문구</h2>
+        <p>본 사이트의 계산기와 모든 정보는 일반적인 정보 제공을 목적으로 하며, <strong>투자 권유나 법률·세무·회계 자문이 아닙니다.</strong> 세법·조세조약·금융 상품 조건은 변경될 수 있고, 실제 세금과 수익은 개인의 소득·지출·금융기관 처리 기준에 따라 달라질 수 있습니다.</p>
+        <p>중요한 재무 결정을 내리기 전에는 국세청, 금융회사, 세무·회계 전문가 등 공신력 있는 기관을 통해 최신 기준을 확인해 주세요. 본 사이트의 정보 이용으로 발생한 손해에 대해 운영자는 책임을 지지 않습니다.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span>© 2026 제아코 부자만들기 · 제아코 부자만들기 도구 모음</span>
+    <span class="foot-links">
+      <a href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">배당·세금 계산기</a>
+      <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">제아코 부자만들기 블로그</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
