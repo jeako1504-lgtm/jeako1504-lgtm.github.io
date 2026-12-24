@@ -954,6 +954,7 @@
   var RATES = [0.06, 0.15, 0.24, 0.35, 0.38, 0.40, 0.42, 0.45];
   var CHILD_LABEL = ['없음', '1명', '2명 이상'];
   var BUCKETS = ['credit', 'check', 'culture', 'trad', 'transit'];
+  var DISPLAY_ORDER = ['credit', 'check', 'trad', 'transit', 'culture'];
 
   // 프리셋 (단위: 만 원) — 프리셋 3(7,500만)은 총급여 7,000만 원 초과라 문화체육 구분 없음
   var PRESETS = [
@@ -1182,8 +1183,8 @@
     // 사용분별 표
     var rows = '';
     var LABELS = { credit: '신용카드', check: '체크카드·현금영수증', trad: '전통시장', transit: '대중교통', culture: '문화체육' };
-    for (var i = 0; i < BUCKETS.length; i++) {
-      var k = BUCKETS[i];
+    for (var i = 0; i < DISPLAY_ORDER.length; i++) {
+      var k = DISPLAY_ORDER[i];
       var p = r.parts[k];
       var zeroCls = p.ded <= 0 ? ' zero-col' : '';
       rows += '<tr id="' + k + '-row"' + (k === 'culture' && !r.le70 ? ' class="is-hidden"' : '') + '>' +
@@ -1251,7 +1252,7 @@
 
     if (!r.le70) {
       var overNote = st.culture > 0 ? ' 입력한 문화체육 ' + fmtMan(st.culture) + '은 계산에 반영되지 않았습니다(신용카드·체크카드 입력에 합산해 주세요).' : '';
-      alerts += alertBox('info', '총급여 7,000만 원 초과 기준 적용', '기본한도 250만 원, 추가한도 200만 원이 적용되고 문화체육 30% 구분이 없습니다.' + overNote);
+      alerts += alertBox('info', '총급여 7,000만 원 초과 기준 적용', '기본한도는 250만 원(자녀 1명 275만 원 · 2명 이상 300만 원), 추가한도는 200만 원이 적용되고, 문화체육 30% 구분이 없습니다.' + overNote);
     }
 
     $('alerts').innerHTML = alerts;
