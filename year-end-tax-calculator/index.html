@@ -414,7 +414,9 @@
     .grid-2{grid-template-columns:1fr}
     .stat-grid{gap:8px}
     .stat{padding:11px 12px}
-    .scroll-hint{display:block}
+    .calc-table{min-width:0}
+    .calc-table th, .calc-table td{padding:9px 7px}
+    .calc-table .col-mid{display:none}
     .faq-a{padding-left:16px}
     .guide{padding:18px 16px}
     .calculator{padding:16px 14px}
@@ -674,9 +676,9 @@
             <tr>
               <th scope="col">구분</th>
               <th scope="col">사용액</th>
-              <th scope="col">문턱 차감</th>
-              <th scope="col">공제 대상액</th>
-              <th scope="col">공제율</th>
+              <th scope="col" class="col-mid">문턱 차감</th>
+              <th scope="col" class="col-mid">공제 대상액</th>
+              <th scope="col" class="col-mid">공제율</th>
               <th scope="col">공제액</th>
             </tr>
           </thead>
@@ -1190,9 +1192,9 @@
       rows += '<tr id="' + k + '-row"' + (k === 'culture' && !r.le70 ? ' class="is-hidden"' : '') + '>' +
         '<th scope="row">' + LABELS[k] + '</th>' +
         '<td>' + fmtWon(p.amount) + '</td>' +
-        '<td>' + fmtWon(p.below) + '</td>' +
-        '<td>' + fmtWon(p.dedBase) + '</td>' +
-        '<td>' + Math.round(p.rate * 100) + '%</td>' +
+        '<td class="col-mid">' + fmtWon(p.below) + '</td>' +
+        '<td class="col-mid">' + fmtWon(p.dedBase) + '</td>' +
+        '<td class="col-mid">' + Math.round(p.rate * 100) + '%</td>' +
         '<td class="ded-col' + zeroCls + '">' + fmtWon(p.ded) + '</td>' +
         '</tr>';
     }
