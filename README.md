@@ -3,7 +3,7 @@
 생활·재테크 계산 도구를 한곳에 모아 둔 무료 도구 사이트입니다.
 
 - 사이트: https://jeako1504-lgtm.github.io/
-- 대표 도구: [미국주식 배당·세금 계산기](https://jeako1504-lgtm.github.io/us-dividend-calculator/)
+- 대표 도구: [미국주식 배당·세금 계산기](https://jeako1504-lgtm.github.io/us-dividend-calculator/), [연말정산 신용카드 소득공제 계산기](https://jeako1504-lgtm.github.io/year-end-tax-calculator/)
 - 블로그: https://jeako.tistory.com/
 
 ## 구성
@@ -13,7 +13,9 @@
 | `index.html` | 도구 모음 홈 (단일 파일, 외부 CDN은 AdSense 스크립트만 사용) |
 | `ads.txt` | Google AdSense 게시자 인증 파일 |
 | `robots.txt` | 검색엔진 크롤링 허용 및 사이트맵 위치 안내 |
-| `sitemap.xml` | 홈·미국주식 배당·세금 계산기 주소 목록 |
+| `sitemap.xml` | 홈·미국주식 배당·세금 계산기·연말정산 신용카드 소득공제 계산기 주소 목록 |
+| `year-end-tax-calculator/index.html` | 연말정산 신용카드 소득공제 계산기 (단일 HTML, 2026년 귀속 기준) |
+| `google4ca083a74bf60cd1.html` | Google Search Console 소유권 확인 파일 |
 
 ## 안내
 
