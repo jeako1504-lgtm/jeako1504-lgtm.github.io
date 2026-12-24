@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이용 가이드 · 자주 묻는 질문 | 제아코 부자만들기 도구 모음</title>
+<meta name="description" content="미국주식 배당·세금 계산기와 연말정산 신용카드 소득공제 계산기의 사용법, 2026년 기준 핵심 공식과 계산 예시, 자주 묻는 질문 8개를 한곳에 정리한 이용 가이드입니다.">
+<meta name="keywords" content="계산기 사용법, 미국주식 배당 세금 계산기 사용법, 연말정산 신용카드 소득공제 계산기 사용법, 배당 원천징수 15%, 금융소득종합과세 2000만원, 25% 문턱, 신용카드 공제율, 자주 묻는 질문, 제아코 부자만들기">
+<meta name="author" content="제아코 부자만들기">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="제아코 부자만들기 도구 모음">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jeako1504-lgtm.github.io/guide/">
+<link rel="canonical" href="https://jeako1504-lgtm.github.io/guide/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318059730534516" crossorigin="anonymous"></script>
+<meta property="og:title" content="이용 가이드 · 자주 묻는 질문 | 제아코 부자만들기 도구 모음">
+<meta property="og:description" content="두 계산기의 사용법, 2026년 기준 핵심 공식과 계산 예시, 자주 묻는 질문 8개를 정리한 이용 가이드.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="이용 가이드 · 자주 묻는 질문 | 제아코 부자만들기 도구 모음">
+<meta name="twitter:description" content="미국주식 배당·세금 계산기와 연말정산 신용카드 소득공제 계산기의 사용법·공식·예시·FAQ 모음.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M14 44l10-12 8 7 14-18' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='21' r='4' fill='%23fbbf24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://jeako1504-lgtm.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "이용 가이드", "item": "https://jeako1504-lgtm.github.io/guide/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "계산기에 입력한 금액은 어디에 저장되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "저장되지 않습니다. 입력한 금액·비율·총급여 등은 서버로 전송되지 않고 이용자의 브라우저 안에서만 계산에 사용됩니다. 회원가입이나 로그인 절차도 없고, 페이지를 닫으면 입력값은 그대로 사라집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "미국 배당금 세금은 결국 몇 퍼센트 떼나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "일반 계좌 기준으로 미국에서 한미 조세조약 제한세율 15%를 먼저 원천징수하고, 한국 배당소득세율(소득세 14% + 지방소득세 1.4%)과 외국납부세액공제를 비교하므로 국내 추가 원천징수는 보통 없습니다. 다만 예금 이자 등 다른 금융소득을 합쳐 연 2,000만 원을 넘으면 초과분이 다른 종합소득과 합산되는 금융소득종합과세 대상이 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "금융소득종합과세 2,000만 원은 세후 금액인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 세전 금액을 원화로 환산해 예금 이자, 국내 주식·ETF 배당, 미국 주식·ETF 배당을 모두 합한 금액으로 판단하며 부부 합산이 아닌 개인별 기준입니다. 2,000만 원 이하는 14%(지방소득세 포함 15.4%) 분리과세로 종결되고, 초과분은 다른 종합소득과 합산돼 6~45%(지방소득세 포함 6.6~49.5%) 누진세율이 적용될 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "신용카드 소득공제 25% 문턱은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "신용카드·체크카드·현금영수증 등 사용액 합계가 총급여액의 25%를 넘으면 그 초과분에만 공제율을 곱합니다. 세법상 문턱은 공제율이 낮은 신용카드 사용분부터 차감하므로, 같은 금액을 써도 언제 어떤 수단으로 썼는지에 따라 공제액이 달라집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "신용카드와 체크카드, 어떤 비율로 쓰는 게 유리한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "총급여의 25% 문턱까지는 신용카드로 써도 공제액이 0원인 구간이라 카드 혜택을 챙기기에 좋습니다. 문턱을 넘는 지출은 공제율이 두 배인 체크카드·현금영수증(30%)으로 쓰고, 전통시장·대중교통(40%)을 추가한도까지 채우는 것이 유리합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "자녀가 있으면 소득공제 한도가 얼마나 늘어나나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 사용분부터 기본공제 대상 자녀등이 있으면 기본한도가 늘어납니다. 총급여 7,000만 원 이하는 자녀 1명 350만 원, 2명 이상 400만 원이고, 7,000만 원 초과는 자녀 1명 275만 원, 2명 이상 300만 원입니다. 자녀가 없을 때는 각각 300만 원, 250만 원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "대중교통 40% 공제는 2027년부터 없어지나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년에 사용한 대중교통비(2027년 초 연말정산)는 지금처럼 40% 공제되고 추가한도도 현행(총급여 7,000만 원 이하 300만 원, 초과 200만 원)이 적용됩니다. 2027년 1월 1일 이후 사용분부터 대중교통 별도 40% 공제가 폐지되어 결제수단별 공제율(신용카드 15%, 체크카드·현금영수증 30%)로 계산되고, 추가공제 한도는 연 200만 원(7,000만 원 초과 100만 원)으로 줄어듭니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과가 실제 세금이나 회사 연말정산 결과와 다른 이유는 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "계산기는 입력한 값을 공제대상 사용액으로 가정하고 대표 구조만 계산하는 참고용 시뮬레이션입니다. 실제로는 환율·배당 지급 시점, W-8BEN 제출 여부, 공제 제외 항목(국외 사용·세금·보험료·수업료 등), 과세표준에 따른 실제 한계세율, 세액공제·감면 등에 따라 달라집니다. 국세청 안내와 회사 연말정산 결과를 함께 확인하세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f2f5fb;
+    --surface:#ffffff;
+    --surface-2:#f7f9fd;
+    --ink:#0e1b33;
+    --ink-2:#33415c;
+    --muted:#64748b;
+    --line:#dfe6f1;
+    --line-2:#eef2f8;
+    --brand:#1d4ed8;
+    --brand-dark:#173ea8;
+    --brand-soft:#e8efff;
+    --teal:#0f766e;
+    --teal-bright:#0d9488;
+    --teal-soft:#e6f7f4;
+    --amber:#b45309;
+    --amber-soft:#fff6e5;
+    --radius:20px;
+    --shadow:0 12px 32px rgba(16,38,96,.08), 0 2px 6px rgba(16,38,96,.04);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 380px at 50% -120px, #dbe8ff 0%, rgba(219,232,255,0) 100%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  h1,h2,h3,h4{line-height:1.3; margin:0; letter-spacing:-.03em}
+  p{margin:0}
+  a{color:var(--brand); text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible, summary:focus-visible{outline:3px solid #93b4ff; outline-offset:3px; border-radius:8px}
+  ul{margin:0; padding:0; list-style:none}
+
+  .wrap{width:min(1080px, 100% - 32px); margin-inline:auto}
+
+  /* ---------- Header ---------- */
+  .site-head{background:rgba(255,255,255,.82); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); position:sticky; top:0; z-index:20}
+  .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px; flex-wrap:wrap; padding:6px 0}
+  .brand{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#2563eb,#1e3a8a); display:grid; place-items:center; flex:none; box-shadow:0 4px 10px rgba(29,78,216,.28)}
+  .brand-mark svg{width:20px; height:20px}
+  .brand-text{display:flex; flex-direction:column; line-height:1.2}
+  .brand-text strong{font-size:15px; letter-spacing:-.02em}
+  .brand-text small{font-size:11px; color:var(--muted); letter-spacing:0}
+  .head-nav{display:flex; align-items:center; gap:4px; flex-wrap:wrap}
+  .head-nav a{padding:7px 11px; border-radius:999px; font-size:13px; font-weight:700; color:var(--ink-2)}
+  .head-nav a:hover{background:var(--brand-soft); color:var(--brand-dark); text-decoration:none}
+  .head-nav a[aria-current="page"]{background:var(--brand-soft); color:var(--brand-dark)}
+
+  /* ---------- Page hero ---------- */
+  .page-hero{padding:30px 4px 8px}
+  .crumbs{display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12.5px; color:var(--muted); margin-bottom:12px}
+  .crumbs a{color:var(--ink-2); font-weight:600}
+  .crumbs span[aria-hidden="true"]{color:#a5b3c9}
+  .eyebrow{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:800; letter-spacing:.02em; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff; padding:5px 12px; border-radius:999px}
+  .page-hero h1{font-size:clamp(28px, 5vw, 40px); font-weight:800; letter-spacing:-.04em; margin-top:12px}
+  .page-hero h1 em{font-style:normal; color:var(--brand)}
+  .lead{margin-top:12px; max-width:800px; font-size:clamp(15px, 1.7vw, 17px); color:var(--ink-2)}
+  .lead strong{color:var(--ink); font-weight:700}
+
+  /* ---------- TOC ---------- */
+  .toc{margin-top:20px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:16px 20px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .toc strong{display:block; font-size:12.5px; color:var(--muted); letter-spacing:.02em; margin-bottom:8px}
+  .toc ul{display:flex; flex-wrap:wrap; gap:6px 8px}
+  .toc a{display:inline-block; font-size:13px; font-weight:700; color:var(--brand-dark); background:var(--brand-soft); border-radius:999px; padding:5px 11px}
+  .toc a:hover{text-decoration:none; background:#d9e5ff}
+
+  /* ---------- Doc card ---------- */
+  .doc{margin-top:16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:30px 32px}
+  .doc h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .doc h3{font-size:clamp(18px, 2.1vw, 20.5px); font-weight:800; letter-spacing:-.025em; margin-top:30px; padding-top:22px; border-top:1px solid var(--line-2); display:flex; align-items:flex-start; gap:9px; scroll-margin-top:84px}
+  .doc h3 .no{flex:none; width:26px; height:26px; border-radius:8px; background:var(--brand-soft); color:var(--brand-dark); display:grid; place-items:center; font-size:13px; font-weight:800; margin-top:1px}
+  .doc h4{font-size:16px; font-weight:800; margin-top:20px; color:var(--ink)}
+  .doc p{margin-top:10px; color:var(--ink-2); font-size:15px}
+  .doc p strong, .doc li strong{color:var(--ink)}
+  .doc a.inline{text-decoration:underline; text-underline-offset:2px; font-weight:700}
+  .doc ul.dot{margin-top:12px; display:flex; flex-direction:column; gap:7px}
+  .doc ul.dot li{position:relative; padding-left:16px; color:var(--ink-2); font-size:14.5px}
+  .doc ul.dot li::before{content:""; position:absolute; left:2px; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--teal-bright)}
+  .doc ol.steps{margin:14px 0 0; padding:0; list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:10px}
+  .doc ol.steps li{counter-increment:s; position:relative; padding:13px 15px 13px 48px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; font-size:14.5px; color:var(--ink-2)}
+  .doc ol.steps li::before{content:counter(s); position:absolute; left:14px; top:13px; width:23px; height:23px; border-radius:50%; background:var(--brand); color:#fff; font-size:12px; font-weight:800; display:grid; place-items:center}
+  .doc ol.steps li b{color:var(--ink)}
+
+  /* ---------- Formula ---------- */
+  .formula{margin-top:12px; background:var(--brand-soft); border:1px solid #cfdcff; border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:8px}
+  .formula code{display:block; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; font-size:13.5px; line-height:1.55; color:var(--brand-dark); font-weight:700; white-space:normal; word-break:break-word}
+
+  /* ---------- Tables ---------- */
+  .info-table-wrap{margin-top:12px; border:1px solid var(--line); border-radius:14px; overflow-x:auto; -webkit-overflow-scrolling:touch; background:#fff}
+  .info-table{width:100%; border-collapse:collapse; font-size:14px; min-width:520px}
+  .info-table th, .info-table td{padding:11px 13px; border-bottom:1px solid var(--line-2); text-align:left; vertical-align:top}
+  .info-table thead th{background:var(--surface-2); font-size:12.5px; color:var(--ink-2); font-weight:800; white-space:nowrap}
+  .info-table tbody tr:last-child td{border-bottom:0}
+  .info-table .num{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .info-table .good{color:var(--teal); font-weight:700}
+  .info-table .bad{color:#b91c1c; font-weight:700}
+  .info-table td a{font-weight:700; text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Callout ---------- */
+  .callout{margin-top:14px; background:#f3f7ff; border-left:4px solid var(--brand); border-radius:0 12px 12px 0; padding:12px 14px; font-size:14px; color:var(--ink-2); line-height:1.7}
+  .callout.warn{background:#fff8ec; border-left-color:#d97706}
+  .callout b{color:var(--ink)}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin-top:14px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff}
+  .faq details + details{border-top:1px solid var(--line-2)}
+  .faq details summary{list-style:none; cursor:pointer; display:flex; align-items:flex-start; gap:10px; padding:14px 16px; font-size:14.5px; font-weight:800; color:var(--ink); line-height:1.5; transition:background .15s}
+  .faq details summary::-webkit-details-marker{display:none}
+  .faq details summary:hover{background:#f6f9ff}
+  .faq details summary .qmark{flex:none; color:var(--brand); font-weight:800}
+  .faq details summary .arrow{margin-left:auto; flex:none; width:18px; height:18px; margin-top:2px; transition:transform .2s ease; color:var(--muted)}
+  .faq details[open] summary .arrow{transform:rotate(180deg)}
+  .faq-a{padding:0 16px 15px 38px; color:var(--ink-2); font-size:14px; line-height:1.7}
+  .faq-a strong{color:var(--ink)}
+
+  /* ---------- Link cards ---------- */
+  .cards-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin-top:14px}
+  .link-card{display:flex; flex-direction:column; gap:5px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:16px 18px; color:var(--ink); transition:border-color .15s ease, transform .15s ease}
+  .link-card:hover{text-decoration:none; border-color:#b9ccff; transform:translateY(-1px)}
+  .link-card .tag{align-self:flex-start; display:inline-flex; font-size:11px; font-weight:800; padding:3px 9px; border-radius:999px; color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .link-card .tag.blue{color:var(--brand-dark); background:var(--brand-soft); border-color:#cfdcff}
+  .link-card strong{font-size:15.5px; letter-spacing:-.02em; line-height:1.4}
+  .link-card small{font-size:12.5px; color:var(--muted); line-height:1.55}
+
+  /* ---------- Sources / Disclaimer ---------- */
+  .sources{margin-top:16px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; padding:14px 16px; font-size:12.5px; color:var(--muted); line-height:1.75}
+  .sources a{text-decoration:underline; text-underline-offset:2px}
+  .disclaimer{margin-top:12px; background:#fffaf0; border:1px solid #f4e3c2; border-radius:14px; padding:14px 16px; font-size:12.5px; color:#7c5a1c; line-height:1.7}
+
+  /* ---------- Footer ---------- */
+  .site-foot{margin-top:40px; padding:24px 0 34px; border-top:1px solid var(--line); background:rgba(255,255,255,.6)}
+  .foot-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 20px; font-size:12.5px; color:var(--muted)}
+  .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px}
+  .foot-links a{color:var(--ink-2); font-weight:600; font-size:12.5px}
+
+  @media (max-width: 760px){
+    .page-hero{padding:22px 2px 6px}
+    .head-nav a{padding:6px 8px; font-size:12.5px}
+    .doc{padding:22px 18px}
+    .cards-grid{grid-template-columns:1fr}
+    .doc h3{padding-top:18px; margin-top:24px}
+    .faq-a{padding-left:16px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .link-card{transition:none}
+    .link-card:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="제아코 부자만들기 도구 모음 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 3.5L20 6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="6" r="2" fill="#fbbf24"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>제아코 부자만들기</strong>
+        <small>도구 모음</small>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="사이트 바로가기">
+      <a href="/">홈</a>
+      <a href="/guide/" aria-current="page">이용 가이드</a>
+      <a href="/about/">사이트 소개</a>
+      <a href="/privacy/">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="page-hero">
+    <nav class="crumbs" aria-label="현재 위치">
+      <a href="/">홈</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">이용 가이드</span>
+    </nav>
+    <span class="eyebrow">이용 가이드 · FAQ</span>
+    <h1>이용 가이드 · <em>자주 묻는 질문</em></h1>
+    <p class="lead">두 계산기가 <strong>어떤 값을 입력받아 어떤 순서로 계산하는지</strong>, 2026년 기준 세법에 맞춘 핵심 공식과 실제 숫자 예시로 정리했습니다. 처음 써 보는 분은 위에서부터, 궁금한 점만 찾아볼 때는 아래 목차를 눌러 바로 이동하세요.</p>
+  </section>
+
+  <nav class="toc" aria-label="목차">
+    <strong>목차</strong>
+    <ul>
+      <li><a href="#compare">두 도구 한눈에 비교</a></li>
+      <li><a href="#us-howto">배당 계산기 사용법</a></li>
+      <li><a href="#us-formula">배당 핵심 공식·예시</a></li>
+      <li><a href="#tax-howto">연말정산 계산기 사용법</a></li>
+      <li><a href="#tax-formula">연말정산 핵심 공식·예시</a></li>
+      <li><a href="#tips">이용 팁·주의사항</a></li>
+      <li><a href="#faq">자주 묻는 질문</a></li>
+      <li><a href="#related">관련 글·도구</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================ 비교 ============================ -->
+  <article class="doc" id="compare">
+    <h2>두 도구 한눈에 비교</h2>
+    <p>두 계산기는 모두 <strong>로그인·회원가입 없이 무료로</strong> 쓸 수 있고, 입력한 값은 서버가 아닌 브라우저 안에서만 계산됩니다. 계산 목적과 입력하는 값이 다르므로 아래 표로 먼저 확인해 보세요.</p>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>도구</th><th>무엇을 계산하나요</th><th>입력하는 값</th><th>적용 기준</th><th>바로가기</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>미국주식 배당·세금 계산기</strong></td>
+            <td>세후 실수령 배당금(월·분기·반기·연), 목표 월배당에 필요한 투자 원금 역산, 금융소득종합과세 2,000만 원 기준 확인</td>
+            <td>투자금(또는 주가×수량), 연 배당률, 배당 주기, 환율(원/달러), 다른 금융소득</td>
+            <td>한·미 조세조약 원천징수 15%, 소득세법 금융소득 2,000만 원 기준</td>
+            <td><a href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">열기 →</a></td>
+          </tr>
+          <tr>
+            <td><strong>연말정산 신용카드 소득공제 계산기</strong></td>
+            <td>예상 소득공제·절세액, 최대 한도까지 남은 금액, 25% 문턱과 공제액 기여도</td>
+            <td>총급여, 결제수단별 사용액(신용·체크·전통시장·대중교통·문화체육), 자녀 수, 적용 한계세율</td>
+            <td>조세특례제한법 제126조의2, 2026년 사용분(2027년 초 연말정산)</td>
+            <td><a href="https://jeako1504-lgtm.github.io/year-end-tax-calculator/">열기 →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <b>공통 원칙</b> · 두 계산기 모두 2026년 12월 기준 세법을 반영한 <b>참고용 시뮬레이션</b>입니다. 실제 세액은 소득·지출 내역, 환율, 금융회사 처리 기준에 따라 달라질 수 있습니다.
+    </div>
+  </article>
+
+  <!-- ============================ 배당 사용법 ============================ -->
+  <article class="doc" id="us-howto">
+    <h2>미국주식 배당·세금 계산기 사용법</h2>
+    <p><a class="inline" href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">미국주식 배당·세금 계산기</a>는 두 가지 탭으로 나뉩니다. <strong>① 세후 배당금 계산</strong>은 지금 가진 투자금으로 받을 배당을, <strong>② 목표 월배당 역산</strong>은 원하는 월배당을 받는 데 필요한 투자금을 구합니다.</p>
+    <ol class="steps">
+      <li><b>연 배당률(%)을 입력합니다.</b> SCHD(3.5%)·VOO(1.2%)·QQQ(0.6%)·JEPI(7.5%)·O(5.5%) 프리셋은 계산을 돕기 위한 <b>예시 배당률</b>입니다. 실제 배당률과 분배금은 매일 달라지므로 보유 종목의 최신 배당률로 바꿔 입력하세요.</li>
+      <li><b>배당 주기를 고릅니다.</b> 월배당(연 12회)·분기배당(연 4회)·반기배당(연 2회)·연배당(연 1회) 중 실제 지급 횟수를 선택합니다. 1회 지급액과 월별 그래프가 이에 맞춰 바뀝니다.</li>
+      <li><b>환율(원/1달러)을 입력합니다.</b> 기본값 1,350원은 예시이며 직접 수정할 수 있습니다. 실제 적용 환율은 매매·배당 지급 시점에 따라 달라집니다.</li>
+      <li><b>투자 금액을 입력합니다.</b> '투자금으로 계산'에서는 보유금액(달러)을, '주가 × 수량으로 계산'에서는 1주당 주가($)와 보유 수량(주)을 입력합니다.</li>
+      <li><b>다른 금융소득을 입력해 2,000만 원 기준을 확인합니다.</b> 연간 예금 이자·국내 배당 등 이미 받고 있는 금융소득을 더해, 금융소득종합과세 기준(연 2,000만 원) 초과 여부를 게이지로 보여 드립니다.</li>
+      <li><b>목표 월배당 역산 탭으로 전환합니다.</b> 원하는 세후 월배당(10만·30만·50만·100만·200만 원 프리셋 또는 직접 입력)을 넣으면, 필요한 세전 배당과 <b>투자 원금</b>을 거꾸로 계산해 드립니다.</li>
+    </ol>
+  </article>
+
+  <!-- ============================ 배당 공식 ============================ -->
+  <article class="doc" id="us-formula">
+    <h2>미국 배당 핵심 공식과 계산 예시</h2>
+    <p>계산기가 내부에서 쓰는 공식은 단순합니다. 배당금은 <strong>미국에서 먼저 15%를 떼고</strong>, 한국 세율과 비교해 차액만 정산하는 구조입니다.</p>
+
+    <h3><span class="no">1</span>계산 공식</h3>
+    <div class="formula">
+      <code>세전 연 배당금 = 투자 원금 × 연 배당률</code>
+      <code>미국 원천징수세 = 세전 연 배당금 × 15%</code>
+      <code>세후 연 배당금 = 세전 연 배당금 × (1 − 0.15) = 세전 × 0.85</code>
+      <code>1회 지급 세후 = 세후 연 배당금 ÷ 배당 횟수 (월 12 · 분기 4 · 반기 2 · 연 1)</code>
+      <code>월 평균 세후 = 세후 연 배당금 ÷ 12</code>
+      <code>목표 월배당 역산 : 필요 세전 연 배당 = 목표 세후 월배당 × 12 ÷ 0.85</code>
+      <code>필요 투자 원금 = 필요 세전 연 배당 ÷ 연 배당률</code>
+    </div>
+
+    <h3><span class="no">2</span>세금 15%는 어떻게 정산되나요?</h3>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>구분</th><th>세율</th><th>배당금 100만 원일 때</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>미국 원천징수 (한·미 조세조약 제12조)</td><td class="good">15%</td><td>15만 원 (미국에서 먼저 차감)</td></tr>
+          <tr><td>한국 배당소득세율</td><td>소득세 14% + 지방소득세 1.4% = 15.4%</td><td>14만 원(국세) 기준에서 미국에 낸 세금을 외국납부세액공제</td></tr>
+          <tr><td>국내 추가 원천징수</td><td>보통 0%</td><td>미국에서 낸 15%가 국내 기준 14%보다 커서 추가로 뗄 세금이 없음</td></tr>
+          <tr><td>실제 계좌 입금액</td><td>—</td><td><strong>85만 원</strong> (15만 원 원천징수)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>정리하면 연간 금융소득이 <strong>2,000만 원 이하</strong>라면 미국에서 뗀 <strong>15%로 세금 정산이 끝난다</strong>고 보면 됩니다. 다만 <strong>W-8BEN(외국인 납세자 신고서)</strong>이 증권사에 제출·유지되지 않으면 미국 기본세율 30%가 떼일 수 있으니, 증권사 앱에서 제출 상태를 확인해 두세요.</p>
+
+    <h3><span class="no">3</span>예시 ① 투자금 1만 달러로 세후 배당 얼마 받나</h3>
+    <p>미국 ETF에 <strong>1만 달러</strong>, 연 배당률 <strong>3.5%</strong>, 환율 <strong>1,350원</strong>을 가정합니다.</p>
+    <ul class="dot">
+      <li><strong>세전 연 배당</strong> : $10,000 × 3.5% = <strong>$350.00</strong> → 472,500원</li>
+      <li><strong>미국 원천징수 15%</strong> : $350.00 × 15% = <strong>$52.50</strong> → 70,875원</li>
+      <li><strong>세후 연 실수령</strong> : $350.00 − $52.50 = <strong>$297.50</strong> → <strong>401,625원</strong></li>
+      <li><strong>분기배당(연 4회) 1회 지급</strong> : 401,625원 ÷ 4 = 약 <strong>100,406원</strong></li>
+      <li><strong>월 평균 환산</strong> : 401,625원 ÷ 12 = 약 <strong>33,469원</strong></li>
+    </ul>
+
+    <h3><span class="no">4</span>예시 ② 목표 월배당 50만 원에 필요한 투자금</h3>
+    <p>세후 월 50만 원을 받고 싶다면 연 세후 600만 원이 필요하고, 이를 15% 원천징수 전으로 되돌립니다.</p>
+    <ul class="dot">
+      <li><strong>필요 세전 연 배당</strong> : 6,000,000원 ÷ 0.85 = 약 <strong>7,058,824원</strong></li>
+      <li><strong>배당률 3.5% 기준</strong> : 7,058,824원 ÷ 3.5% = 약 <strong>2억 168만 원</strong> (약 14만 9,393달러)</li>
+      <li><strong>배당률 3% 기준</strong> : 약 2억 3,529만 원</li>
+      <li><strong>배당률 4% 기준</strong> : 약 1억 7,647만 원</li>
+      <li><strong>배당률 5% 기준</strong> : 약 1억 4,118만 원</li>
+    </ul>
+    <p>같은 월배당이라도 배당률이 1%p 달라지면 필요한 원금이 수천만 원씩 차이 납니다. 계산기의 '목표 월배당 역산' 탭에서 배당률과 목표 금액을 바꿔 보며 감을 잡아 보세요.</p>
+
+    <h3><span class="no">5</span>금융소득종합과세 2,000만 원 기준</h3>
+    <p>이자소득과 배당소득의 합계가 연 <strong>2,000만 원을 초과</strong>하면 <strong>금융소득종합과세</strong> 대상이 됩니다. 2,000만 원까지는 14%(지방소득세 포함 15.4%)로 분리과세되고, <strong>초과분</strong>은 근로·사업·연금소득 등 다른 종합소득과 합산해 <strong>6~45%(지방소득세 포함 6.6~49.5%)</strong> 누진세율로 계산됩니다.</p>
+    <div class="callout warn">
+      <b>기준은 "세후"가 아니라 "세전" 금액입니다.</b> 미국에서 15%를 떼기 전 배당금을 원화로 환산해 예금 이자·국내 주식 배당·미국 주식 배당을 <b>모두 합친 개인별 금액</b>(부부 합산 아님)으로 판단합니다.
+    </div>
+    <ul class="dot">
+      <li><strong>배당수익률별 문턱</strong> : 2,000만 원에 닿는 포트폴리오는 배당률 3%면 약 6억 7천만 원, 4%면 약 5억 원, 5%면 약 4억 원어치입니다. 예금 이자가 있으면 그만큼 문턱은 더 낮아집니다.</li>
+      <li><strong>신고 일정</strong> : 배당을 받은 다음 해 5월 1~31일에 종합소득세 확정신고를 합니다(2026년에 받은 배당은 2027년 5월).</li>
+      <li><strong>외국납부세액공제</strong> : 미국에 미리 낸 15%는 산출세액의 공제한도 안에서 차감되고, 한도를 넘는 금액은 10년간 이월해 공제받을 수 있습니다.</li>
+      <li><strong>건강보험료</strong> : 금융소득이 2,000만 원을 넘으면 직장가입자 보수 외 소득으로 건강보험료가 추가 부과되거나 피부양자 자격에 영향을 줄 수 있습니다.</li>
+      <li><strong>해외 증권사 계좌</strong> : 해외 증권사에서 직접 받은 국외 배당은 금액과 무관하게 다음 해 5월 종합소득세 확정신고 대상입니다.</li>
+      <li><strong>양도차익과 구분</strong> : 주식을 팔아서 생긴 해외주식 양도차익은 연 250만 원 공제 후 22%(양도세 20% + 지방세 2%)로 분리과세하며, 금융소득종합과세 합산 대상에서 빠집니다.</li>
+    </ul>
+  </article>
+
+  <!-- ============================ 연말정산 사용법 ============================ -->
+  <article class="doc" id="tax-howto">
+    <h2>연말정산 신용카드 소득공제 계산기 사용법</h2>
+    <p><a class="inline" href="https://jeako1504-lgtm.github.io/year-end-tax-calculator/">연말정산 신용카드 소득공제 계산기</a>는 <strong>2026년 1~12월에 사용한 금액</strong>(2027년 1~2월 연말정산) 기준입니다. 값을 바꾸면 결과가 바로 다시 계산됩니다.</p>
+    <ol class="steps">
+      <li><b>총급여를 입력합니다.</b> 근로소득 연간 총급여액(비과세 소득 제외)을 원 단위로 넣습니다. 총급여의 25%가 소득공제 문턱이 됩니다.</li>
+      <li><b>자녀 수를 고릅니다.</b> 기본공제 대상 자녀등이 없으면 '없음', 1명이면 '1명', 2명 이상이면 '2명 이상'을 선택합니다. 자녀 수에 따라 기본한도가 늘어납니다.</li>
+      <li><b>적용 세율(과세표준 한계세율)을 선택합니다.</b> 6·15·24·35·38·40·42·45% 중 본인에게 해당하는 구간을 고릅니다. 정확한 세율을 모르면 <b>15%</b>로 두고 봐도 괜찮습니다.</li>
+      <li><b>2026년 1~12월 사용액을 입력합니다.</b> 신용카드, 체크카드·직불카드·현금영수증, 전통시장, 대중교통, 문화체육(도서·공연·영화·박물관·미술관·체육시설) 사용액을 나눠 넣습니다. 카드사 앱의 결제 총액이 아니라 <b>공제대상 금액</b> 기준이 정확합니다.</li>
+      <li><b>결과를 확인합니다.</b> 예상 소득공제, 예상 절세액(한계세율 기준과 지방소득세 10% 포함 참고 금액), 최대 한도까지 남은 금액, 25% 문턱과 결제수단별 공제액 기여도 막대를 보여 드립니다.</li>
+    </ol>
+  </article>
+
+  <!-- ============================ 연말정산 공식 ============================ -->
+  <article class="doc" id="tax-formula">
+    <h2>연말정산 신용카드 소득공제 핵심 공식과 계산 예시</h2>
+    <p>카드로 쓴 돈이 전부 소득공제가 되는 것은 아닙니다. <strong>① 총급여의 25% 문턱을 넘는 부분</strong>에만, <strong>② 결제수단·사용처별 공제율</strong>을 곱하고, <strong>③ 마지막에 한도</strong>가 걸립니다.</p>
+
+    <h3><span class="no">1</span>계산 공식</h3>
+    <div class="formula">
+      <code>최저사용금액(문턱) = 총급여 × 25%</code>
+      <code>문턱 차감 순서 = 신용카드 → 체크·현금 → 문화체육 → 전통시장 → 대중교통</code>
+      <code>공제 대상액 = max(0, 사용액 − 문턱)  (수단별로 차감)</code>
+      <code>공제액(한도 전) = Σ (수단별 공제 대상액 × 공제율)</code>
+      <code>예상 소득공제 = min(공제액, 기본한도) + min(기본한도 초과분, 추가공제대상 공제액, 추가한도)</code>
+      <code>예상 절세액 = 예상 소득공제 × 한계세율  (지방소득세 10% 포함 시 × 1.1)</code>
+    </div>
+    <p>문턱은 공제율이 낮은 <strong>신용카드 사용분부터</strong> 차감합니다(조세특례제한법 제126조의2 제2항 제6호). 그래서 같은 금액을 써도 <strong>어떤 수단으로, 문턱을 넘긴 뒤에 썼는지</strong>가 공제액을 크게 바꿉니다.</p>
+
+    <h3><span class="no">2</span>공제율과 한도 (2026년 사용분 기준)</h3>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>사용분</th><th>공제율</th><th>적용 조건</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>신용카드</td><td class="good">15%</td><td>국내 사용분</td></tr>
+          <tr><td>체크카드·직불카드·선불카드·현금영수증</td><td class="good">30%</td><td>국내 사용분</td></tr>
+          <tr><td>전통시장</td><td class="good">40%</td><td>결제수단과 관계없이 적용</td></tr>
+          <tr><td>대중교통</td><td class="good">40%</td><td>버스·지하철·철도 등, 2026년 사용분까지</td></tr>
+          <tr><td>문화체육 (도서·신문·공연·박물관·미술관·영화·체육시설)</td><td class="good">30%</td><td>총급여 7,000만 원 이하자만</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>총급여</th><th>자녀등</th><th class="num">기본한도</th><th class="num">추가한도</th><th class="num">최대 공제</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>7,000만 원 이하</td><td>없음</td><td class="num">300만 원</td><td class="num">300만 원</td><td class="num">600만 원</td></tr>
+          <tr><td>7,000만 원 이하</td><td>1명</td><td class="num">350만 원</td><td class="num">300만 원</td><td class="num">650만 원</td></tr>
+          <tr><td>7,000만 원 이하</td><td>2명 이상</td><td class="num">400만 원</td><td class="num">300만 원</td><td class="num">700만 원</td></tr>
+          <tr><td>7,000만 원 초과</td><td>없음</td><td class="num">250만 원</td><td class="num">200만 원</td><td class="num">450만 원</td></tr>
+          <tr><td>7,000만 원 초과</td><td>1명</td><td class="num">275만 원</td><td class="num">200만 원</td><td class="num">475만 원</td></tr>
+          <tr><td>7,000만 원 초과</td><td>2명 이상</td><td class="num">300만 원</td><td class="num">200만 원</td><td class="num">500만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>추가 공제가 붙는 방식</strong>은 다음과 같습니다. 한도 적용 전 공제액 중 기본한도까지 먼저 공제하고, 공제액이 기본한도를 넘으면 <strong>① 기본한도 초과금액 ② 전통시장·대중교통(총급여 7,000만 원 이하면 문화체육 포함) 공제액 ③ 추가한도</strong> 중 가장 작은 금액을 더 공제합니다. 그래서 추가한도는 전통시장·대중교통 사용이 있어야 채워집니다.</p>
+
+    <h3><span class="no">3</span>예시 ① 총급여 5,000만 원 · 자녀 없음</h3>
+    <p>신용카드 1,250만 · 체크카드 900만 · 전통시장 70만 · 대중교통 60만 · 문화체육 20만 원을 썼다고 가정합니다.</p>
+    <ul class="dot">
+      <li><strong>문턱</strong> : 5,000만 × 25% = <strong>1,250만 원</strong> → 신용카드 1,250만 원이 전액 문턱에 차감되어 공제 0원</li>
+      <li><strong>체크카드</strong> : 900만 × 30% = 270만 원</li>
+      <li><strong>전통시장</strong> : 70만 × 40% = 28만 원</li>
+      <li><strong>대중교통</strong> : 60만 × 40% = 24만 원</li>
+      <li><strong>문화체육</strong> : 20만 × 30% = 6만 원</li>
+      <li><strong>한도 전 공제액</strong> : 270 + 28 + 24 + 6 = <strong>328만 원</strong></li>
+      <li><strong>한도 적용</strong> : 기본한도 300만 원 + 추가한도 min(초과분 28만, 추가공제대상 58만, 추가한도 300만) = 28만 원 → 예상 소득공제 <strong>328만 원</strong></li>
+      <li><strong>예상 절세액</strong> : 328만 × 15% = <strong>49만 2,000원</strong> (지방소득세 포함 참고 약 54만 1,200원)</li>
+    </ul>
+
+    <h3><span class="no">4</span>예시 ② 총급여 7,500만 원 · 자녀 1명 · 한계세율 24%</h3>
+    <p>신용카드 2,000만 · 체크카드 800만 · 전통시장 100만 · 대중교통 80만 원을 썼다고 가정합니다.</p>
+    <ul class="dot">
+      <li><strong>문턱</strong> : 7,500만 × 25% = <strong>1,875만 원</strong> → 신용카드 2,000만 중 1,875만 원이 문턱 차감, 남은 <strong>125만 원</strong>만 공제 대상</li>
+      <li><strong>신용카드</strong> : 125만 × 15% = 18만 7,500원</li>
+      <li><strong>체크카드</strong> : 800만 × 30% = 240만 원</li>
+      <li><strong>전통시장</strong> : 100만 × 40% = 40만 원</li>
+      <li><strong>대중교통</strong> : 80만 × 40% = 32만 원</li>
+      <li><strong>한도 전 공제액</strong> : 18만 7,500 + 240 + 40 + 32 = <strong>330만 7,500원</strong></li>
+      <li><strong>한도 적용</strong> : 기본한도 275만 원(자녀 1명 가산) + 추가한도 min(초과분 55만 7,500, 추가공제대상 72만, 추가한도 200만) = 55만 7,500원 → 예상 소득공제 <strong>330만 7,500원</strong></li>
+      <li><strong>예상 절세액</strong> : 330만 7,500원 × 24% = <strong>79만 3,800원</strong></li>
+    </ul>
+    <p>여기서 문턱을 넘는 신용카드 <strong>125만 원을 체크카드로 옮기면</strong> 예상 소득공제가 약 <strong>16만 2,500원</strong> 늘어납니다. 체크카드 공제액이 늘어난 만큼 추가공제가 '추가공제대상 72만 원' 상한에 걸리기 때문인데, 계산기에서 수치를 바꿔 직접 확인해 볼 수 있습니다.</p>
+
+    <h3><span class="no">5</span>같은 돈, 결제수단만 바꿨을 때 (총급여 5,000만 원)</h3>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>전략</th><th>총급여 5,000만 원 기준 예시</th><th class="num">공제액</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>① 모두 신용카드</td><td>신용카드 2,500만 원 → (2,500 − 1,250) × 15%</td><td class="num">187만 5,000원</td></tr>
+          <tr><td>② 문턱까지 신용 + 나머지 체크카드</td><td>신용카드 1,250만 원 + 체크카드 1,250만 원 → 1,250 × 30% = 375만 원, 기본한도 300만 원 적용</td><td class="num good">300만 원</td></tr>
+          <tr><td>③ 체크카드 일부를 전통시장으로</td><td>신용카드 1,250만 원 + 체크카드 1,120만 원 + 전통시장 130만 원 → 체크 336만 + 전통시장 52만 = 388만 원 → 기본 300만 + 추가 52만</td><td class="num good">352만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <b>결제수단을 바꾸는 순서</b> · ① 문턱(총급여 25%)까지는 신용카드로 써도 공제액이 0원인 구간이라 카드 혜택·포인트를 챙기기 좋습니다. ② 문턱을 넘는 지출은 공제율이 두 배인 체크카드·현금영수증(30%)으로 씁니다. ③ 전통시장·대중교통(40%)을 추가한도까지 채웁니다.
+    </div>
+  </article>
+
+  <!-- ============================ 팁 ============================ -->
+  <article class="doc" id="tips">
+    <h2>이용 팁과 주의사항</h2>
+
+    <h3><span class="no">1</span>공제에서 빠지는 항목</h3>
+    <p>카드사 앱의 결제 총액에는 공제 대상이 아닌 지출이 섞여 있습니다. 공제 대상 사용액은 카드사가 발급하는 <strong>「신용카드 등 사용금액 확인서」</strong>나 연말정산 간소화 자료의 공제대상 금액으로 확인하세요.</p>
+    <ul class="dot">
+      <li><strong>국외 사용금액, 면세점 구입비</strong></li>
+      <li><strong>세금·공과금</strong> : 국세·지방세, 전기·수도·가스·통신·인터넷 요금, 아파트 관리비, 도로통행료, TV 시청료</li>
+      <li><strong>보험료</strong> : 국민건강보험료, 고용보험료, 연금보험료 및 각종 보험료·공제료</li>
+      <li><strong>교육비</strong> : 학교·어린이집 수업료 등 공납금, 평생교육시설 교육비, 직업능력개발훈련 수강료</li>
+      <li><strong>자동차</strong> : 신차 등 취득세·등록면허세가 부과되는 차량 구입비(중고차는 구입금액의 10%만 포함)</li>
+      <li><strong>기타</strong> : 상품권·기프티콘 구입비, 리스료·자동차 대여료, 사업 관련 비용, 대출이자·금융 수수료, 가상자산 거래 수수료, 세액공제를 받은 월세액, 카드 결제 기부금</li>
+    </ul>
+    <p>반대로 <strong>의료비</strong>, 취학 전 아동의 <strong>학원비·체육시설 수강료</strong>, 교복 구입비 등은 신용카드 소득공제와 세액공제를 중복으로 받을 수 있습니다.</p>
+
+    <h3><span class="no">2</span>2027년 사용분부터 달라지는 점</h3>
+    <p>2026년 12월 22일 공포된 조세특례제한법 개정(법률 제22152호, 2027년 1월 1일 시행)으로 아래 내용이 바뀝니다. <strong>2026년에 사용한 금액에는 종전 규정이 그대로 적용</strong>됩니다.</p>
+    <div class="info-table-wrap">
+      <table class="info-table">
+        <thead>
+          <tr><th>항목</th><th>2026년 사용분(이번 정산)</th><th>2027년 사용분(2028년 초 정산)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>대중교통</td><td class="good">별도 40%</td><td class="bad">별도 40% 폐지 → 신용 15%, 체크·현금 30%</td></tr>
+          <tr><td>문화체육 30%</td><td>총급여 7,000만 원 이하만</td><td>총급여 요건 없이 적용</td></tr>
+          <tr><td>추가공제 한도</td><td>7,000만 원 이하 300만 / 초과 200만 원</td><td>7,000만 원 이하 200만 / 초과 100만 원</td></tr>
+          <tr><td>문턱·공제율·기본한도·자녀 가산</td><td>25% · 15/30/40/30% · 300/250만 원</td><td>변경 없음</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3><span class="no">3</span>계산 결과를 읽는 법</h3>
+    <ul class="dot">
+      <li><strong>공제 받으려고 소비를 늘리지 마세요.</strong> 신용카드 소득공제는 1만 원을 더 써도 최대 4,000원(40%)을 소득에서 빼 주는 정도이고, 실제 절세 효과는 한계세율에 따라 1만 원당 240~1,800원 수준입니다. 원래 쓸 돈의 결제수단만 바꾸는 것이 핵심입니다.</li>
+      <li><strong>절세액은 예상치입니다.</strong> 소득공제가 근로소득금액에서 빠지는 만큼 한계세율을 곱해 계산하며, 실제 결정세액은 과세표준·세액공제·감면·지방소득세에 따라 달라집니다.</li>
+      <li><strong>입력값은 저장되지 않습니다.</strong> 두 계산기의 입력값은 서버로 전송되지 않고 브라우저 안에서만 처리됩니다. 자세한 내용은 <a class="inline" href="/privacy/">개인정보처리방침</a>에서 확인하세요.</li>
+    </ul>
+  </article>
+
+  <!-- ============================ FAQ ============================ -->
+  <article class="doc" id="faq">
+    <h2>자주 묻는 질문 (FAQ)</h2>
+    <div class="faq">
+      <details open>
+        <summary><span class="qmark">Q1.</span> 계산기에 입력한 금액은 어디에 저장되나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a"><strong>저장되지 않습니다.</strong> 입력한 금액·비율·총급여 등은 서버로 전송되지 않고 이용자의 브라우저 안에서만 계산에 사용됩니다. 회원가입이나 로그인 절차도 없고, 페이지를 닫으면 입력값은 그대로 사라집니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q2.</span> 미국 배당금 세금은 결국 몇 퍼센트 떼나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a">일반 계좌 기준으로 미국에서 한·미 조세조약 제한세율 <strong>15%</strong>를 먼저 원천징수하고, 한국 배당소득세율(소득세 14% + 지방소득세 1.4%)과 외국납부세액공제를 비교하므로 <strong>국내 추가 원천징수는 보통 없습니다</strong>. 다만 예금 이자 등 다른 금융소득을 합쳐 연 2,000만 원을 넘으면 초과분이 다른 종합소득과 합산되는 금융소득종합과세 대상이 됩니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q3.</span> 금융소득종합과세 2,000만 원은 세후 금액인가요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a"><strong>아닙니다.</strong> 세전 금액을 원화로 환산해 예금 이자, 국내 주식·ETF 배당, 미국 주식·ETF 배당을 모두 합한 금액으로 판단하며 부부 합산이 아닌 개인별 기준입니다. 2,000만 원 이하는 14%(지방소득세 포함 15.4%) 분리과세로 종결되고, 초과분은 다른 종합소득과 합산돼 6~45%(지방소득세 포함 6.6~49.5%) 누진세율이 적용될 수 있습니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q4.</span> 신용카드 소득공제 25% 문턱은 어떻게 계산하나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a">신용카드·체크카드·현금영수증 등 사용액 합계가 <strong>총급여액의 25%</strong>를 넘으면 그 <strong>초과분</strong>에만 공제율을 곱합니다. 세법상 문턱은 공제율이 낮은 <strong>신용카드 사용분부터 차감</strong>하므로, 같은 금액을 써도 언제 어떤 수단으로 썼는지에 따라 공제액이 달라집니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q5.</span> 신용카드와 체크카드, 어떤 비율로 쓰는 게 유리한가요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a">총급여의 25% 문턱까지는 신용카드로 써도 공제액이 0원인 구간이라 카드 혜택을 챙기기에 좋습니다. 문턱을 넘는 지출은 공제율이 두 배인 <strong>체크카드·현금영수증(30%)</strong>으로 쓰고, <strong>전통시장·대중교통(40%)</strong>을 추가한도까지 채우는 것이 유리합니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q6.</span> 자녀가 있으면 소득공제 한도가 얼마나 늘어나나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a">2026년 사용분부터 기본공제 대상 자녀등이 있으면 기본한도가 늘어납니다. 총급여 7,000만 원 이하는 자녀 1명 <strong>350만 원</strong>, 2명 이상 <strong>400만 원</strong>이고, 7,000만 원 초과는 자녀 1명 <strong>275만 원</strong>, 2명 이상 <strong>300만 원</strong>입니다. 자녀가 없을 때는 각각 300만 원, 250만 원입니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q7.</span> 대중교통 40% 공제는 2027년부터 없어지나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a"><strong>2026년에 사용한 대중교통비</strong>(2027년 초 연말정산)는 지금처럼 40% 공제되고 추가한도도 현행(총급여 7,000만 원 이하 300만 원, 초과 200만 원)이 적용됩니다. 2027년 1월 1일 이후 사용분부터 대중교통 별도 40% 공제가 폐지되어 결제수단별 공제율(신용카드 15%, 체크카드·현금영수증 30%)로 계산되고, 추가공제 한도는 연 200만 원(7,000만 원 초과 100만 원)으로 줄어듭니다.</div>
+      </details>
+      <details>
+        <summary><span class="qmark">Q8.</span> 계산 결과가 실제 세금이나 회사 연말정산 결과와 다른 이유는 무엇인가요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="faq-a">계산기는 입력한 값을 공제대상 사용액으로 가정하고 대표 구조만 계산하는 <strong>참고용 시뮬레이션</strong>입니다. 실제로는 환율·배당 지급 시점, W-8BEN 제출 여부, 공제 제외 항목(국외 사용·세금·보험료·수업료 등), 과세표준에 따른 실제 한계세율, 세액공제·감면 등에 따라 달라집니다. 국세청 안내와 회사 연말정산 결과를 함께 확인하세요.</div>
+      </details>
+    </div>
+  </article>
+
+  <!-- ============================ 관련 ============================ -->
+  <article class="doc" id="related">
+    <h2>함께 보면 좋은 글과 도구</h2>
+    <div class="cards-grid">
+      <a class="link-card" href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">
+        <span class="tag blue">계산기</span>
+        <strong>미국주식 배당·세금 계산기</strong>
+        <small>세후 배당금과 목표 월배당에 필요한 투자 원금 역산</small>
+      </a>
+      <a class="link-card" href="https://jeako1504-lgtm.github.io/year-end-tax-calculator/">
+        <span class="tag blue">계산기</span>
+        <strong>연말정산 신용카드 소득공제 계산기</strong>
+        <small>25% 문턱과 공제율, 한도까지 반영한 예상 소득공제·절세액</small>
+      </a>
+      <a class="link-card" href="https://jeako.tistory.com/179" target="_blank" rel="noopener">
+        <span class="tag">티스토리 #179</span>
+        <strong>미국주식 배당금 세금 15% 계산법, 금융소득종합과세 2000만원 기준 총정리</strong>
+        <small>배당 세금 구조와 절세 계좌 비교를 글로 읽기</small>
+      </a>
+      <a class="link-card" href="https://jeako.tistory.com/178" target="_blank" rel="noopener">
+        <span class="tag">티스토리 #178</span>
+        <strong>2026년 연말정산 체크리스트</strong>
+        <small>2027년 1월 간소화 일정과 직장인 환급·공제 총정리</small>
+      </a>
+      <a class="link-card" href="https://jeako.tistory.com/180" target="_blank" rel="noopener">
+        <span class="tag">티스토리 #180</span>
+        <strong>SK하이닉스 주가 전망 2027년</strong>
+        <small>HBM4 실적, 목표주가, 배당금, 4분기 실적 발표일 총정리</small>
+      </a>
+      <a class="link-card" href="https://jeako1504-lgtm.github.io/">
+        <span class="tag blue">도구 모음</span>
+        <strong>제아코 부자만들기 도구 모음 홈</strong>
+        <small>무료 재테크·세금 계산기를 한곳에서 보기</small>
+      </a>
+    </div>
+  </article>
+
+  <div class="sources">
+    <strong>참고 자료</strong> · 소득세법 제14조·제17조·제57조·제129조, 지방세법 제103조의13, 한·미 조세조약 제12조, 조세특례제한법 제91조의18(ISA)·제104조의27(고배당기업 배당소득 분리과세)·제126조의2(신용카드 등 사용금액에 대한 소득공제, 2026.12.22. 공포 법률 제22152호 개정분) 및 같은 법 시행령 제121조의2<br>
+    · 국세청 연말정산 종합 안내 — <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&amp;mi=2304" target="_blank" rel="noopener">nts.go.kr</a> · 국세청 홈택스 — <a href="https://www.hometax.go.kr" target="_blank" rel="noopener">hometax.go.kr</a> · 국가법령정보센터 — <a href="https://www.law.go.kr" target="_blank" rel="noopener">law.go.kr</a><br>
+    · 사이트 소개와 운영 원칙 — <a href="/about/">사이트 소개</a> · 개인정보 처리 — <a href="/privacy/">개인정보처리방침</a>
+  </div>
+
+  <div class="disclaimer">
+    <strong>면책 문구</strong> · 이 가이드와 계산기는 2026년 12월 기준 세법을 바탕으로 한 참고용 정보·시뮬레이션이며, 투자 권유나 법률·세무·회계 자문이 아닙니다. 세법과 조세조약은 변경될 수 있고, 실제 세액은 소득·지출 내역, 환율, 금융회사 처리 기준에 따라 달라집니다. 중요한 재무 결정 전에는 국세청, 금융회사, 세무 전문가를 통해 최신 기준을 확인하세요.
+  </div>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span>© 2026 제아코 부자만들기 · 제아코 부자만들기 도구 모음</span>
+    <span class="foot-links">
+      <a href="/">홈</a>
+      <a href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">배당·세금 계산기</a>
+      <a href="https://jeako1504-lgtm.github.io/year-end-tax-calculator/">연말정산 소득공제 계산기</a>
+      <a href="/guide/">이용 가이드</a>
+      <a href="/about/">사이트 소개</a>
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">제아코 부자만들기 블로그</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
