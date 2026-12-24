@@ -1011,7 +1011,8 @@
   function compute(st) {
     var le70 = st.salary <= SALARY_CAP;
     var cultureAmt = le70 ? st.culture : 0;   // 7,000만 원 초과는 문화체육 30% 구분 없음
-    var threshold = st.salary * 0.25;
+    var thresholdRaw = st.salary > 0 ? st.salary * 0.25 : 0;
+    var threshold = st.salary > 0 ? thresholdRaw : 1e18;   // 총급여 미입력(0원)은 문턱 미달로 처리해 공제 0원
 
     var amounts = { credit: st.credit, check: st.check, culture: cultureAmt, trad: st.trad, transit: st.transit };
     var rates = { credit: 0.15, check: 0.30, culture: 0.30, trad: 0.40, transit: 0.40 };
@@ -1044,7 +1045,7 @@
 
     return {
       salary: st.salary, le70: le70, children: st.children, rate: st.rate,
-      threshold: threshold, totalSpend: totalSpend,
+      threshold: thresholdRaw, totalSpend: totalSpend,
       parts: parts, raw: raw,
       baseLimit: base, extraCap: cap, maxLimit: maxLimit,
       basic: basic, excess: excess, extraEligible: extraEligible, extra: extra,
@@ -1103,7 +1104,9 @@
 
     // 스탯 1: 예상 소득공제
     setText('r-ded', fmtWon(r.deduction));
-    if (r.raw <= 0) {
+    if (st.salary <= 0) {
+      setText('r-ded-sub', '총급여를 입력하면 공제액이 계산됩니다');
+    } else if (r.raw <= 0) {
       setText('r-ded-sub', '25% 문턱을 넘지 못해 공제액이 0원입니다');
     } else if (r.deduction >= r.maxLimit) {
       setText('r-ded-sub', '최대 한도 ' + fmtMan(r.maxLimit) + ' 달성');
