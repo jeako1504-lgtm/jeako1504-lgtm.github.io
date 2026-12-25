@@ -1310,7 +1310,7 @@
     row('환불일', fmtMD(s.refundDate));
     if (s.demandStart) row('기관 수요예측', fmtMD(s.demandStart) + ' ~ ' + fmtMD(s.demandEnd));
     row(s.type === 'rights' ? '청약 증권사' : '주관사', s.brokerText);
-    if (s.offerLow !== null && s.offerLow !== undefined) row('공모금액', fmtEokRange(s.offerLow, s.offerHigh) + ' 원');
+    if (s.offerLow !== null && s.offerLow !== undefined) row('공모금액', fmtEokRange(s.offerLow, s.offerHigh));
     if (s.existingSale !== null && s.existingSale !== undefined) row('구주매출 비중', s.existingSale);
     row('증거금률', pctText(s.marginRate) + (s.marginRate === 1 ? ' (청약 금액 전액)' : ' (청약 금액의 절반)'));
     if (s.floatText) row('상장 직후 유통물량', s.floatText);
