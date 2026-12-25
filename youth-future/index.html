@@ -141,6 +141,7 @@
     --shadow:0 12px 32px rgba(16,38,96,.08), 0 2px 6px rgba(16,38,96,.04);
   }
   *,*::before,*::after{box-sizing:border-box}
+  [hidden]{display:none !important}
   html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
   body{
     margin:0;
@@ -1274,7 +1275,7 @@
     updateOptionsUI();
     updateAgePreview();
 
-    var total = f.length - 1;
+    var total = Math.max(f.length - 1, 2);
     var idx = Math.max(0, f.indexOf(state.stepId));
     if (isResult) {
       $('wizLabel').textContent = '진단 완료';
@@ -1289,7 +1290,7 @@
     $('wizBar').style.width = Math.round(((idx + 1) / total) * 100) + '%';
     $('prevBtn').hidden = (idx === 0);
     $('nextBtn').hidden = false;
-    $('nextBtn').textContent = (idx === total - 1) ? '진단 결과 보기 →' : '다음 →';
+    $('nextBtn').textContent = (idx === total - 1 && f[f.length - 1] === 'result') ? '진단 결과 보기 →' : '다음 →';
     /* 이전 답이 남아 있어 조건이 바뀐 경우: */
     if (state.stepId === '3e' && state.answers.joined !== 'prefer_sme') { state.stepId = '2'; renderStep(); }
   }
@@ -1394,18 +1395,17 @@
       if (!t || !t.name) return;
       state.answers[t.name] = t.value;
       $('wizMsg').hidden = true;
+      if (t.name === 'job') {
+        if (t.value !== 'sme_worker' && t.value !== 'sme_new') delete state.answers.region;
+        if (t.value === 'other') { delete state.answers.income; delete state.answers.household; $('income').value = ''; $('household').value = ''; }
+      }
       if (t.name === 'joined') {
         state.stepId = flow()[2] || '2';
         renderStep();
+        if (state.stepId === 'result') renderResult();
         return;
       }
-      if (t.name === 'job') {
-        if (t.value !== 'sme_worker' && t.value !== 'sme_new') delete state.answers.region;
-        updateRegionSub();
-        if (t.value === 'other') { delete state.answers.income; delete state.answers.household; $('income').value = ''; $('household').value = ''; }
-      }
-      updateOptionsUI();
-      updateAgePreview();
+      renderStep();
     });
     $('nextBtn').addEventListener('click', onNext);
     $('prevBtn').addEventListener('click', onPrev);
