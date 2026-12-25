@@ -986,7 +986,7 @@
   }
   function fmtMD(iso){
     var d = parseDate(iso);
-    return (d.getMonth() + 1) + '월 ' + d.getDate() + '일(' + WD[d.getDay()] + ')';
+    return (d.getMonth() + 1) + '월\u00a0' + d.getDate() + '일(' + WD[d.getDay()] + ')';
   }
   function fmtNum(n){
     return Number(n).toLocaleString('ko-KR');
@@ -996,8 +996,8 @@
     return r.toLocaleString('ko-KR', {maximumFractionDigits: 1});
   }
   function fmtEokRange(lo, hi){
-    if (lo === hi) return fmtEok(lo) + '억 원';
-    return fmtEok(lo) + '~' + fmtEok(hi) + '억 원';
+    if (lo === hi) return fmtEok(lo) + '억\u00a0원';
+    return fmtEok(lo) + '~' + fmtEok(hi) + '억\u00a0원';
   }
   function pctText(rate){ return Math.round(rate * 100) + '%'; }
   function isFixed(s){ return s.priceLow === s.priceHigh; }
