@@ -1,30 +1,54 @@
-# 제아코 부자만들기 도구 모음
+# 제아코 부자만들기 Tools · Free Korean Finance & Tax Calculators
 
-생활·재테크 계산 도구를 한곳에 모아 둔 무료 도구 사이트입니다.
+**Free, sign-up-free Korean finance and tax calculators that run entirely in your browser.**
+Seven live tools for dividends, year-end tax settlement, IPO subscriptions, youth savings, tax-advantaged accounts, take-home pay, and Korea's 21% foreign-worker flat tax — with every formula, source law, and assumption explained on the page.
 
-- 사이트: https://jeako1504-lgtm.github.io/
-- 대표 도구: [미국주식 배당·세금 계산기](https://jeako1504-lgtm.github.io/us-dividend-calculator/), [연말정산 신용카드 소득공제 계산기](https://jeako1504-lgtm.github.io/year-end-tax-calculator/), [공모주 청약·환불 달력 (3호 도구)](https://jeako1504-lgtm.github.io/ipo-calendar/), [2027 청년미래적금 자격 진단기 (4호 도구)](https://jeako1504-lgtm.github.io/youth-future/)
-- 안내 페이지: [이용 가이드](https://jeako1504-lgtm.github.io/guide/), [사이트 소개](https://jeako1504-lgtm.github.io/about/), [개인정보처리방침](https://jeako1504-lgtm.github.io/privacy/)
-- 블로그: https://jeako.tistory.com/
+회원가입·로그인 없이 무료로 쓰는 한국 금융·세금 계산 도구 모음입니다. 배당·연말정산·공모주·청년미래적금·ISA·연금·연봉 실수령액·외국인근로자 단일세율까지 **라이브 도구 7종**을 운영하고 있으며, 모든 계산은 서버가 아닌 브라우저 안에서만 처리됩니다.
 
-## 구성
+- **Live site:** https://jeako1504-lgtm.github.io/
+- **Guide & FAQ (7 tools):** https://jeako1504-lgtm.github.io/guide/
+- **About / Privacy:** https://jeako1504-lgtm.github.io/about/ · https://jeako1504-lgtm.github.io/privacy/
+- **Blog (Korean):** https://jeako.tistory.com/
 
-| 파일 | 설명 |
+## Live tools (7)
+
+| # | Tool | URL | What it does | Keywords |
+| --- | --- | --- | --- | --- |
+| 1 | 미국주식 배당·세금 계산기 (US Dividend & Tax Calculator) | https://jeako1504-lgtm.github.io/us-dividend-calculator/ | After-tax dividends (monthly/quarterly/semi-annual/annual), target monthly dividend reverse calculation, ₩20M financial income comprehensive taxation gauge | us dividend calculator, 15% withholding tax, 금융소득종합과세 2000만원 |
+| 2 | 연말정산 신용카드 소득공제 계산기 (Credit Card Income Deduction Calculator) | https://jeako1504-lgtm.github.io/year-end-tax-calculator/ | Estimated Korean year-end tax deduction and saving, 25% income threshold, per-method deduction rates and limits, child limit bonus | yeonmaljeongsan, 신용카드 소득공제, 25% 문턱, 체크카드 공제율 |
+| 3 | 2027년 1월 공모주 청약·환불 달력 (IPO Subscription & Refund Calendar) | https://jeako1504-lgtm.github.io/ipo-calendar/ | January 2027 IPO calendar (8 offerings + shareholder allotment), subscription overlap days, deposit calculator (50% / 100%) | ipo calendar, 공모주 청약 일정, 증거금 계산기, DART |
+| 4 | 2027 청년미래적금 자격 진단기 (Youth Future Savings Eligibility Checker) | https://jeako1504-lgtm.github.io/youth-future/ | 30-second eligibility and tier diagnosis (6% / 15% / 25%), 3-year payout preview, 2026 vs 2027 comparison, application checklist | youth future savings, 청년미래적금 자격, 우대형 15%, 지방 중소기업 25% |
+| 5 | ISA·연금저축·IRP 절세 비교 계산기 (ISA / Pension / IRP Tax Saving Comparison) | https://jeako1504-lgtm.github.io/isa-pension-calc/ | Tax credit rates (16.5% / 13.2%), optimal contribution order, after-tax comparison by strategy, ISA-to-pension transfer bonus | ISA calculator, 연금저축 600만, IRP 900만, 생산적금융 ISA |
+| 6 | 2027 연봉 실수령액 계산기 (2027 Salary Take-Home Pay Calculator) | https://jeako1504-lgtm.github.io/salary-calc-2027/ | 2027 monthly/annual take-home pay with 4 social insurance rates and withholding table, 2026 vs 2027 diff, deduction breakdown | salary calculator, 2027 연봉 실수령액, 4대보험 요율, 국민연금 10% |
+| EN | Korea 21% Flat Tax Calculator 2027 | https://jeako1504-lgtm.github.io/korea-flat-tax-2027/ | 2027 21% flat tax (23.1% incl. local) vs 6–45% progressive vs 2026 19%, break-even salary, employer insurance add-back, E-2/E-7 options | korea flat tax 2027, foreign worker tax, expat tax calculator, 19% vs 21% |
+
+## Repository structure
+
+| Path | Description |
 | --- | --- |
-| `index.html` | 도구 모음 홈 (단일 파일, 외부 CDN은 AdSense 스크립트만 사용) |
-| `ads.txt` | Google AdSense 게시자 인증 파일 |
-| `robots.txt` | 검색엔진 크롤링 허용 및 사이트맵 위치 안내 |
-| `sitemap.xml` | 홈·미국주식 배당·세금 계산기·연말정산 신용카드 소득공제 계산기·공모주 청약·환불 달력·청년미래적금 자격 진단기·이용 가이드·사이트 소개·개인정보처리방침 주소 목록 |
-| `year-end-tax-calculator/index.html` | 연말정산 신용카드 소득공제 계산기 (단일 HTML, 2026년 귀속 기준) |
-| `ipo-calendar/index.html` | 2027년 1월 공모주 청약·환불 달력 + 증거금 계산기 (단일 HTML, 2026-12-25 DART·38커뮤니케이션 기준) |
-| `youth-future/index.html` | 2027 청년미래적금 자격 진단기 & 3차 모집 체크리스트 (단일 HTML, 2026-12-26 금융위 발표·조특법 법률 제22152호 기준) |
-| `guide/index.html` | 이용 가이드·자주 묻는 질문 (계산기 사용법, 핵심 공식·예시, FAQ 8개) |
-| `about/index.html` | 사이트 소개·운영 원칙 (목적, 계산 근거 법령, 개인정보 보호 원칙, 수정 정책, 면책) |
-| `privacy/index.html` | 개인정보처리방침 (시행일 2026-12-24, 로컬 처리·AdSense 쿠키·GA4 미사용 안내) |
-| `google4ca083a74bf60cd1.html` | Google Search Console 소유권 확인 파일 |
+| `index.html` | Tool hub home page (single file; the only external script is Google AdSense) |
+| `guide/index.html` | Guide & FAQ covering all seven live tools: comparison table, how-to steps, formulas, check points, 13 FAQs, JSON-LD |
+| `us-dividend-calculator/` | Tool 1 lives in its own GitHub Pages project repository (`jeako1504-lgtm/us-dividend-calculator`) and is served at `/us-dividend-calculator/` |
+| `year-end-tax-calculator/index.html` | Tool 2 — credit card income deduction calculator (2026 usage year) |
+| `ipo-calendar/index.html` | Tool 3 — Jan 2027 IPO calendar and deposit calculator |
+| `youth-future/index.html` | Tool 4 — 2027 Youth Future Savings eligibility checker |
+| `isa-pension-calc/index.html` | Tool 5 — ISA / pension savings / IRP tax saving comparison |
+| `salary-calc-2027/index.html` | Tool 6 — 2027 salary take-home pay calculator |
+| `korea-flat-tax-2027/index.html` | English tool — Korea 21% flat tax calculator 2027 |
+| `about/index.html` | About the site and operating principles |
+| `privacy/index.html` | Privacy policy (local-only calculation, AdSense cookies, no GA4) |
+| `sitemap.xml` | Sitemap (11 URLs: home, 7 tools, guide, about, privacy) |
+| `robots.txt`, `ads.txt` | Crawling rules and Google AdSense publisher verification |
+| `google4ca083a74bf60cd1.html` | Google Search Console ownership verification file |
 
-## 안내
+## How it works
 
-- 회원가입·로그인 없이 사용할 수 있는 무료 계산 도구입니다.
-- 계산기 입력값은 서버로 전송되지 않고 브라우저에서만 처리됩니다.
-- 계산 결과와 안내 내용은 참고용이며 투자·세무 자문이 아닙니다.
+- **No account needed.** No sign-up, login, or payment.
+- **Local-only inputs.** Amounts, rates, and other inputs are never sent to a server; calculations run in the browser.
+- **Sources on the page.** Each tool states its reference date, governing law or official source, formulas, and assumptions.
+- **Static site.** Plain HTML, CSS, and vanilla JavaScript hosted on GitHub Pages; no build step, no framework, no tracking scripts.
+- **Estimates, not advice.** Results are for reference only and are not investment, legal, or tax advice. Verify with the National Tax Service (nts.go.kr), financial institutions, or a tax professional before making decisions.
+
+## 기준일 (Reference dates)
+
+Each tool displays its own reference date on the page. As of **December 29, 2026**: dividend / year-end tax tools reflect 2026 rules; IPO calendar reflects DART and 38 Communications data as of 2026-12-25; Youth Future Savings reflects the 2026-12-26 announcement; ISA / pension and salary tools reflect laws effective 2027-01-01; the English flat-tax calculator reflects Act No. 22152 in force 2027-01-01. Items not yet finalized (2027 withholding table, 3rd-round Youth Future Savings dates, confirmed IPO prices, Productive Finance ISA launch) are labeled as pending official notice.
