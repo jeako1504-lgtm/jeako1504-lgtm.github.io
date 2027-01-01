@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연금저축·IRP 연금 받을 때 세금 2027, 5.5%·1,500만 원·연금수령한도 계산 | 제아코 부자만들기</title>
+<meta name="description" content="연금저축·IRP를 55세 이후 연금으로 받을 때의 세금을 정리했습니다. 나이별 연금소득세 5.5·4.4·3.3%와 종신형 3.3%, 연금수령한도 = 평가액 ÷ (11 − 연차) × 120%, 사적연금 연 1,500만 원 초과 시 16.5% 분리과세와 종합과세 비교, 퇴직금 IRP 30·40·50% 감면을 실제 숫자로 계산합니다.">
+<meta name="keywords" content="연금저축 연금소득세, IRP 연금 수령 세금, 연금소득세율 5.5%, 연금수령한도 계산, 사적연금 1500만원, 연금소득 분리과세 16.5%, 종신형 연금 3.3%, 퇴직소득 연금수령 감면, 연금 인출 순서">
+<meta name="author" content="제아코 부자만들기">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="제아코 부자만들기 도구 모음">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jeako1504-lgtm.github.io/articles/pension-income-tax-withdrawal/">
+<link rel="canonical" href="https://jeako1504-lgtm.github.io/articles/pension-income-tax-withdrawal/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318059730534516" crossorigin="anonymous"></script>
+<meta property="og:title" content="연금저축·IRP 연금 받을 때 세금 2027, 5.5%·1,500만 원·연금수령한도 계산 | 제아코 부자만들기">
+<meta property="og:description" content="연금저축·IRP를 55세 이후 연금으로 받을 때의 세금을 정리했습니다. 나이별 연금소득세 5.5·4.4·3.3%와 종신형 3.3%, 연금수령한도 = 평가액 ÷ (11 − 연차) × 120%, 사적연금 연 1,500만 원 초과 시 16.5% 분리과세와 종합과세 비교, 퇴직금 IRP 30·40·50% 감면을 실제 숫자로 계산합니다.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="연금저축·IRP 연금 받을 때 세금 2027, 5.5%·1,500만 원·연금수령한도 계산 | 제아코 부자만들기">
+<meta name="twitter:description" content="연금저축·IRP를 55세 이후 연금으로 받을 때의 세금을 정리했습니다. 나이별 연금소득세 5.5·4.4·3.3%와 종신형 3.3%, 연금수령한도 = 평가액 ÷ (11 − 연차) × 120%, 사적연금 연 1,500만 원 초과 시 16.5% 분리과세와 종합과세 비교, 퇴직금 IRP 30·40·50% 감면을 실제 숫자로 계산합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M14 44l10-12 8 7 14-18' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='21' r='4' fill='%23fbbf24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "연금저축·IRP 연금 받을 때 세금 2027, 5.5%·1,500만 원·연금수령한도 계산",
+      "description": "연금저축·IRP를 55세 이후 연금으로 받을 때의 세금을 정리했습니다. 나이별 연금소득세 5.5·4.4·3.3%와 종신형 3.3%, 연금수령한도 = 평가액 ÷ (11 − 연차) × 120%, 사적연금 연 1,500만 원 초과 시 16.5% 분리과세와 종합과세 비교, 퇴직금 IRP 30·40·50% 감면을 실제 숫자로 계산합니다.",
+      "url": "https://jeako1504-lgtm.github.io/articles/pension-income-tax-withdrawal/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jeako1504-lgtm.github.io/articles/pension-income-tax-withdrawal/"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "ko-KR",
+      "articleSection": "연금 수령",
+      "keywords": "연금저축 연금소득세, IRP 연금 수령 세금, 연금소득세율 5.5%, 연금수령한도 계산, 사적연금 1500만원, 연금소득 분리과세 16.5%, 종신형 연금 3.3%, 퇴직소득 연금수령 감면, 연금 인출 순서",
+      "author": {
+        "@type": "Organization",
+        "name": "제아코 부자만들기"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "제아코 부자만들기 도구 모음",
+        "url": "https://jeako1504-lgtm.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://jeako1504-lgtm.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "아티클",
+          "item": "https://jeako1504-lgtm.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "연금 받을 때 세금",
+          "item": "https://jeako1504-lgtm.github.io/articles/pension-income-tax-withdrawal/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "연금저축을 연금으로 받으면 세금이 몇 %인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "세액공제 받은 납입금과 운용수익을 55세 이후 연금수령한도 안에서 받으면 받는 날 나이 기준으로 70세 미만 5.5%, 70세 이상 80세 미만 4.4%, 80세 이상 3.3%(지방소득세 포함)입니다. 사망할 때까지 받는 종신계약은 2026년 1월 1일 이후 수령분부터 3.3%입니다. 세액공제를 받지 않은 납입금은 세금이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "연금수령한도는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연금계좌 평가액 ÷ (11 − 연금수령연차) × 120%입니다. 평가액 1억 원이면 1년차 1,200만 원, 5년차 2,000만 원, 10년차 1억 2,000만 원이고 11년차부터는 한도가 없습니다. 연금수령연차는 55세·가입 5년을 채운 해가 1년차이며, 2013년 3월 1일 이전 가입 계좌는 6년차부터 시작합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사적연금이 연 1,500만 원을 넘으면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이연퇴직소득과 의료목적·부득이한 사유 인출분을 뺀 사적연금이 연 1,500만 원을 넘으면 그해 전체 금액을 종합과세하거나 16.5% 분리과세하는 방식 중 하나를 5월 종합소득세 신고 때 고릅니다. 다른 소득이 적으면 종합과세가, 다른 소득이 많으면 16.5% 분리과세가 유리한 경우가 많습니다. 1,500만 원 이하로 받으면 원천징수로 끝낼 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "퇴직금을 옮긴 IRP에서 연금을 받으면 세금은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원래 낼 퇴직소득세에 연금 실제 수령연차별 비율을 곱해 냅니다. 1~10년차는 70%, 11~20년차는 60%, 2026년 1월 1일 이후 지급분부터 21년차 이후는 50%입니다. 이 연금은 사적연금 1,500만 원 판정에서 빠지지만, 연금수령한도를 넘겨 꺼낸 금액은 퇴직소득세를 100% 냅니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "55세 전에 연금저축을 해지하면 세금은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "세액공제 받은 납입금과 운용수익에 기타소득세 16.5%가 분리과세됩니다. 세액공제를 받지 않은 원금은 세금 없이 돌려받고, 퇴직금이 옮겨 온 금액은 원래 퇴직소득세를 그대로 냅니다. 다만 3개월 이상 요양, 파산, 천재지변 같은 부득이한 사유로 인출하면 사유 확인일부터 6개월 안에 증빙을 내 연금소득세로 과세받을 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+    --bg:#f2f5fb;
+    --surface:#ffffff;
+    --surface-2:#f7f9fd;
+    --ink:#0e1b33;
+    --ink-2:#33415c;
+    --muted:#64748b;
+    --line:#dfe6f1;
+    --line-2:#eef2f8;
+    --brand:#1d4ed8;
+    --brand-dark:#173ea8;
+    --brand-soft:#e8efff;
+    --teal:#0f766e;
+    --teal-bright:#0d9488;
+    --teal-soft:#e6f7f4;
+    --amber:#b45309;
+    --amber-soft:#fff6e5;
+    --radius:20px;
+    --shadow:0 12px 32px rgba(16,38,96,.08), 0 2px 6px rgba(16,38,96,.04);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 380px at 50% -120px, #dbe8ff 0%, rgba(219,232,255,0) 100%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  h1,h2,h3,h4{line-height:1.3; margin:0; letter-spacing:-.03em}
+  p{margin:0}
+  a{color:var(--brand); text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible, summary:focus-visible{outline:3px solid #93b4ff; outline-offset:3px; border-radius:8px}
+  ul{margin:0; padding:0; list-style:none}
+
+  .wrap{width:min(1080px, 100% - 32px); margin-inline:auto}
+
+  /* ---------- Header ---------- */
+  .site-head{background:rgba(255,255,255,.82); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); position:sticky; top:0; z-index:20}
+  .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px; flex-wrap:wrap; padding:6px 0}
+  .brand{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#2563eb,#1e3a8a); display:grid; place-items:center; flex:none; box-shadow:0 4px 10px rgba(29,78,216,.28)}
+  .brand-mark svg{width:20px; height:20px}
+  .brand-text{display:flex; flex-direction:column; line-height:1.2}
+  .brand-text strong{font-size:15px; letter-spacing:-.02em}
+  .brand-text small{font-size:11px; color:var(--muted); letter-spacing:0}
+  .head-nav{display:flex; align-items:center; gap:4px; flex-wrap:wrap}
+  .head-nav a{padding:7px 11px; border-radius:999px; font-size:13px; font-weight:700; color:var(--ink-2)}
+  .head-nav a:hover{background:var(--brand-soft); color:var(--brand-dark); text-decoration:none}
+  .head-nav a[aria-current="page"]{background:var(--brand-soft); color:var(--brand-dark)}
+
+  /* ---------- Page hero ---------- */
+  .page-hero{padding:30px 4px 8px}
+  .crumbs{display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12.5px; color:var(--muted); margin-bottom:12px}
+  .crumbs a{color:var(--ink-2); font-weight:600}
+  .crumbs span[aria-hidden="true"]{color:#a5b3c9}
+  .eyebrow{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:800; letter-spacing:.02em; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff; padding:5px 12px; border-radius:999px}
+  .page-hero h1{font-size:clamp(28px, 5vw, 40px); font-weight:800; letter-spacing:-.04em; margin-top:12px}
+  .page-hero h1 em{font-style:normal; color:var(--brand)}
+  .lead{margin-top:12px; max-width:800px; font-size:clamp(15px, 1.7vw, 17px); color:var(--ink-2)}
+  .lead strong{color:var(--ink); font-weight:700}
+
+  /* ---------- TOC ---------- */
+  .toc{margin-top:20px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:16px 20px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .toc strong{display:block; font-size:12.5px; color:var(--muted); letter-spacing:.02em; margin-bottom:8px}
+  .toc ul{display:flex; flex-wrap:wrap; gap:6px 8px}
+  .toc a{display:inline-block; font-size:13px; font-weight:700; color:var(--brand-dark); background:var(--brand-soft); border-radius:999px; padding:5px 11px}
+  .toc a:hover{text-decoration:none; background:#d9e5ff}
+
+  /* ---------- Doc card ---------- */
+  .doc{margin-top:16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:30px 32px}
+  .doc h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .doc h3{font-size:clamp(18px, 2.1vw, 20.5px); font-weight:800; letter-spacing:-.025em; margin-top:30px; padding-top:22px; border-top:1px solid var(--line-2); display:flex; align-items:flex-start; gap:9px; scroll-margin-top:84px}
+  .doc h3 .no{flex:none; width:26px; height:26px; border-radius:8px; background:var(--brand-soft); color:var(--brand-dark); display:grid; place-items:center; font-size:13px; font-weight:800; margin-top:1px}
+  .doc h4{font-size:16px; font-weight:800; margin-top:20px; color:var(--ink)}
+  .doc p{margin-top:10px; color:var(--ink-2); font-size:15px}
+  .doc p strong, .doc li strong{color:var(--ink)}
+  .doc a.inline{text-decoration:underline; text-underline-offset:2px; font-weight:700}
+  .doc ul.dot{margin-top:12px; display:flex; flex-direction:column; gap:7px}
+  .doc ul.dot li{position:relative; padding-left:16px; color:var(--ink-2); font-size:14.5px}
+  .doc ul.dot li::before{content:""; position:absolute; left:2px; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--teal-bright)}
+  .doc ol.steps{margin:14px 0 0; padding:0; list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:10px}
+  .doc ol.steps li{counter-increment:s; position:relative; padding:13px 15px 13px 48px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; font-size:14.5px; color:var(--ink-2)}
+  .doc ol.steps li::before{content:counter(s); position:absolute; left:14px; top:13px; width:23px; height:23px; border-radius:50%; background:var(--brand); color:#fff; font-size:12px; font-weight:800; display:grid; place-items:center}
+  .doc ol.steps li b{color:var(--ink)}
+
+  /* ---------- Formula ---------- */
+  .formula{margin-top:12px; background:var(--brand-soft); border:1px solid #cfdcff; border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:8px}
+  .formula code{display:block; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; font-size:13.5px; line-height:1.55; color:var(--brand-dark); font-weight:700; white-space:normal; word-break:break-word}
+
+  /* ---------- Tables ---------- */
+  .info-table-wrap{margin-top:12px; border:1px solid var(--line); border-radius:14px; overflow-x:auto; -webkit-overflow-scrolling:touch; background:#fff}
+  .info-table{width:100%; border-collapse:collapse; font-size:14px; min-width:520px}
+  .info-table th, .info-table td{padding:11px 13px; border-bottom:1px solid var(--line-2); text-align:left; vertical-align:top}
+  .info-table thead th{background:var(--surface-2); font-size:12.5px; color:var(--ink-2); font-weight:800; white-space:nowrap}
+  .info-table tbody tr:last-child td{border-bottom:0}
+  .info-table .num{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .info-table .good{color:var(--teal); font-weight:700}
+  .info-table .bad{color:#b91c1c; font-weight:700}
+  .info-table td a{font-weight:700; text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Callout ---------- */
+  .callout{margin-top:14px; background:#f3f7ff; border-left:4px solid var(--brand); border-radius:0 12px 12px 0; padding:12px 14px; font-size:14px; color:var(--ink-2); line-height:1.7}
+  .callout.warn{background:#fff8ec; border-left-color:#d97706}
+  .callout b{color:var(--ink)}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin-top:14px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff}
+  .faq details + details{border-top:1px solid var(--line-2)}
+  .faq details summary{list-style:none; cursor:pointer; display:flex; align-items:flex-start; gap:10px; padding:14px 16px; font-size:14.5px; font-weight:800; color:var(--ink); line-height:1.5; transition:background .15s}
+  .faq details summary::-webkit-details-marker{display:none}
+  .faq details summary:hover{background:#f6f9ff}
+  .faq details summary .qmark{flex:none; color:var(--brand); font-weight:800}
+  .faq details summary .arrow{margin-left:auto; flex:none; width:18px; height:18px; margin-top:2px; transition:transform .2s ease; color:var(--muted)}
+  .faq details[open] summary .arrow{transform:rotate(180deg)}
+  .faq-a{padding:0 16px 15px 38px; color:var(--ink-2); font-size:14px; line-height:1.7}
+  .faq-a strong{color:var(--ink)}
+
+  /* ---------- Link cards ---------- */
+  .cards-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin-top:14px}
+  .link-card{display:flex; flex-direction:column; gap:5px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:16px 18px; color:var(--ink); transition:border-color .15s ease, transform .15s ease}
+  .link-card:hover{text-decoration:none; border-color:#b9ccff; transform:translateY(-1px)}
+  .link-card .tag{align-self:flex-start; display:inline-flex; font-size:11px; font-weight:800; padding:3px 9px; border-radius:999px; color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .link-card .tag.blue{color:var(--brand-dark); background:var(--brand-soft); border-color:#cfdcff}
+  .link-card strong{font-size:15.5px; letter-spacing:-.02em; line-height:1.4}
+  .link-card small{font-size:12.5px; color:var(--muted); line-height:1.55}
+
+  /* ---------- Sources / Disclaimer ---------- */
+  .sources{margin-top:16px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; padding:14px 16px; font-size:12.5px; color:var(--muted); line-height:1.75}
+  .sources a{text-decoration:underline; text-underline-offset:2px}
+  .disclaimer{margin-top:12px; background:#fffaf0; border:1px solid #f4e3c2; border-radius:14px; padding:14px 16px; font-size:12.5px; color:#7c5a1c; line-height:1.7}
+
+  /* ---------- Footer ---------- */
+  .site-foot{margin-top:40px; padding:24px 0 34px; border-top:1px solid var(--line); background:rgba(255,255,255,.6)}
+  .foot-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 20px; font-size:12.5px; color:var(--muted)}
+  .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px}
+  .foot-links a{color:var(--ink-2); font-weight:600; font-size:12.5px}
+
+  @media (max-width: 760px){
+    .page-hero{padding:22px 2px 6px}
+    .head-nav a{padding:6px 8px; font-size:12.5px}
+    .doc{padding:22px 18px}
+    .cards-grid{grid-template-columns:1fr}
+    .doc h3{padding-top:18px; margin-top:24px}
+    .faq-a{padding-left:16px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .link-card{transition:none}
+    .link-card:hover{transform:none}
+  }
+
+  /* ---------- 7-tool guide additions ---------- */
+  .compare-table{min-width:880px}
+  .compare-table td:first-child{min-width:126px}
+  .info-table .stay{display:inline-block; margin-top:3px; font-size:11.5px; color:var(--muted)}
+  .doc p.related-line{margin-top:18px; padding-top:14px; border-top:1px dashed var(--line); font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .doc p.related-line strong{display:block; font-size:12px; color:var(--muted); letter-spacing:.02em; margin-bottom:2px; font-weight:700}
+  .doc p.related-line a{font-weight:700; text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Shared blocks used by article pages ---------- */
+  .sec-head{margin:26px 4px 14px}
+  .sec-head h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .sec-head p{margin-top:6px; color:var(--muted); font-size:14.5px}
+  .cta{display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--brand); color:#fff !important; font-weight:800; font-size:15px; padding:12px 20px; border-radius:14px; box-shadow:0 8px 20px rgba(29,78,216,.24); transition:transform .15s ease, background .15s ease; text-decoration:none}
+  .cta:hover{background:var(--brand-dark); transform:translateY(-1px); text-decoration:none}
+  .cta span{font-size:18px; line-height:1}
+  .cta-ghost{background:var(--surface); color:var(--brand-dark) !important; border:1px solid #cfdcff; box-shadow:none; margin-top:0; white-space:nowrap}
+  .cta-ghost:hover{background:var(--brand-soft)}
+  .tag{display:inline-flex; align-items:center; font-size:11.5px; font-weight:800; padding:4px 10px; border-radius:999px; letter-spacing:.01em; color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .tag-blog{color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .blog-card{margin-top:28px; display:flex; align-items:center; justify-content:space-between; gap:18px; background:linear-gradient(135deg,#e9f7f4 0%,#eef4ff 100%); border:1px solid #cfe5e1; border-radius:var(--radius); padding:24px 26px}
+  .blog-card h2{font-size:clamp(19px, 2.4vw, 23px); font-weight:800; letter-spacing:-.03em; margin-top:10px}
+  .blog-card p{margin-top:8px; max-width:680px; font-size:14.5px; color:var(--ink-2)}
+  /* ---------- Articles ---------- */
+  .narrow{width:min(920px, 100% - 32px); margin-inline:auto}
+  .article-meta{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:14px; font-size:12.5px; color:var(--muted); font-weight:600}
+  .article-meta span{display:inline-flex; align-items:center; gap:6px}
+  .article-meta span + span::before{content:""; width:3px; height:3px; border-radius:50%; background:#b6c2d6; margin-right:2px}
+  .article-doc{padding:30px 34px}
+  .article-doc h2{font-size:clamp(21px, 2.7vw, 27px); font-weight:800; letter-spacing:-.035em; margin-top:36px; padding-top:24px; border-top:1px solid var(--line-2); scroll-margin-top:84px; line-height:1.35}
+  .article-doc h2:first-child{margin-top:0; padding-top:0; border-top:0}
+  .article-doc h3{font-size:clamp(17px, 2vw, 19px); margin-top:24px; padding-top:18px; scroll-margin-top:84px}
+  .article-doc p{font-size:15.3px; line-height:1.82; color:var(--ink-2)}
+  .article-doc p + p{margin-top:10px}
+  .article-doc ul.dot li, .article-doc ol.steps li{line-height:1.75}
+  .article-doc .info-table-wrap{margin-top:14px}
+  .article-doc .formula{margin-top:14px}
+  .article-doc .callout{margin-top:16px}
+  .article-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 22px; margin-top:24px; padding:20px 22px; background:linear-gradient(135deg,#eef4ff 0%,#e9f7f4 100%); border:1px solid #cbdcff; border-radius:18px}
+  .article-cta > div{flex:1 1 360px; min-width:0}
+  .article-cta strong{display:block; font-size:17px; letter-spacing:-.02em; color:var(--ink)}
+  .article-cta p{margin-top:5px; font-size:14px; line-height:1.65; color:var(--ink-2)}
+  .article-cta .cta{margin-top:0; flex:none; white-space:nowrap}
+  .byline{margin-top:22px; padding:15px 17px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; font-size:12.5px; color:var(--muted); line-height:1.8}
+  .byline strong{color:var(--ink-2); font-weight:800; margin-right:4px}
+  .byline div + div{margin-top:1px}
+  .byline div:last-child{margin-top:7px; padding-top:7px; border-top:1px dashed var(--line); color:var(--ink-2)}
+  .related-block{margin-top:28px}
+  .related-block .sec-head{margin-top:0}
+
+  /* ---------- Article hub ---------- */
+  .hub-intro{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin-top:18px}
+  .hub-intro .mini{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:16px 18px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .hub-intro .mini b{display:block; font-size:14.5px; color:var(--ink)}
+  .hub-intro .mini small{display:block; margin-top:4px; font-size:12.5px; color:var(--muted); line-height:1.6}
+  .hub-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; margin-top:16px}
+  .hub-card{position:relative; display:flex; flex-direction:column; gap:8px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:22px 22px 20px; color:var(--ink); box-shadow:0 4px 14px rgba(16,38,96,.04); transition:border-color .15s ease, transform .15s ease}
+  .hub-card:hover{text-decoration:none; border-color:#b9ccff; transform:translateY(-2px)}
+  .hub-card.featured{grid-column:1 / -1; background:linear-gradient(135deg,#eef4ff 0%,#e9f7f4 100%); border-color:#c8dcff; padding:26px 26px 24px}
+  .hub-card .tag{align-self:flex-start; display:inline-flex; font-size:11.5px; font-weight:800; padding:4px 10px; border-radius:999px; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff}
+  .hub-card .tag.teal{color:var(--teal); background:var(--teal-soft); border-color:#bfe8e1}
+  .hub-card h3{font-size:clamp(18px, 2.2vw, 22px); font-weight:800; letter-spacing:-.03em; line-height:1.4}
+  .hub-card.featured h3{font-size:clamp(22px, 3vw, 29px)}
+  .hub-card p{font-size:14px; line-height:1.72; color:var(--ink-2)}
+  .hub-card .hub-meta{margin-top:auto; padding-top:10px; border-top:1px dashed var(--line); display:flex; flex-wrap:wrap; gap:5px 12px; font-size:12px; color:var(--muted); font-weight:600}
+  .hub-card .hub-meta span + span::before{content:"·"; margin-right:8px; color:#a9b6ca}
+  .hub-card .go{font-size:13.5px; font-weight:800; color:var(--brand-dark); margin-top:2px}
+  .hub-card.featured .go{font-size:14.5px}
+
+  @media (max-width: 760px){
+    .narrow{width:min(100% - 28px, 920px)}
+    .article-doc{padding:22px 18px}
+    .article-doc h2{margin-top:28px; padding-top:19px}
+    .article-cta{padding:18px 16px}
+    .article-cta .cta{width:100%; white-space:normal; text-align:center}
+    .blog-card{flex-direction:column; align-items:flex-start; padding:20px 18px}
+    .cta{width:100%}
+    .cta-ghost{width:auto}
+    .hub-intro{grid-template-columns:1fr}
+    .hub-grid{grid-template-columns:1fr}
+    .hub-card{padding:19px 18px 17px}
+    .hub-card.featured{padding:22px 18px 20px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hub-card{transition:none}
+    .hub-card:hover{transform:none}
+  }
+
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="제아코 부자만들기 도구 모음 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 3.5L20 6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="6" r="2" fill="#fbbf24"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>제아코 부자만들기</strong>
+        <small>실전 해설 아티클</small>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="사이트 바로가기">
+      <a href="/">홈</a>
+      <a href="/#tools">계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/articles/" aria-current="page">아티클</a>
+      <a href="/about/">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap narrow">
+
+<section class="page-hero">
+  <nav class="crumbs" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span aria-hidden="true">›</span>
+    <a href="/articles/">아티클</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page">연금 받을 때 세금</span>
+  </nav>
+  <span class="eyebrow">실전 해설 · 연금 수령</span>
+  <h1>연금저축·IRP 연금 받을 때 세금, <em>5.5%·1,500만 원·연금수령한도</em> 계산</h1>
+  <p class="lead">연금저축과 IRP는 넣을 때 세액공제를 받고, 꺼낼 때 세금을 냅니다. 55세 이후 <strong>연금수령한도</strong> 안에서 받으면 나이에 따라 <strong>5.5%·4.4%·3.3%</strong>의 낮은 연금소득세로 끝나지만, 한도를 넘기거나 사적연금이 <strong>연 1,500만 원</strong>을 넘으면 세금 계산이 달라집니다. 어떤 돈에 어떤 세율이 붙는지, 한 해에 얼마까지 꺼내는 게 유리한지 실제 숫자로 따라가 보겠습니다.</p>
+  <div class="article-meta">
+    <span>기준일 2027-01-01</span>
+    <span>소득세법 제129조(2026-01-01 시행분 반영) 대조</span>
+    <span>계산 사례 6개</span>
+  </div>
+</section>
+
+<nav class="toc" aria-label="목차">
+  <strong>이 글의 순서</strong>
+  <ul>
+    <li><a href="#rules">1. 연금 요건과 돈의 출처</a></li>
+    <li><a href="#rate">2. 나이별 연금소득세율</a></li>
+    <li><a href="#limit">3. 연금수령한도 계산</a></li>
+    <li><a href="#threshold">4. 연 1,500만 원 기준</a></li>
+    <li><a href="#severance">5. 퇴직금 IRP·인출 순서</a></li>
+    <li><a href="#checklist">6. 흔한 실수와 체크리스트</a></li>
+    <li><a href="#faq">7. 자주 묻는 질문</a></li>
+  </ul>
+</nav>
+
+<article class="doc article-doc">
+
+  <h2 id="rules">1. “연금수령”으로 인정받는 3가지 요건과 돈의 출처별 세금</h2>
+  <p>연금계좌(연금저축·IRP)에서 돈을 꺼낼 때 세금이 얼마인지는 두 가지로 정해집니다. 하나는 <strong>연금수령 요건을 갖췄는가</strong>, 다른 하나는 꺼낸 돈이 <strong>어디서 온 돈인가</strong>입니다. 소득세법 시행령 제40조의2는 다음 세 가지를 모두 갖춰 인출해야 연금수령으로 봅니다.</p>
+  <ol class="steps">
+    <li><b>가입자가 만 55세 이후</b> 연금계좌취급자(은행·증권사·보험사)에 연금수령 개시를 신청하고 인출할 것</li>
+    <li><b>가입일부터 5년이 지난 뒤</b> 인출할 것. 다만 퇴직금이 옮겨 온 이연퇴직소득을 인출할 때는 5년 요건이 적용되지 않습니다.</li>
+    <li><b>연금수령한도 이내</b>에서 인출할 것. 의료목적이나 부득이한 사유로 인출한 금액은 한도 계산에서 빠집니다.</li>
+  </ol>
+  <p>요건을 갖추지 못하고 꺼내면 “연금외수령”이 됩니다. 같은 계좌 안에서도 돈의 출처에 따라 세금이 전혀 다르기 때문에, 먼저 내 계좌가 어떤 돈으로 채워져 있는지 나눠 봐야 합니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead><tr><th>돈의 출처</th><th>연금수령할 때</th><th>연금외수령(한도 초과·55세 전 해지 등)</th></tr></thead>
+      <tbody>
+        <tr><td>세액공제를 받지 않은 납입금</td><td class="good">세금 없음</td><td class="good">세금 없음</td></tr>
+        <tr><td>퇴직금이 옮겨 온 돈(이연퇴직소득)</td><td>퇴직소득세의 70%(1~10년차)·60%(11~20년차)·50%(21년차~)</td><td class="bad">원래 퇴직소득세 100%</td></tr>
+        <tr><td>세액공제 받은 납입금 + 운용수익</td><td>연금소득세 5.5%·4.4%·3.3%(나이별), 종신형 3.3%</td><td class="bad">기타소득세 16.5% 분리과세</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>세율은 지방소득세를 포함한 값입니다. 표의 세 번째 줄이 대부분의 직장인이 가진 돈입니다. 매년 연금저축·IRP에 넣고 13.2~16.5% 세액공제를 받았다면, 그 원금과 계좌 안에서 불어난 수익은 연금으로 받을 때 5.5% 이하로 과세되고, 중간에 깨면 16.5%를 냅니다. 세액공제로 돌려받은 만큼을 거의 그대로 토해내는 구조라 “연금으로 받아야 이득”이라는 말이 나옵니다.</p>
+
+  <h2 id="rate">2. 연금소득세율: 나이별 5.5%·4.4%·3.3%, 종신형은 3.3%</h2>
+  <p>세액공제 받은 납입금과 운용수익을 연금으로 받으면 연금계좌취급자가 연금소득세를 원천징수합니다. 소득세법 제129조 제1항 제5호의2에 따른 세율은 <strong>받는 날 현재 나이</strong>로 정해집니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead><tr><th>구분</th><th class="num">소득세</th><th class="num">지방소득세 포함</th><th class="num">연 1,200만 원 수령 시 세금</th></tr></thead>
+      <tbody>
+        <tr><td>70세 미만</td><td class="num">5%</td><td class="num">5.5%</td><td class="num">660,000원</td></tr>
+        <tr><td>70세 이상 80세 미만</td><td class="num">4%</td><td class="num">4.4%</td><td class="num">528,000원</td></tr>
+        <tr><td>80세 이상</td><td class="num">3%</td><td class="num">3.3%</td><td class="num">396,000원</td></tr>
+        <tr><td>종신계약(사망할 때까지 수령)</td><td class="num">3%</td><td class="num">3.3%</td><td class="num">396,000원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>종신계약 연금의 세율은 2026년 1월 1일 이후 받는 연금부터 <strong>4%에서 3%로</strong> 낮아졌습니다(소득세법 제129조 제1항 제5호의2 다목, 법률 제21221호). 나이별 세율과 종신계약 세율에 동시에 해당하면 낮은 세율을 적용합니다. 그래서 종신형을 고르면 60대부터 80세 이상과 같은 3.3%를 적용받습니다. 종신계약은 주로 보험회사 연금저축에서 사망할 때까지 나눠 받고 중도 해지하지 않는 조건으로 선택하며, 증권사·은행 연금저축은 대개 기간을 정해 받는 확정형입니다.</p>
+  <p>같은 1,200만 원이라도 69세에 받으면 66만 원, 70세에 받으면 52만 8,000원입니다. 큰 차이는 아니지만, 한 해 차이로 세율이 바뀌는 생일 전후라면 인출 시점을 조절할 수 있습니다. 한 달에 100만 원씩 받는다고 생각하면 70세 미만은 매달 55,000원이 빠지고 945,000원이 들어옵니다.</p>
+
+  <h2 id="limit">3. 연금수령한도: 평가액 ÷ (11 − 연금수령연차) × 120%</h2>
+  <p>연금으로 받는다고 해서 한 번에 다 꺼낼 수 있는 것은 아닙니다. 해마다 꺼낼 수 있는 금액에 상한이 있고, 이를 넘긴 부분은 연금외수령으로 과세됩니다. 소득세법 시행령 제40조의2가 정한 공식은 다음과 같습니다.</p>
+  <div class="formula" aria-label="연금수령한도 공식">
+    <code>연금수령한도 = 연금계좌 평가액 ÷ (11 − 연금수령연차) × 120%</code>
+    <code>평가액 = 그 과세기간 개시일(연금 개시 신청 해는 신청일) 현재 계좌 평가액</code>
+    <code>연금수령연차 11년차 이상 → 한도 없음</code>
+  </div>
+  <p><strong>연금수령연차</strong>는 최초로 연금수령을 할 수 있는 날(55세·가입 5년 충족)이 속한 해를 1년차로 하고 해마다 1씩 늘어납니다. 2013년 3월 1일 이전에 가입한 연금계좌는 6년차부터 시작합니다. 평가액이 1억 원이라고 가정하면 연차별 한도는 이렇게 달라집니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead><tr><th>연금수령연차</th><th>계산</th><th class="num">평가액 1억 원일 때 한도</th></tr></thead>
+      <tbody>
+        <tr><td>1년차</td><td>1억 ÷ 10 × 120%</td><td class="num">12,000,000원</td></tr>
+        <tr><td>3년차</td><td>1억 ÷ 8 × 120%</td><td class="num">15,000,000원</td></tr>
+        <tr><td>5년차</td><td>1억 ÷ 6 × 120%</td><td class="num">20,000,000원</td></tr>
+        <tr><td>6년차(2013.3.1 이전 가입 계좌의 시작)</td><td>1억 ÷ 5 × 120%</td><td class="num">24,000,000원</td></tr>
+        <tr><td>8년차</td><td>1억 ÷ 3 × 120%</td><td class="num">40,000,000원</td></tr>
+        <tr><td>10년차</td><td>1억 ÷ 1 × 120%</td><td class="num">120,000,000원</td></tr>
+        <tr><td>11년차 이후</td><td>한도 적용 없음</td><td class="num">제한 없음</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>한도를 넘겨 꺼내면 생기는 일</h3>
+  <p>56세, 연금수령연차 1년차, 평가액 1억 원 전부가 세액공제 받은 원금과 수익이라고 해 보겠습니다. 한도는 1,200만 원입니다. 이 사람이 그해 1,500만 원을 꺼내면 1,200만 원은 연금소득세 5.5%(66만 원), 한도를 넘긴 300만 원은 기타소득세 16.5%(49만 5,000원)로 세금이 모두 115만 5,000원입니다. 1,200만 원만 꺼내고 나머지 300만 원을 이듬해로 미루면 그 300만 원에도 5.5%만 붙습니다.</p>
+  <div class="formula" aria-label="한도 초과 인출 세금">
+    <code>한도 이내 1,200만 원 × 5.5% = 660,000원</code>
+    <code>한도 초과 300만 원 × 16.5% = 495,000원 → 합계 1,155,000원</code>
+  </div>
+  <h3>10년에 나눠 받으면 한도 걱정이 거의 없다</h3>
+  <p>반대로 평가액 1억 원을 1년차부터 10년 동안 해마다 1,000만 원씩 꺼낸다고 해 보겠습니다. 수익이 없다고 가정하면 2년차 평가액은 9,000만 원이고 한도는 9,000만 ÷ 9 × 120% = 1,200만 원, 3년차는 8,000만 ÷ 8 × 120% = 1,200만 원으로 매년 한도가 1,200만 원으로 유지됩니다. 같은 금액을 10년에 나눠 받으면 늘 한도 안에 들어오고, 1,000만 원은 1,500만 원 기준 아래라 70세 미만이면 해마다 55만 원(5.5%)의 원천징수로 끝납니다. 계좌 수익이 나서 평가액이 커지면 한도도 같이 커집니다.</p>
+  <div class="callout">
+    <b>한도는 계좌마다 따로 계산합니다.</b> 연금저축과 IRP를 각각 갖고 있다면 계좌별 평가액으로 한도를 구합니다. 또 연금수령연차는 실제로 돈을 꺼냈는지와 관계없이 수령 가능 시점부터 해마다 늘어나므로, 연금 개시를 늦게 시작할수록 첫해 한도가 커집니다. 반면 퇴직금 감면 비율을 정하는 “실제 수령연차”는 실제로 연금을 받은 해만 셉니다.
+  </div>
+
+  <div class="article-cta">
+    <div>
+      <strong>넣을 때 세액공제부터 다시 점검</strong>
+      <p>ISA·연금저축·IRP 절세 비교 계산기에서 연 900만 원 세액공제와 55세 이후 5.5% 과세를 가정한 세후 결과를 비교해 보세요.</p>
+    </div>
+    <a class="cta" href="/isa-pension-calc/">ISA·연금저축·IRP 계산기 열기 <span aria-hidden="true">→</span></a>
+  </div>
+
+  <h2 id="threshold">4. 사적연금 연 1,500만 원 기준: 분리과세냐 종합과세냐</h2>
+  <p>연금소득세 5.5% 원천징수로 끝나는 것은 한 해 사적연금이 일정 금액 이하일 때입니다. 국세청 안내에 따르면 판정 대상은 연금계좌에서 연금으로 받은 금액 가운데 <strong>이연퇴직소득과 의료목적·부득이한 사유 인출분을 뺀 금액</strong>입니다. 국민연금 같은 공적연금은 이 합계에 들어가지 않습니다.</p>
+  <ul class="dot">
+    <li><strong>연 1,500만 원 이하</strong> · 원천징수(5.5%·4.4%·3.3%)로 끝내는 분리과세를 고르거나, 종합과세를 선택할 수 있습니다.</li>
+    <li><strong>연 1,500만 원 초과</strong> · 초과분만이 아니라 전체 금액을 놓고, 종합소득에 합산하는 종합과세와 <strong>16.5%(소득세 15% + 지방소득세) 분리과세</strong> 가운데 하나를 5월 종합소득세 신고 때 고릅니다. 예전 기준은 1,200만 원이었습니다.</li>
+  </ul>
+  <p>67세가 세액공제 받은 재원에서 한 해 1,800만 원을 받는 경우를 세 가지로 나눠 계산해 보겠습니다. 종합과세는 연금소득공제(1,400만 원 초과 구간: 630만 원 + 1,400만 원 초과분의 10%, 한도 900만 원)와 본인 기본공제 150만 원만 반영하고 다른 공제·세액공제는 넣지 않은 단순 계산입니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead><tr><th>방식</th><th>계산</th><th class="num">최종 세금</th></tr></thead>
+      <tbody>
+        <tr><td>① 1,500만 원만 받기(분리과세 종결)</td><td>1,500만 × 5.5%</td><td class="num good">825,000원</td></tr>
+        <tr><td>② 1,800만 원 · 16.5% 분리과세</td><td>1,800만 × 16.5% (원천징수 99만 + 5월 추가 198만)</td><td class="num">2,970,000원</td></tr>
+        <tr><td>③ 1,800만 원 · 종합과세, 다른 소득 없음</td><td>공제 670만 → 소득금액 1,130만 − 기본공제 150만 = 과세표준 980만 × 6% × 1.1</td><td class="num good">646,800원</td></tr>
+        <tr><td>④ 1,800만 원 · 종합과세, 다른 소득 과세표준 1억 원</td><td>연금소득금액 1,130만 원이 35% 구간에 더해짐 × 1.1</td><td class="num bad">4,350,500원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>결과는 사람마다 정반대로 나옵니다. 다른 소득이 거의 없는 은퇴자라면 ③처럼 종합과세가 16.5% 분리과세보다 훨씬 유리하고, 원천징수된 99만 원 가운데 34만 3,200원을 5월에 돌려받습니다. 반대로 임대·사업소득으로 과세표준이 이미 높다면 ④처럼 종합과세가 불리하므로 16.5% 분리과세를 고르는 편이 낫습니다. 가장 단순한 방법은 ①처럼 한 해 인출을 1,500만 원 이하로 맞춰 원천징수로 끝내는 것입니다. 국민연금이 함께 있다면 연금소득공제 900만 원 한도를 공적연금과 나눠 쓰게 되므로, 실제 선택은 홈택스 신고 화면이나 세무 상담으로 두 방식을 모두 계산해 보고 정하세요.</p>
+
+  <h2 id="severance">5. 퇴직금이 들어간 IRP와 인출 순서</h2>
+  <h3>이연퇴직소득은 퇴직소득세를 30·40·50% 깎아 준다</h3>
+  <p>퇴직금을 IRP로 옮기면 퇴직소득세를 내지 않고 미뤄 두었다가(이연퇴직소득), 연금으로 받을 때 원래 낼 퇴직소득세에 비율을 곱해 냅니다. 소득세법 제129조 제1항 제5호의3에 따라 연금 실제 수령연차 10년 이하는 <strong>70%</strong>, 10년 초과 20년 이하는 <strong>60%</strong>, 2026년 1월 1일 이후 지급분부터 20년 초과는 <strong>50%</strong>입니다. 퇴직금 1억 원에 일시금 퇴직소득세가 400만 원(지방소득세 별도 40만 원)이라고 가정하고, 해마다 1,000만 원씩 연금으로 받는다면 다음과 같습니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead><tr><th>수령 방식(가정: 퇴직금 1억, 퇴직소득세 400만 원)</th><th class="num">1,000만 원당 소득세</th><th class="num">지방소득세</th><th class="num">세금 합계</th></tr></thead>
+      <tbody>
+        <tr><td>일시금으로 받을 때(비례 환산)</td><td class="num">400,000원</td><td class="num">40,000원</td><td class="num">440,000원</td></tr>
+        <tr><td>연금 1~10년차 (70%)</td><td class="num">280,000원</td><td class="num">28,000원</td><td class="num">308,000원</td></tr>
+        <tr><td>연금 11~20년차 (60%)</td><td class="num">240,000원</td><td class="num">24,000원</td><td class="num">264,000원</td></tr>
+        <tr><td>연금 21년차 이후 (50%)</td><td class="num">200,000원</td><td class="num">20,000원</td><td class="num">220,000원</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>이연퇴직소득으로 받는 연금은 앞의 1,500만 원 판정에서 빠지므로, 한 해 1,500만 원을 넘게 받아도 종합과세 여부를 고민하지 않아도 됩니다. 다만 연금수령한도를 넘겨 꺼낸 부분은 연금외수령이라 원래 퇴직소득세를 100% 냅니다. 실제 퇴직금으로 절세액을 보려면 <a class="inline" href="/articles/severance-irp-tax-saving/">퇴직금 IRP 절세 해설</a>의 사례(세금 346,229원이 1~10년차 242,359원으로 줄어드는 계산)를 참고하세요.</p>
+  <h3>꺼내는 순서는 정해져 있다: 비과세 → 퇴직금 → 세액공제분</h3>
+  <p>계좌 안에 여러 출처의 돈이 섞여 있으면 인출 순서도 법으로 정해져 있습니다. 국세청 안내 기준으로 ① 세액공제를 받지 않은 납입금 등 과세제외 금액(그해 납입액, ISA 만기 전환액, 공제한도 초과 납입액 포함), ② 이연퇴직소득, ③ 세액공제 받은 납입금과 운용수익 순서로 빠져나갑니다.</p>
+  <div class="formula" aria-label="인출 순서 예시">
+    <code>예) 평가액 1억 = 공제 안 받은 원금 2,000만 + 공제 받은 원금 5,000만 + 수익 3,000만</code>
+    <code>1년차 한도 1,200만 원 인출 → 전액 ①에서 빠져 세금 0원</code>
+    <code>공제 안 받은 원금 2,000만 원이 다 빠진 뒤부터 ③에 5.5%가 붙는다</code>
+  </div>
+  <p>그래서 세액공제 한도(연금저축 600만 원, 합산 900만 원)를 넘겨 넣은 돈은 나중에 가장 먼저, 세금 없이 꺼낼 수 있습니다. 다만 금융회사가 그 돈을 “공제받지 않은 금액”으로 알고 있어야 비과세로 처리되므로, 연금 개시 전에 계좌의 과세제외 금액이 제대로 잡혀 있는지 금융회사에 확인해 두세요.</p>
+
+  <h2 id="checklist">6. 연금 받을 때 흔한 실수와 개시 전 체크리스트</h2>
+  <ol class="steps">
+    <li><b>55세가 되자마자 전액을 찾습니다.</b> 1년차 한도는 평가액의 12%에 불과합니다. 한도를 넘긴 세액공제분과 수익은 16.5%, 퇴직금 재원은 퇴직소득세 100%가 붙습니다.</li>
+    <li><b>연 1,500만 원이 “초과분에만” 적용된다고 생각합니다.</b> 넘으면 그해 사적연금 전체를 종합과세 또는 16.5% 분리과세로 정산합니다. 인출액을 1,500만 원 이하로 맞추는 것이 가장 단순한 절세입니다.</li>
+    <li><b>퇴직금 IRP 연금까지 1,500만 원에 넣어 계산합니다.</b> 이연퇴직소득 연금과 의료목적·부득이한 사유 인출분은 판정에서 빠집니다. 판정 대상은 세액공제 받은 원금과 운용수익 재원의 연금입니다.</li>
+    <li><b>종신형 세율을 아직 4%(4.4%)로 알고 있습니다.</b> 2026년 1월 1일 이후 받는 종신계약 연금은 3%(3.3%)입니다.</li>
+    <li><b>의료비를 연금계좌에서 쓰고 증빙을 안 냅니다.</b> 의료목적 인출은 의료비 지급일부터 6개월 안에 증빙을 내야 연금소득세로 과세되고 한도 계산에서 빠집니다. 가입자나 부양가족의 3개월 이상 요양, 가입자 파산·사망·해외이주 같은 부득이한 사유도 사유 확인일부터 6개월 안에 서류를 냅니다.</li>
+  </ol>
+  <h3>연금 개시 전 점검표</h3>
+  <ul class="dot">
+    <li>계좌별 <strong>가입일</strong>(5년 경과, 2013년 3월 1일 이전 가입 여부)과 <strong>연금수령연차</strong> 확인</li>
+    <li>계좌 안의 돈을 <strong>공제 안 받은 원금 · 퇴직금 · 공제 받은 원금과 수익</strong>으로 나눈 금액 확인</li>
+    <li>올해 <strong>연금수령한도</strong>와, 세액공제 재원 연금이 연 1,500만 원을 넘는지 계산</li>
+    <li>70세·80세 생일 전후 세율 구간, 종신형 선택 가능 여부 확인</li>
+    <li>국민연금·근로·사업소득까지 합친 종합과세 시 예상 세금과 16.5% 분리과세 비교</li>
+  </ul>
+
+  <h2 id="faq">7. 자주 묻는 질문</h2>
+  <div class="faq">
+    <details>
+      <summary><span class="qmark">Q1.</span>연금저축을 연금으로 받으면 세금이 몇 %인가요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">세액공제 받은 납입금과 운용수익을 55세 이후 연금수령한도 안에서 받으면 받는 날 나이 기준으로 70세 미만 5.5%, 70세 이상 80세 미만 4.4%, 80세 이상 3.3%(지방소득세 포함)입니다. 사망할 때까지 받는 종신계약은 2026년 1월 1일 이후 수령분부터 3.3%입니다. 세액공제를 받지 않은 납입금은 세금이 없습니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q2.</span>연금수령한도는 어떻게 계산하나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">연금계좌 평가액 ÷ (11 − 연금수령연차) × 120%입니다. 평가액 1억 원이면 1년차 1,200만 원, 5년차 2,000만 원, 10년차 1억 2,000만 원이고 11년차부터는 한도가 없습니다. 연금수령연차는 55세·가입 5년을 채운 해가 1년차이며, 2013년 3월 1일 이전 가입 계좌는 6년차부터 시작합니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q3.</span>사적연금이 연 1,500만 원을 넘으면 어떻게 되나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">이연퇴직소득과 의료목적·부득이한 사유 인출분을 뺀 사적연금이 연 1,500만 원을 넘으면 그해 전체 금액을 종합과세하거나 16.5% 분리과세하는 방식 중 하나를 5월 종합소득세 신고 때 고릅니다. 다른 소득이 적으면 종합과세가, 다른 소득이 많으면 16.5% 분리과세가 유리한 경우가 많습니다. 1,500만 원 이하로 받으면 원천징수로 끝낼 수 있습니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q4.</span>퇴직금을 옮긴 IRP에서 연금을 받으면 세금은 어떻게 되나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">원래 낼 퇴직소득세에 연금 실제 수령연차별 비율을 곱해 냅니다. 1~10년차는 70%, 11~20년차는 60%, 2026년 1월 1일 이후 지급분부터 21년차 이후는 50%입니다. 이 연금은 사적연금 1,500만 원 판정에서 빠지지만, 연금수령한도를 넘겨 꺼낸 금액은 퇴직소득세를 100% 냅니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q5.</span>55세 전에 연금저축을 해지하면 세금은 얼마인가요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">세액공제 받은 납입금과 운용수익에 기타소득세 16.5%가 분리과세됩니다. 세액공제를 받지 않은 원금은 세금 없이 돌려받고, 퇴직금이 옮겨 온 금액은 원래 퇴직소득세를 그대로 냅니다. 다만 3개월 이상 요양, 파산, 천재지변 같은 부득이한 사유로 인출하면 사유 확인일부터 6개월 안에 증빙을 내 연금소득세로 과세받을 수 있습니다.</div>
+    </details>
+  </div>
+
+  <p>절세 계좌 세 가지를 어떤 순서로 채울지는 <a class="inline" href="/articles/isa-pension-irp-2027-order/">ISA·연금저축·IRP 납입 순서 해설</a>에서, 도구 사용법은 <a class="inline" href="/guide/">도구 이용 가이드</a>에서 확인할 수 있습니다.</p>
+
+  <div class="sources">
+    <strong>근거 법령·출처</strong> · 소득세법 제14조 제3항(분리과세 연금소득)·제20조의3(연금소득)·제47조의2(연금소득공제) · 소득세법 제129조 제1항 제5호의2·제5호의3(연금소득 원천징수세율, 법률 제21221호 2026-01-01 시행: 종신계약 4%→3%, 이연퇴직소득 20년 초과 50%) · 소득세법 시행령 제40조의2(연금수령 요건·연금수령한도) · 국세청 연금계좌 과세 안내(연금수령한도·인출 순서·1,500만 원 판정) · 국민연금공단 연금소득공제·세율표 안내 · 국가법령정보센터(law.go.kr). 종합과세 예시는 기본공제만 반영한 단순 계산입니다. 이 글은 일반적인 정보 제공을 위한 해설이며 법률·세무 자문이 아닙니다.
+  </div>
+
+  <div class="article-cta">
+    <div>
+      <strong>퇴직금을 IRP로 받으면 세후 얼마인지 계산</strong>
+      <p>퇴직금·연차수당 계산기에서 일시금과 IRP 1~10년·11~20년·21년차 이후 세후 금액을 한 화면에서 비교하세요.</p>
+    </div>
+    <a class="cta" href="/severance-calc-2027/">퇴직금·연차수당 계산기 열기 <span aria-hidden="true">→</span></a>
+  </div>
+
+
+<div class="byline" aria-label="작성 및 검수 정보">
+    <div><strong>작성</strong> · 제아코 금융 도구 팀</div>
+    <div><strong>편집</strong> · 제아코 부자만들기 편집</div>
+    <div><strong>검수</strong> · 법령 원문·기관 안내 대조(작성일 기준)</div>
+    <div><strong>최초 작성·최종 수정</strong> · 2027-01-01</div>
+    <div>이 글은 2027년 1월 1일까지 공표된 법령·고시·기관 안내를 기준으로 작성했으며, 기준일 이후 개정은 반영해 갱신합니다.</div>
+  </div>
+</article>
+
+<section class="related-block" aria-labelledby="related-title">
+  <div class="sec-head">
+    <h2 id="related-title">함께 읽으면 좋은 글</h2>
+    <p>연금계좌에 넣는 단계와 퇴직금을 옮기는 단계의 세금 해설입니다.</p>
+  </div>
+  <div class="cards-grid">
+    <a class="link-card" href="/articles/severance-irp-tax-saving/">
+      <span class="tag blue">퇴직금 IRP</span>
+      <strong>퇴직금 IRP로 받으면 세금 얼마 아끼나 2027, 70%·60%·50% 감면 계산</strong>
+      <small>세금 346,229원이 IRP 수령연차에 따라 얼마나 줄어드는지 사례로 검산합니다.</small>
+    </a>
+    <a class="link-card" href="/articles/isa-pension-irp-2027-order/">
+      <span class="tag blue">절세 계좌</span>
+      <strong>2027 ISA·연금저축·IRP 세액공제 900만 원, 어떤 순서로 채워야 유리한가</strong>
+      <small>넣을 때 받는 16.5%·13.2% 세액공제와 납입 순서를 정리했습니다.</small>
+    </a>
+    <a class="link-card" href="/articles/severance-pay-calculation-guide/">
+      <span class="tag blue">퇴직금</span>
+      <strong>퇴직금 계산법 2027, 평균임금·통상임금 바닥·퇴직소득세까지 실제 숫자로</strong>
+      <small>IRP로 옮기기 전, 내 퇴직금과 퇴직소득세부터 계산해 보세요.</small>
+    </a>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span>© 2027 제아코 부자만들기 · 실전 해설 아티클 · 최종 업데이트: 2027-01-01</span>
+    <span class="foot-links">
+      <a href="/">홈</a>
+      <a href="/#tools">계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/articles/">아티클</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/contact/">문의</a>
+      <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">블로그</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

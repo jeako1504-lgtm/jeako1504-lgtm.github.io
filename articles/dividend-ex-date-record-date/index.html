@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배당락일·배당기준일·지급일 차이, 미국 T+1과 한국 배당 일정 읽는 법 | 제아코 부자만들기</title>
+<meta name="description" content="배당을 받으려면 배당락일 전날까지 사야 합니다. 2024년 5월 T+1 전환 뒤 미국은 배당락일과 기준일이 같아졌고, 한국은 기준일 하루 전이 배당락일입니다. 한국 시간 매수 마감, 배당락 주가 하락 계산, 월배당 ETF 달력 읽는 법을 정리했습니다.">
+<meta name="keywords" content="배당락일, 배당기준일, 배당 지급일, 미국 배당락일 T+1, 배당락일 기준일 같음, 한국 배당기준일 변경, 월배당 ETF 배당락, 배당 받으려면 언제 사야">
+<meta name="author" content="제아코 부자만들기">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="제아코 부자만들기 도구 모음">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jeako1504-lgtm.github.io/articles/dividend-ex-date-record-date/">
+<link rel="canonical" href="https://jeako1504-lgtm.github.io/articles/dividend-ex-date-record-date/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8318059730534516" crossorigin="anonymous"></script>
+<meta property="og:title" content="배당락일·배당기준일·지급일 차이, 미국 T+1과 한국 배당 일정 읽는 법 | 제아코 부자만들기">
+<meta property="og:description" content="배당을 받으려면 배당락일 전날까지 사야 합니다. 2024년 5월 T+1 전환 뒤 미국은 배당락일과 기준일이 같아졌고, 한국은 기준일 하루 전이 배당락일입니다. 한국 시간 매수 마감, 배당락 주가 하락 계산, 월배당 ETF 달력 읽는 법을 정리했습니다.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="배당락일·배당기준일·지급일 차이, 미국 T+1과 한국 배당 일정 읽는 법 | 제아코 부자만들기">
+<meta name="twitter:description" content="배당을 받으려면 배당락일 전날까지 사야 합니다. 2024년 5월 T+1 전환 뒤 미국은 배당락일과 기준일이 같아졌고, 한국은 기준일 하루 전이 배당락일입니다. 한국 시간 매수 마감, 배당락 주가 하락 계산, 월배당 ETF 달력 읽는 법을 정리했습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M14 44l10-12 8 7 14-18' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='21' r='4' fill='%23fbbf24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "배당락일·배당기준일·지급일 차이, 미국 T+1과 한국 배당 일정 읽는 법",
+      "description": "배당을 받으려면 배당락일 전날까지 사야 합니다. 2024년 5월 T+1 전환 뒤 미국은 배당락일과 기준일이 같아졌고, 한국은 기준일 하루 전이 배당락일입니다. 한국 시간 매수 마감, 배당락 주가 하락 계산, 월배당 ETF 달력 읽는 법을 정리했습니다.",
+      "url": "https://jeako1504-lgtm.github.io/articles/dividend-ex-date-record-date/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jeako1504-lgtm.github.io/articles/dividend-ex-date-record-date/"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "ko-KR",
+      "articleSection": "배당 일정",
+      "keywords": "배당락일, 배당기준일, 배당 지급일, 미국 배당락일 T+1, 배당락일 기준일 같음, 한국 배당기준일 변경, 월배당 ETF 배당락, 배당 받으려면 언제 사야",
+      "author": {
+        "@type": "Organization",
+        "name": "제아코 부자만들기"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "제아코 부자만들기 도구 모음",
+        "url": "https://jeako1504-lgtm.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://jeako1504-lgtm.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "아티클",
+          "item": "https://jeako1504-lgtm.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "배당락일·배당기준일",
+          "item": "https://jeako1504-lgtm.github.io/articles/dividend-ex-date-record-date/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "미국 주식 배당을 받으려면 언제까지 사야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "배당락일 전 영업일의 미국 정규장이 끝나기 전까지 체결되어야 합니다. 2024년 5월 28일 T+1 결제 전환 이후 미국은 배당락일과 배당기준일이 같은 날이므로, 기준일 하루 전(영업일 기준)까지 사면 됩니다. 한국 시간으로는 미국 정규장 마감이 서머타임 기간 새벽 5시, 그 외 기간 새벽 6시이므로 날짜가 하루 밀린다는 점을 주의하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "배당락일에 팔아도 배당을 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "받습니다. 배당락일 전날까지 산 주식은 배당락일 당일이나 그 이후에 팔아도 기준일 주주로 확정되어 배당을 받습니다. 배당락일에 새로 산 사람은 배당을 받지 못합니다. 다만 배당락일에는 이론적으로 배당금만큼 주가가 낮아져 시작하므로, 배당을 받고 바로 파는 것만으로 이익이 생기지는 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한국 주식은 이제 12월 말에 사지 않아도 배당을 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "회사마다 다릅니다. 2023년 배당절차 개선 이후 정관을 바꾼 상장사는 주주총회나 이사회에서 배당액을 먼저 정한 뒤 그 이후 날짜를 배당기준일로 정할 수 있습니다. 이런 회사는 결산배당 기준일이 2~4월로 정해지기도 하고, 기존처럼 12월 31일을 유지하는 회사도 있습니다. 전자공시(DART)의 배당 결정·기준일 공고를 확인해야 정확합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "미국 배당금은 지급일에 바로 들어오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "국내 증권사 계좌에는 미국 현지 지급일보다 늦게 들어오는 경우가 많습니다. 해외 보관기관과 한국예탁결제원을 거쳐 증권사에 전달되기 때문이며, 하루에서 며칠 차이가 나고 휴일이 끼면 더 늦어질 수 있습니다. 입금 시점과 원화 자동환전 여부는 증권사마다 다르므로 증권사 공지를 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월배당 ETF는 매달 같은 날 배당락이 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대부분 일정한 패턴을 따르지만 매달 날짜가 같지는 않습니다. 운용사가 연초에 1년치 분배 일정을 미리 공지하기도 하고, 매달 선언일에 그달 배당락일과 지급일을 발표하기도 합니다. 주말과 미국 공휴일에 따라 날짜가 바뀌고 분배금 금액도 매달 달라질 수 있으니 운용사 홈페이지의 분배 일정표를 기준으로 확인하세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+    --bg:#f2f5fb;
+    --surface:#ffffff;
+    --surface-2:#f7f9fd;
+    --ink:#0e1b33;
+    --ink-2:#33415c;
+    --muted:#64748b;
+    --line:#dfe6f1;
+    --line-2:#eef2f8;
+    --brand:#1d4ed8;
+    --brand-dark:#173ea8;
+    --brand-soft:#e8efff;
+    --teal:#0f766e;
+    --teal-bright:#0d9488;
+    --teal-soft:#e6f7f4;
+    --amber:#b45309;
+    --amber-soft:#fff6e5;
+    --radius:20px;
+    --shadow:0 12px 32px rgba(16,38,96,.08), 0 2px 6px rgba(16,38,96,.04);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 380px at 50% -120px, #dbe8ff 0%, rgba(219,232,255,0) 100%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  h1,h2,h3,h4{line-height:1.3; margin:0; letter-spacing:-.03em}
+  p{margin:0}
+  a{color:var(--brand); text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible, summary:focus-visible{outline:3px solid #93b4ff; outline-offset:3px; border-radius:8px}
+  ul{margin:0; padding:0; list-style:none}
+
+  .wrap{width:min(1080px, 100% - 32px); margin-inline:auto}
+
+  /* ---------- Header ---------- */
+  .site-head{background:rgba(255,255,255,.82); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); position:sticky; top:0; z-index:20}
+  .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px; flex-wrap:wrap; padding:6px 0}
+  .brand{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#2563eb,#1e3a8a); display:grid; place-items:center; flex:none; box-shadow:0 4px 10px rgba(29,78,216,.28)}
+  .brand-mark svg{width:20px; height:20px}
+  .brand-text{display:flex; flex-direction:column; line-height:1.2}
+  .brand-text strong{font-size:15px; letter-spacing:-.02em}
+  .brand-text small{font-size:11px; color:var(--muted); letter-spacing:0}
+  .head-nav{display:flex; align-items:center; gap:4px; flex-wrap:wrap}
+  .head-nav a{padding:7px 11px; border-radius:999px; font-size:13px; font-weight:700; color:var(--ink-2)}
+  .head-nav a:hover{background:var(--brand-soft); color:var(--brand-dark); text-decoration:none}
+  .head-nav a[aria-current="page"]{background:var(--brand-soft); color:var(--brand-dark)}
+
+  /* ---------- Page hero ---------- */
+  .page-hero{padding:30px 4px 8px}
+  .crumbs{display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12.5px; color:var(--muted); margin-bottom:12px}
+  .crumbs a{color:var(--ink-2); font-weight:600}
+  .crumbs span[aria-hidden="true"]{color:#a5b3c9}
+  .eyebrow{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:800; letter-spacing:.02em; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff; padding:5px 12px; border-radius:999px}
+  .page-hero h1{font-size:clamp(28px, 5vw, 40px); font-weight:800; letter-spacing:-.04em; margin-top:12px}
+  .page-hero h1 em{font-style:normal; color:var(--brand)}
+  .lead{margin-top:12px; max-width:800px; font-size:clamp(15px, 1.7vw, 17px); color:var(--ink-2)}
+  .lead strong{color:var(--ink); font-weight:700}
+
+  /* ---------- TOC ---------- */
+  .toc{margin-top:20px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:16px 20px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .toc strong{display:block; font-size:12.5px; color:var(--muted); letter-spacing:.02em; margin-bottom:8px}
+  .toc ul{display:flex; flex-wrap:wrap; gap:6px 8px}
+  .toc a{display:inline-block; font-size:13px; font-weight:700; color:var(--brand-dark); background:var(--brand-soft); border-radius:999px; padding:5px 11px}
+  .toc a:hover{text-decoration:none; background:#d9e5ff}
+
+  /* ---------- Doc card ---------- */
+  .doc{margin-top:16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:30px 32px}
+  .doc h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .doc h3{font-size:clamp(18px, 2.1vw, 20.5px); font-weight:800; letter-spacing:-.025em; margin-top:30px; padding-top:22px; border-top:1px solid var(--line-2); display:flex; align-items:flex-start; gap:9px; scroll-margin-top:84px}
+  .doc h3 .no{flex:none; width:26px; height:26px; border-radius:8px; background:var(--brand-soft); color:var(--brand-dark); display:grid; place-items:center; font-size:13px; font-weight:800; margin-top:1px}
+  .doc h4{font-size:16px; font-weight:800; margin-top:20px; color:var(--ink)}
+  .doc p{margin-top:10px; color:var(--ink-2); font-size:15px}
+  .doc p strong, .doc li strong{color:var(--ink)}
+  .doc a.inline{text-decoration:underline; text-underline-offset:2px; font-weight:700}
+  .doc ul.dot{margin-top:12px; display:flex; flex-direction:column; gap:7px}
+  .doc ul.dot li{position:relative; padding-left:16px; color:var(--ink-2); font-size:14.5px}
+  .doc ul.dot li::before{content:""; position:absolute; left:2px; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--teal-bright)}
+  .doc ol.steps{margin:14px 0 0; padding:0; list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:10px}
+  .doc ol.steps li{counter-increment:s; position:relative; padding:13px 15px 13px 48px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; font-size:14.5px; color:var(--ink-2)}
+  .doc ol.steps li::before{content:counter(s); position:absolute; left:14px; top:13px; width:23px; height:23px; border-radius:50%; background:var(--brand); color:#fff; font-size:12px; font-weight:800; display:grid; place-items:center}
+  .doc ol.steps li b{color:var(--ink)}
+
+  /* ---------- Formula ---------- */
+  .formula{margin-top:12px; background:var(--brand-soft); border:1px solid #cfdcff; border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:8px}
+  .formula code{display:block; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; font-size:13.5px; line-height:1.55; color:var(--brand-dark); font-weight:700; white-space:normal; word-break:break-word}
+
+  /* ---------- Tables ---------- */
+  .info-table-wrap{margin-top:12px; border:1px solid var(--line); border-radius:14px; overflow-x:auto; -webkit-overflow-scrolling:touch; background:#fff}
+  .info-table{width:100%; border-collapse:collapse; font-size:14px; min-width:520px}
+  .info-table th, .info-table td{padding:11px 13px; border-bottom:1px solid var(--line-2); text-align:left; vertical-align:top}
+  .info-table thead th{background:var(--surface-2); font-size:12.5px; color:var(--ink-2); font-weight:800; white-space:nowrap}
+  .info-table tbody tr:last-child td{border-bottom:0}
+  .info-table .num{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .info-table .good{color:var(--teal); font-weight:700}
+  .info-table .bad{color:#b91c1c; font-weight:700}
+  .info-table td a{font-weight:700; text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Callout ---------- */
+  .callout{margin-top:14px; background:#f3f7ff; border-left:4px solid var(--brand); border-radius:0 12px 12px 0; padding:12px 14px; font-size:14px; color:var(--ink-2); line-height:1.7}
+  .callout.warn{background:#fff8ec; border-left-color:#d97706}
+  .callout b{color:var(--ink)}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin-top:14px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff}
+  .faq details + details{border-top:1px solid var(--line-2)}
+  .faq details summary{list-style:none; cursor:pointer; display:flex; align-items:flex-start; gap:10px; padding:14px 16px; font-size:14.5px; font-weight:800; color:var(--ink); line-height:1.5; transition:background .15s}
+  .faq details summary::-webkit-details-marker{display:none}
+  .faq details summary:hover{background:#f6f9ff}
+  .faq details summary .qmark{flex:none; color:var(--brand); font-weight:800}
+  .faq details summary .arrow{margin-left:auto; flex:none; width:18px; height:18px; margin-top:2px; transition:transform .2s ease; color:var(--muted)}
+  .faq details[open] summary .arrow{transform:rotate(180deg)}
+  .faq-a{padding:0 16px 15px 38px; color:var(--ink-2); font-size:14px; line-height:1.7}
+  .faq-a strong{color:var(--ink)}
+
+  /* ---------- Link cards ---------- */
+  .cards-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin-top:14px}
+  .link-card{display:flex; flex-direction:column; gap:5px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:16px 18px; color:var(--ink); transition:border-color .15s ease, transform .15s ease}
+  .link-card:hover{text-decoration:none; border-color:#b9ccff; transform:translateY(-1px)}
+  .link-card .tag{align-self:flex-start; display:inline-flex; font-size:11px; font-weight:800; padding:3px 9px; border-radius:999px; color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .link-card .tag.blue{color:var(--brand-dark); background:var(--brand-soft); border-color:#cfdcff}
+  .link-card strong{font-size:15.5px; letter-spacing:-.02em; line-height:1.4}
+  .link-card small{font-size:12.5px; color:var(--muted); line-height:1.55}
+
+  /* ---------- Sources / Disclaimer ---------- */
+  .sources{margin-top:16px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; padding:14px 16px; font-size:12.5px; color:var(--muted); line-height:1.75}
+  .sources a{text-decoration:underline; text-underline-offset:2px}
+  .disclaimer{margin-top:12px; background:#fffaf0; border:1px solid #f4e3c2; border-radius:14px; padding:14px 16px; font-size:12.5px; color:#7c5a1c; line-height:1.7}
+
+  /* ---------- Footer ---------- */
+  .site-foot{margin-top:40px; padding:24px 0 34px; border-top:1px solid var(--line); background:rgba(255,255,255,.6)}
+  .foot-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 20px; font-size:12.5px; color:var(--muted)}
+  .foot-links{display:flex; flex-wrap:wrap; gap:6px 14px}
+  .foot-links a{color:var(--ink-2); font-weight:600; font-size:12.5px}
+
+  @media (max-width: 760px){
+    .page-hero{padding:22px 2px 6px}
+    .head-nav a{padding:6px 8px; font-size:12.5px}
+    .doc{padding:22px 18px}
+    .cards-grid{grid-template-columns:1fr}
+    .doc h3{padding-top:18px; margin-top:24px}
+    .faq-a{padding-left:16px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .link-card{transition:none}
+    .link-card:hover{transform:none}
+  }
+
+  /* ---------- 7-tool guide additions ---------- */
+  .compare-table{min-width:880px}
+  .compare-table td:first-child{min-width:126px}
+  .info-table .stay{display:inline-block; margin-top:3px; font-size:11.5px; color:var(--muted)}
+  .doc p.related-line{margin-top:18px; padding-top:14px; border-top:1px dashed var(--line); font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .doc p.related-line strong{display:block; font-size:12px; color:var(--muted); letter-spacing:.02em; margin-bottom:2px; font-weight:700}
+  .doc p.related-line a{font-weight:700; text-decoration:underline; text-underline-offset:2px}
+
+  /* ---------- Shared blocks used by article pages ---------- */
+  .sec-head{margin:26px 4px 14px}
+  .sec-head h2{font-size:clamp(21px, 2.6vw, 26px); font-weight:800; letter-spacing:-.03em}
+  .sec-head p{margin-top:6px; color:var(--muted); font-size:14.5px}
+  .cta{display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--brand); color:#fff !important; font-weight:800; font-size:15px; padding:12px 20px; border-radius:14px; box-shadow:0 8px 20px rgba(29,78,216,.24); transition:transform .15s ease, background .15s ease; text-decoration:none}
+  .cta:hover{background:var(--brand-dark); transform:translateY(-1px); text-decoration:none}
+  .cta span{font-size:18px; line-height:1}
+  .cta-ghost{background:var(--surface); color:var(--brand-dark) !important; border:1px solid #cfdcff; box-shadow:none; margin-top:0; white-space:nowrap}
+  .cta-ghost:hover{background:var(--brand-soft)}
+  .tag{display:inline-flex; align-items:center; font-size:11.5px; font-weight:800; padding:4px 10px; border-radius:999px; letter-spacing:.01em; color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .tag-blog{color:var(--teal); background:var(--teal-soft); border:1px solid #bfe8e1}
+  .blog-card{margin-top:28px; display:flex; align-items:center; justify-content:space-between; gap:18px; background:linear-gradient(135deg,#e9f7f4 0%,#eef4ff 100%); border:1px solid #cfe5e1; border-radius:var(--radius); padding:24px 26px}
+  .blog-card h2{font-size:clamp(19px, 2.4vw, 23px); font-weight:800; letter-spacing:-.03em; margin-top:10px}
+  .blog-card p{margin-top:8px; max-width:680px; font-size:14.5px; color:var(--ink-2)}
+  /* ---------- Articles ---------- */
+  .narrow{width:min(920px, 100% - 32px); margin-inline:auto}
+  .article-meta{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:14px; font-size:12.5px; color:var(--muted); font-weight:600}
+  .article-meta span{display:inline-flex; align-items:center; gap:6px}
+  .article-meta span + span::before{content:""; width:3px; height:3px; border-radius:50%; background:#b6c2d6; margin-right:2px}
+  .article-doc{padding:30px 34px}
+  .article-doc h2{font-size:clamp(21px, 2.7vw, 27px); font-weight:800; letter-spacing:-.035em; margin-top:36px; padding-top:24px; border-top:1px solid var(--line-2); scroll-margin-top:84px; line-height:1.35}
+  .article-doc h2:first-child{margin-top:0; padding-top:0; border-top:0}
+  .article-doc h3{font-size:clamp(17px, 2vw, 19px); margin-top:24px; padding-top:18px; scroll-margin-top:84px}
+  .article-doc p{font-size:15.3px; line-height:1.82; color:var(--ink-2)}
+  .article-doc p + p{margin-top:10px}
+  .article-doc ul.dot li, .article-doc ol.steps li{line-height:1.75}
+  .article-doc .info-table-wrap{margin-top:14px}
+  .article-doc .formula{margin-top:14px}
+  .article-doc .callout{margin-top:16px}
+  .article-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 22px; margin-top:24px; padding:20px 22px; background:linear-gradient(135deg,#eef4ff 0%,#e9f7f4 100%); border:1px solid #cbdcff; border-radius:18px}
+  .article-cta > div{flex:1 1 360px; min-width:0}
+  .article-cta strong{display:block; font-size:17px; letter-spacing:-.02em; color:var(--ink)}
+  .article-cta p{margin-top:5px; font-size:14px; line-height:1.65; color:var(--ink-2)}
+  .article-cta .cta{margin-top:0; flex:none; white-space:nowrap}
+  .byline{margin-top:22px; padding:15px 17px; background:var(--surface-2); border:1px solid var(--line-2); border-radius:14px; font-size:12.5px; color:var(--muted); line-height:1.8}
+  .byline strong{color:var(--ink-2); font-weight:800; margin-right:4px}
+  .byline div + div{margin-top:1px}
+  .byline div:last-child{margin-top:7px; padding-top:7px; border-top:1px dashed var(--line); color:var(--ink-2)}
+  .related-block{margin-top:28px}
+  .related-block .sec-head{margin-top:0}
+
+  /* ---------- Article hub ---------- */
+  .hub-intro{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin-top:18px}
+  .hub-intro .mini{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:16px 18px; box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .hub-intro .mini b{display:block; font-size:14.5px; color:var(--ink)}
+  .hub-intro .mini small{display:block; margin-top:4px; font-size:12.5px; color:var(--muted); line-height:1.6}
+  .hub-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; margin-top:16px}
+  .hub-card{position:relative; display:flex; flex-direction:column; gap:8px; background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:22px 22px 20px; color:var(--ink); box-shadow:0 4px 14px rgba(16,38,96,.04); transition:border-color .15s ease, transform .15s ease}
+  .hub-card:hover{text-decoration:none; border-color:#b9ccff; transform:translateY(-2px)}
+  .hub-card.featured{grid-column:1 / -1; background:linear-gradient(135deg,#eef4ff 0%,#e9f7f4 100%); border-color:#c8dcff; padding:26px 26px 24px}
+  .hub-card .tag{align-self:flex-start; display:inline-flex; font-size:11.5px; font-weight:800; padding:4px 10px; border-radius:999px; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff}
+  .hub-card .tag.teal{color:var(--teal); background:var(--teal-soft); border-color:#bfe8e1}
+  .hub-card h3{font-size:clamp(18px, 2.2vw, 22px); font-weight:800; letter-spacing:-.03em; line-height:1.4}
+  .hub-card.featured h3{font-size:clamp(22px, 3vw, 29px)}
+  .hub-card p{font-size:14px; line-height:1.72; color:var(--ink-2)}
+  .hub-card .hub-meta{margin-top:auto; padding-top:10px; border-top:1px dashed var(--line); display:flex; flex-wrap:wrap; gap:5px 12px; font-size:12px; color:var(--muted); font-weight:600}
+  .hub-card .hub-meta span + span::before{content:"·"; margin-right:8px; color:#a9b6ca}
+  .hub-card .go{font-size:13.5px; font-weight:800; color:var(--brand-dark); margin-top:2px}
+  .hub-card.featured .go{font-size:14.5px}
+
+  @media (max-width: 760px){
+    .narrow{width:min(100% - 28px, 920px)}
+    .article-doc{padding:22px 18px}
+    .article-doc h2{margin-top:28px; padding-top:19px}
+    .article-cta{padding:18px 16px}
+    .article-cta .cta{width:100%; white-space:normal; text-align:center}
+    .blog-card{flex-direction:column; align-items:flex-start; padding:20px 18px}
+    .cta{width:100%}
+    .cta-ghost{width:auto}
+    .hub-intro{grid-template-columns:1fr}
+    .hub-grid{grid-template-columns:1fr}
+    .hub-card{padding:19px 18px 17px}
+    .hub-card.featured{padding:22px 18px 20px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hub-card{transition:none}
+    .hub-card:hover{transform:none}
+  }
+
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="제아코 부자만들기 도구 모음 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 3.5L20 6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="6" r="2" fill="#fbbf24"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>제아코 부자만들기</strong>
+        <small>실전 해설 아티클</small>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="사이트 바로가기">
+      <a href="/">홈</a>
+      <a href="/#tools">계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/articles/" aria-current="page">아티클</a>
+      <a href="/about/">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap narrow">
+
+<section class="page-hero">
+  <nav class="crumbs" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span aria-hidden="true">›</span>
+    <a href="/articles/">아티클</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page">배당락일·배당기준일</span>
+  </nav>
+  <span class="eyebrow">실전 해설 · 배당 일정</span>
+  <h1>배당락일·배당기준일·지급일, <em>미국 T+1</em>과 한국은 어떻게 다를까</h1>
+  <p class="lead">배당을 받으려면 “기준일에 주주명부에 올라 있어야” 하고, 그러려면 결제 기간을 거꾸로 계산해 <strong>배당락일 전날까지</strong> 사야 합니다. 미국은 2024년 5월 28일부터 결제가 <strong>T+1</strong>로 바뀌면서 <strong>배당락일과 배당기준일이 같은 날</strong>이 되었고, 결제가 T+2인 한국은 기준일 <strong>하루 전</strong>이 배당락일입니다. 한국 시간으로 언제까지 사야 하는지와 월배당 ETF 달력을 읽는 법까지 정리했습니다.</p>
+  <div class="article-meta">
+    <span>기준일 2027-01-01</span>
+    <span>미국 T+1 · 한국 T+2 결제</span>
+    <span>한국 시간 매수 마감 예시</span>
+  </div>
+</section>
+
+<nav class="toc" aria-label="목차">
+  <strong>이 글의 순서</strong>
+  <ul>
+    <li><a href="#terms">1. 배당 일정 네 단계</a></li>
+    <li><a href="#us">2. 미국: 배당락일 = 기준일</a></li>
+    <li><a href="#korea">3. 한국: 기준일 하루 전 배당락</a></li>
+    <li><a href="#exdrop">4. 배당락 주가 하락 계산</a></li>
+    <li><a href="#monthly">5. 월배당 ETF 달력 읽기</a></li>
+    <li><a href="#checklist">6. 매수 전 체크리스트</a></li>
+    <li><a href="#faq">7. 자주 묻는 질문</a></li>
+  </ul>
+</nav>
+
+<article class="doc article-doc">
+
+  <h2 id="terms">1. 배당 일정은 네 단계로 움직인다</h2>
+  <p>배당 공시를 보면 날짜가 서너 개 나옵니다. 이름이 비슷해서 헷갈리지만, 역할은 분명히 나뉩니다. 회사가 “얼마를 줄지” 정하는 날, “누구에게 줄지” 정하는 날, 그리고 “실제로 돈을 보내는 날”입니다. 배당락일은 그중 “누구에게 줄지”를 주식 시장의 결제 일정에 맞춰 환산한 날이라고 이해하면 쉽습니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead>
+        <tr><th>단계</th><th>영문 표기</th><th>의미</th><th>투자자가 볼 것</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>배당 선언일(결정일)</td><td>Declaration date</td><td>이사회 등이 배당 금액과 일정을 발표하는 날</td><td>주당 배당금, 기준일, 지급일</td></tr>
+        <tr><td>배당락일</td><td>Ex-dividend date</td><td>이날 이후 산 주식은 이번 배당을 받지 못하는 첫날</td><td><strong>이 전날까지 사야 배당을 받음</strong></td></tr>
+        <tr><td>배당기준일</td><td>Record date</td><td>주주명부에 올라 있는 사람을 배당 대상으로 확정하는 날</td><td>결제가 끝나 있어야 하는 날</td></tr>
+        <tr><td>지급일</td><td>Payment date</td><td>실제로 배당금이 지급되는 날</td><td>국내 계좌 입금은 더 늦을 수 있음</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>핵심은 <strong>기준일이 아니라 배당락일이 매수 마감선</strong>이라는 점입니다. 주식은 사는 순간 바로 내 명의가 되는 것이 아니라 며칠 뒤 결제가 끝나야 주주명부에 올라갑니다. 그래서 결제 기간만큼 기준일에서 거꾸로 거슬러 올라간 날이 배당락일이 되고, 결제 기간이 나라마다 다르기 때문에 미국과 한국의 배당락일 계산도 다릅니다.</p>
+
+  <h2 id="us">2. 미국: T+1 이후 배당락일과 기준일이 같은 날</h2>
+  <p>미국 주식 시장은 <strong>2024년 5월 28일</strong>부터 매매 결제 주기를 T+2에서 <strong>T+1</strong>로 줄였습니다. 월요일에 사면 화요일에 결제가 끝나는 구조입니다. 그 결과 기준일 하루 전(영업일)에 산 주식은 기준일 당일에 결제가 끝나 주주명부에 오르므로, 기준일 당일에 산 주식부터 배당을 받지 못하게 되었습니다. 미국 예탁결제기관(DTCC)의 안내대로 일반적인 현금배당은 <strong>배당락일 = 배당기준일</strong>이 되었습니다. 그 전에는 배당락일이 기준일보다 하루 빨랐습니다.</p>
+  <div class="formula" aria-label="미국 배당 매수 마감 계산">
+    <code>미국(T+1): 배당락일 = 배당기준일</code>
+    <code>매수 마감 = 배당락일의 직전 영업일 정규장 마감(미국 동부시간 오후 4시)</code>
+    <code>한국 시간 = 서머타임 기간 다음 날 새벽 5시 · 그 외 기간 다음 날 새벽 6시</code>
+  </div>
+  <p>가상의 배당 일정으로 한국 투자자의 시계를 맞춰 보겠습니다. 2027년 6월 3일(목)에 배당을 선언하고, 기준일을 6월 16일(수), 지급일을 6월 30일(수)로 정한 미국 주식이 있다고 가정합니다. 6월은 미국 서머타임 기간이라 정규장은 한국 시간 밤 10시 30분에 열려 다음 날 새벽 5시에 닫힙니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead>
+        <tr><th>미국 날짜</th><th>일정</th><th>한국 시간으로 보면</th><th>배당 받나</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>6월 14일(월) 정규장</td><td>매수 체결</td><td>6/14(월) 22:30 ~ 6/15(화) 05:00</td><td class="good">받음</td></tr>
+        <tr><td>6월 15일(화) 정규장</td><td><strong>마지막 매수일</strong></td><td>6/15(화) 22:30 ~ <strong>6/16(수) 05:00</strong></td><td class="good">받음</td></tr>
+        <tr><td>6월 16일(수)</td><td>배당락일 = 배당기준일</td><td>6/16(수) 22:30 개장부터</td><td class="bad">이날 산 주식은 못 받음</td></tr>
+        <tr><td>6월 30일(수)</td><td>현지 지급일</td><td>국내 계좌 입금은 7월 1일 이후가 될 수 있음</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>표에서 보듯 한국 투자자에게 헷갈리는 지점은 날짜가 하루 밀린다는 것입니다. 한국 시간 6월 16일 새벽 4시에 체결된 주문은 미국 날짜로 6월 15일 거래라서 배당을 받지만, 한국 시간 6월 16일 밤 11시에 산 주문은 미국 6월 16일 거래라 받지 못합니다. 서머타임이 끝나는 11월부터 3월 초까지는 정규장이 한국 시간 밤 11시 30분에 열려 새벽 6시에 닫힙니다. 프리마켓·애프터마켓이나 증권사의 주간거래로 산 주문은 어느 미국 거래일로 잡히는지 증권사 안내를 확인하세요.</p>
+  <div class="callout">
+    <b>특별히 큰 배당은 예외가 있습니다.</b> 주가 대비 매우 큰 특별배당처럼 거래소가 별도 규칙을 적용하는 경우에는 배당락일이 기준일과 다르게 정해질 수 있습니다. 일반적인 분기·월 배당은 위 공식대로 보면 되지만, 특별배당은 공시된 배당락일을 그대로 따르세요.
+  </div>
+
+  <h2 id="korea">3. 한국: 결제 T+2, 기준일 하루 전이 배당락일</h2>
+  <p>한국 주식 시장은 지금도 <strong>T+2 결제</strong>입니다. 월요일에 사면 수요일에 결제가 끝납니다. 그래서 기준일에 주주명부에 오르려면 기준일 2영업일 전까지 사야 하고, 기준일 하루 전 영업일이 배당락일이 됩니다. 예를 들어 기준일이 3월 24일(수)이라면 3월 22일(월)까지 사야 하고, 3월 23일(화)이 배당락일입니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead>
+        <tr><th>비교</th><th>미국 주식</th><th>한국 주식</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>결제 주기</td><td>T+1 (2024년 5월 28일부터)</td><td>T+2</td></tr>
+        <tr><td>배당락일</td><td>배당기준일과 같은 날</td><td>배당기준일 전 영업일</td></tr>
+        <tr><td>마지막 매수일</td><td>기준일 전 영업일</td><td>기준일 2영업일 전</td></tr>
+        <tr><td>배당 주기</td><td>분기 배당이 흔함, ETF는 월배당도 많음</td><td>연 1회 결산배당 중심, 분기배당 기업 증가</td></tr>
+        <tr><td>배당액 공개 시점</td><td>배당락일 전에 선언일에 공개</td><td>절차를 개선한 회사는 배당액 확정 후 기준일</td></tr>
+        <tr><td>원천징수</td><td>미국 15% (조세조약, W-8BEN 제출 시)</td><td>15.4% (소득세 14% + 지방소득세 1.4%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>한국은 제도 자체도 바뀌고 있습니다. 예전에는 대부분 상장사가 12월 31일을 배당기준일로 두고, 배당 금액은 다음 해 2~3월에야 발표해 “얼마를 받을지 모른 채 사는” 구조였습니다. 금융위원회·법무부가 2023년 1월 발표한 배당절차 개선안에 따라, 정관을 바꾼 회사는 배당액을 먼저 확정하고 그 이후 날짜를 배당기준일로 정할 수 있게 되었습니다. 분기배당도 2025년 1월 공포된 자본시장법 개정으로 이사회가 배당액을 정한 뒤 기준일을 잡을 수 있게 됐습니다. 회사는 기준일을 정하면 그 2주 전에 공고해야 하므로, 전자공시(DART)에서 “현금·현물배당결정”과 기준일 공고를 확인하면 날짜를 알 수 있습니다.</p>
+
+  <p>공시를 읽는 순서는 간단합니다. DART에서 종목명을 검색해 “현금ㆍ현물배당결정” 공시를 열면 1주당 배당금, 시가배당률, 배당기준일, 배당금 지급 예정일이 한 표에 나옵니다. 배당기준일이 확인되면 그 날에서 2영업일을 거슬러 올라간 날이 마지막 매수일입니다. 기준일이 월요일이면 직전 목요일까지 사야 하고, 그 사이 공휴일이 끼면 하루 더 당겨집니다. 결산배당은 주주총회 결의 뒤 1개월 안에 지급하도록 되어 있어, 기준일과 지급일 사이가 미국보다 긴 편입니다.</p>
+
+  <h2 id="exdrop">4. 배당락 주가 하락: 배당 받고 바로 팔면 남을까</h2>
+  <p>배당락일에는 이론적으로 주가가 배당금만큼 낮아진 상태에서 거래가 시작됩니다. 회사 돈이 주주에게 빠져나가니 회사 가치도 그만큼 줄어든다고 보는 것입니다. 실제 주가는 시장 상황에 따라 더 빠지기도, 덜 빠지기도 하지만, 이 원리 때문에 “배당락 전날 사서 배당 받고 바로 팔기”는 공짜 수익이 되지 않습니다. 세금까지 넣으면 오히려 손해가 나는 구조입니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead>
+        <tr><th>항목 (주가 $50, 분기 배당 $0.50, 100주)</th><th class="num">달러</th><th class="num">원화 (예시 환율 1,450원)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>배당락 전날 매수 금액</td><td class="num">$5,000.00</td><td class="num">7,250,000원</td></tr>
+        <tr><td>세전 배당금 ($0.50 × 100주)</td><td class="num">$50.00</td><td class="num">72,500원</td></tr>
+        <tr><td>미국 원천징수 15%</td><td class="num">−$7.50</td><td class="num">−10,875원</td></tr>
+        <tr><td>세후 배당금</td><td class="num">$42.50</td><td class="num">61,625원</td></tr>
+        <tr><td>배당락만큼 주가 하락 ($50 → $49.50)</td><td class="num">−$50.00</td><td class="num">−72,500원</td></tr>
+        <tr><td><strong>수수료 전 손익</strong></td><td class="num"><strong>−$7.50</strong></td><td class="num"><strong>−10,875원</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>주가가 배당금만큼 정확히 빠졌다면 남는 것은 세금 15%만큼의 손실이고, 여기에 매매 수수료와 환전 비용이 더해집니다. 배당은 “주식을 들고 있는 대가로 받는 현금 흐름”이지 단기 매매로 뽑아낼 수 있는 보너스가 아닙니다. 장기 보유자에게는 배당락 직후의 일시적 하락이 큰 의미가 없고, 오히려 배당락 뒤 가격이 낮아진 날을 추가 매수 시점으로 쓰는 투자자도 많습니다. 배당 뒤 차익을 내고 팔 때는 <a class="inline" href="/articles/overseas-stock-capital-gains-tax/">해외주식 양도소득세</a>가 따로 붙는다는 점도 함께 기억하세요.</p>
+
+  <h2 id="monthly">5. 월배당 ETF 달력, 이렇게 읽으면 된다</h2>
+  <p>월배당 ETF는 매달 배당락일과 지급일이 돌아옵니다. 운용사 홈페이지의 분배(Distribution) 일정표에는 보통 Ex-Date, Record Date, Pay Date, 주당 분배금이 한 줄로 나옵니다. T+1 이후에는 Ex-Date와 Record Date가 같은 날로 찍혀 있는 것이 정상입니다. 읽을 때는 세 가지만 확인하면 됩니다.</p>
+  <ol class="steps">
+    <li><b>Ex-Date 전날이 매수 마감입니다.</b> 이번 달 분배금을 받고 싶다면 Ex-Date의 직전 미국 영업일 정규장 마감 전에 체결되어야 합니다. 한국 시간으로는 Ex-Date 당일 새벽 5시(서머타임) 또는 6시입니다.</li>
+    <li><b>Pay Date는 입금일이 아닙니다.</b> 국내 증권사 계좌에는 현지 지급일보다 하루~며칠 늦게 들어오는 경우가 많습니다. 생활비로 쓰는 월배당이라면 입금일 기준으로 가계부를 짜는 것이 안전합니다.</li>
+    <li><b>금액은 매달 바뀔 수 있습니다.</b> 월배당 ETF의 분배금은 운용 수익에 따라 달라집니다. 과거 분배금을 그대로 12배 해서 연 배당을 확정 짓지 말고 범위로 보세요.</li>
+  </ol>
+  <p>가상의 월배당 ETF를 1,000주 보유하고 주당 월 분배금이 $0.35라고 가정하면, 한 달 세전 분배금은 $350, 미국 원천징수 15%를 빼면 $297.50가 들어옵니다. 예시 환율 1,450원이면 월 약 43만 1,375원입니다. 12개월 동안 같다면 세전 $4,200(약 609만 원), 세후 $3,570(약 517만 6,500원)입니다. 이 세전 609만 원이 금융소득 2,000만 원 문턱 계산에 들어가는 금액입니다.</p>
+  <div class="info-table-wrap">
+    <table class="info-table">
+      <thead>
+        <tr><th>가상의 월배당 ETF 1,000주 · 월 $0.35</th><th class="num">1회</th><th class="num">연간 (12회)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>세전 분배금</td><td class="num">$350.00</td><td class="num">$4,200.00 (약 6,090,000원)</td></tr>
+        <tr><td>미국 원천징수 15%</td><td class="num">−$52.50</td><td class="num">−$630.00</td></tr>
+        <tr><td>세후 입금액</td><td class="num">$297.50 (약 431,375원)</td><td class="num">$3,570.00 (약 5,176,500원)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>월배당 ETF가 아니라 분기배당 주식으로 “매달 들어오는 달력”을 만드는 방법도 있습니다. 미국 분기배당 기업은 지급 월이 1·4·7·10월, 2·5·8·11월, 3·6·9·12월처럼 세 묶음으로 나뉘는 경우가 많아서, 지급 월이 서로 다른 세 종목을 섞으면 매달 한 번씩 배당이 들어옵니다. 예를 들어 종목마다 분기 세전 배당이 $120이라면 매달 세전 $120, 세후 $102가 들어오는 셈이고, 연간 세전 합계는 $1,440입니다. 다만 지급 월은 회사마다 바뀔 수 있고 배당 삭감 위험도 종목별로 다르므로, 달력보다 각 회사의 배당 지속성을 먼저 보는 것이 순서입니다.</p>
+  <p>연말에는 한 가지를 더 봐야 합니다. 12월에 배당락이 되고 지급이 1월로 넘어가는 분배금은 어느 해 금융소득으로 잡히는지에 따라 2,000만 원 문턱 판정이 달라질 수 있습니다. 문턱 근처에 있다면 증권사가 발급하는 해외주식 배당 내역의 지급일과 귀속연도를 확인하고, 필요하면 증권사나 국세청 상담으로 점검하세요. 월배당 흐름과 문턱까지 남은 금액은 <a class="inline" href="/us-dividend-calculator/">미국주식 배당·세금 계산기</a>로 바로 계산할 수 있습니다.</p>
+
+  <div class="article-cta">
+    <div>
+      <strong>월배당 목표에 필요한 투자금 계산하기</strong>
+      <p>원하는 세후 월배당을 넣으면 15% 원천징수 전 필요한 배당과 투자 원금을 역산하고, 2,000만 원 문턱까지 보여 드립니다.</p>
+    </div>
+    <a class="cta" href="/us-dividend-calculator/">미국주식 배당·세금 계산기 열기 <span aria-hidden="true">→</span></a>
+  </div>
+
+  <h2 id="checklist">6. 배당 보고 사기 전 체크리스트</h2>
+  <ol class="steps">
+    <li><b>기준일이 아니라 배당락일을 봅니다.</b> 미국은 배당락일 = 기준일이라 “기준일에 사면 된다”고 착각하기 쉽습니다. 기준일 당일에 산 주식은 배당을 받지 못합니다.</li>
+    <li><b>한국 시간으로 바꿔 봅니다.</b> 미국 마지막 매수일의 정규장은 한국 시간 다음 날 새벽에 끝납니다. 주문 체결 시각이 미국 날짜로 언제인지 확인하세요.</li>
+    <li><b>미국 공휴일과 주말을 뺍니다.</b> “전 영업일”은 미국 시장이 열린 날 기준입니다. 배당락일이 월요일이면 마지막 매수일은 그 전 금요일이고, 그 금요일이 휴장이면 목요일입니다.</li>
+    <li><b>한국 주식은 회사별 기준일을 확인합니다.</b> 배당절차를 바꾼 회사는 결산배당 기준일이 12월 31일이 아닐 수 있습니다. DART의 배당 결정·기준일 공고가 기준입니다.</li>
+    <li><b>배당락 하락과 세금을 함께 계산합니다.</b> 배당을 노린 단기 매매는 주가 하락과 15% 세금 때문에 손해가 나기 쉽습니다.</li>
+    <li><b>W-8BEN 상태를 점검합니다.</b> 일정을 맞춰 샀는데 30%가 떼였다면 W-8BEN이 만료됐을 수 있습니다. 세금 구조는 <a class="inline" href="/articles/us-dividend-tax-15-percent/">미국 배당주 세금 해설</a>을 참고하세요.</li>
+  </ol>
+
+  <h2 id="faq">7. 자주 묻는 질문</h2>
+  <div class="faq">
+    <details>
+      <summary><span class="qmark">Q1.</span>미국 주식 배당을 받으려면 언제까지 사야 하나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">배당락일 전 영업일의 미국 정규장이 끝나기 전까지 체결되어야 합니다. 2024년 5월 28일 T+1 결제 전환 이후 미국은 배당락일과 배당기준일이 같은 날이므로, 기준일 하루 전(영업일 기준)까지 사면 됩니다. 한국 시간으로는 미국 정규장 마감이 서머타임 기간 새벽 5시, 그 외 기간 새벽 6시이므로 날짜가 하루 밀린다는 점을 주의하세요.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q2.</span>배당락일에 팔아도 배당을 받나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">받습니다. 배당락일 전날까지 산 주식은 배당락일 당일이나 그 이후에 팔아도 기준일 주주로 확정되어 배당을 받습니다. 배당락일에 새로 산 사람은 배당을 받지 못합니다. 다만 배당락일에는 이론적으로 배당금만큼 주가가 낮아져 시작하므로, 배당을 받고 바로 파는 것만으로 이익이 생기지는 않습니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q3.</span>한국 주식은 이제 12월 말에 사지 않아도 배당을 받나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">회사마다 다릅니다. 2023년 배당절차 개선 이후 정관을 바꾼 상장사는 주주총회나 이사회에서 배당액을 먼저 정한 뒤 그 이후 날짜를 배당기준일로 정할 수 있습니다. 이런 회사는 결산배당 기준일이 2~4월로 정해지기도 하고, 기존처럼 12월 31일을 유지하는 회사도 있습니다. 전자공시(DART)의 배당 결정·기준일 공고를 확인해야 정확합니다.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q4.</span>미국 배당금은 지급일에 바로 들어오나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">국내 증권사 계좌에는 미국 현지 지급일보다 늦게 들어오는 경우가 많습니다. 해외 보관기관과 한국예탁결제원을 거쳐 증권사에 전달되기 때문이며, 하루에서 며칠 차이가 나고 휴일이 끼면 더 늦어질 수 있습니다. 입금 시점과 원화 자동환전 여부는 증권사마다 다르므로 증권사 공지를 확인하세요.</div>
+    </details>
+    <details>
+      <summary><span class="qmark">Q5.</span>월배당 ETF는 매달 같은 날 배당락이 되나요?<svg class="arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="faq-a">대부분 일정한 패턴을 따르지만 매달 날짜가 같지는 않습니다. 운용사가 연초에 1년치 분배 일정을 미리 공지하기도 하고, 매달 선언일에 그달 배당락일과 지급일을 발표하기도 합니다. 주말과 미국 공휴일에 따라 날짜가 바뀌고 분배금 금액도 매달 달라질 수 있으니 운용사 홈페이지의 분배 일정표를 기준으로 확인하세요.</div>
+    </details>
+  </div>
+
+  <div class="sources">
+    <strong>근거 법령·출처</strong> · 미국 SEC 증권거래법 Rule 15c6-1 개정(T+1 결제, 2024-05-28 시행) · 미국 예탁결제기관 DTCC T+1 배당 처리 안내(배당락일 = 기준일) · 상법 제354조(주주명부의 폐쇄·기준일)·제464조의2(이익배당의 지급시기) · 자본시장과 금융투자업에 관한 법률 제165조의12(분기배당, 법률 제20718호, 2025-01-21 공포) · 금융위원회·법무부 배당절차 개선방안(2023-01-31) · 한·미 조세조약 제12조 · 소득세법 제129조(원천징수세율) · 국가법령정보센터(law.go.kr). 이 글은 일반적인 정보 제공을 위한 해설이며 법률·세무 자문이 아닙니다.
+  </div>
+
+
+  <div class="byline" aria-label="작성 및 검수 정보">
+    <div><strong>작성</strong> · 제아코 금융 도구 팀</div>
+    <div><strong>편집</strong> · 제아코 부자만들기 편집</div>
+    <div><strong>검수</strong> · 법령 원문·기관 안내 대조(작성일 기준)</div>
+    <div><strong>최초 작성·최종 수정</strong> · 2027-01-01</div>
+    <div>이 글은 2027년 1월 1일까지 공표된 법령·고시·기관 안내를 기준으로 작성했으며, 기준일 이후 개정은 반영해 갱신합니다.</div>
+  </div>
+</article>
+
+<section class="related-block" aria-labelledby="related-title">
+  <div class="sec-head">
+    <h2 id="related-title">함께 읽으면 좋은 글</h2>
+    <p>받은 배당의 세금과 매도 차익 세금까지 이어서 확인해 보세요.</p>
+  </div>
+  <div class="cards-grid">
+    <a class="link-card" href="/articles/us-dividend-tax-15-percent/">
+      <span class="tag blue">배당세금</span>
+      <strong>미국 배당주 세금 15%, 한국에서 또 떼나? 금융소득 2천만 원 종합과세까지</strong>
+      <small>받은 배당에서 15%가 빠지는 이유와 2,000만 원을 넘을 때의 세금을 계산합니다.</small>
+    </a>
+    <a class="link-card" href="/articles/overseas-stock-capital-gains-tax/">
+      <span class="tag blue">양도소득세</span>
+      <strong>해외주식 양도소득세 22%, 250만 원 공제와 5월 신고·손익통산</strong>
+      <small>배당락 뒤 매도 차익에 붙는 양도소득세와 손익통산 방법을 정리했습니다.</small>
+    </a>
+    <a class="link-card" href="/articles/isa-pension-irp-2027-order/">
+      <span class="tag blue">절세 계좌</span>
+      <strong>2027 ISA·연금저축·IRP 세액공제 900만 원, 어떤 순서로 채워야 유리한가</strong>
+      <small>월배당 ETF를 어느 계좌에서 모을지 판단할 때 참고하세요.</small>
+    </a>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span>© 2027 제아코 부자만들기 · 실전 해설 아티클 · 최종 업데이트: 2027-01-01</span>
+    <span class="foot-links">
+      <a href="/">홈</a>
+      <a href="/#tools">계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/articles/">아티클</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/contact/">문의</a>
+      <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">블로그</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -484,6 +484,14 @@
     html{scroll-behavior:auto}
     .bar-track i{transition:none}
   }
+  /* ---------- 사용법·계산 원리 섹션 ---------- */
+  .howto-steps{counter-reset:hs; display:flex; flex-direction:column; gap:9px; margin-top:12px; padding-left:0; list-style:none}
+  .howto-steps li{counter-increment:hs; position:relative; padding-left:30px; font-size:14px; color:var(--ink-2); line-height:1.65}
+  .howto-steps li::before{content:counter(hs); position:absolute; left:0; top:.2em; width:21px; height:21px; border-radius:7px; background:var(--brand-soft); color:var(--brand-dark); font-size:11.5px; font-weight:800; display:inline-grid; place-items:center}
+  .howto-steps li strong{color:var(--ink)}
+  .howto .mini-table-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch}
+  .howto .mini-table{min-width:520px}
+  .howto .mini-table td.txt{text-align:left}
 </style>
 </head>
 <body>
@@ -1001,6 +1009,69 @@
     </div>
   </section>
 
+  <!-- ============ 10. 사용법·계산 원리 ============ -->
+  <section class="card howto" id="howto" aria-labelledby="howto-title">
+    <div class="sec-title">
+      <h2 id="howto-title"><span class="sec-num">10</span>이 계산기 사용법과 계산 원리</h2>
+      <span class="sec-sub">입력 순서 · 공식 · 5년 예시</span>
+    </div>
+    <p class="sec-desc">이 계산기는 "올해 쓸 수 있는 돈을 세 계좌에 어떻게 나누면 세후로 가장 많이 남나"를 한 화면에서 비교합니다. 입력 칸이 많아 보이지만 순서대로 채우면 2분이면 끝납니다. 숫자가 나오는 공식과, 계산기 밖에서 꼭 따로 따져야 할 부분까지 정리했습니다.</p>
+
+    <h3 class="sub-h3">사용 방법</h3>
+    <ol class="howto-steps">
+      <li><strong>총급여 구간을 고르거나 총급여를 직접 넣습니다.</strong> 직접 넣으면 5,500만 원을 기준으로 16.5%·13.2% 구간이 자동으로 정해집니다. 연봉이 아니라 비과세를 뺀 총급여 기준입니다.</li>
+      <li><strong>만 15~34세라면 청년 체크를 켭니다.</strong> 계산에 차이가 생기는 것은 총급여 5,500만 원 초과 구간뿐입니다. 이때는 IRP 납입분에 16.5%를 적용하고 IRP부터 900만 원을 채우는 순서로 바뀝니다. 5,500만 원 이하라면 원래 16.5%라 결과가 같습니다.</li>
+      <li><strong>연간 저축·투자 가능 금액과 ISA 유형을 고릅니다.</strong> 연간 금액은 매년 새로 넣을 돈입니다. 서민형은 직전 과세기간 총급여 5,000만 원 이하 등 요건이 있어, 총급여를 넣으면 해당 여부를 안내합니다.</li>
+      <li><strong>수익률(0~15%)과 기간(3·5·10년)을 정합니다.</strong> 세 전략에 같은 수익률을 씌워 세금 차이만 비교하는 구조라, 낙관적인 숫자보다 실제로 기대하는 보수적인 숫자를 넣는 편이 판단에 도움이 됩니다.</li>
+      <li><strong>올해 이미 넣은 연금저축·IRP 금액이 있으면 적습니다.</strong> 그 금액만큼 올해 세액공제 한도에서 빼고 남는 돈을 ISA로 보냅니다. 다음 해부터는 한도가 다시 900만 원으로 잡힙니다.</li>
+      <li><strong>결과는 2번 로드맵 → 3번 절세 효과 → 4번 비교표 순으로 읽습니다.</strong> 로드맵은 올해 어디에 얼마를 넣을지, 절세 효과는 세액공제·ISA 절세·연금 전환 보너스를, 비교표는 기간이 끝난 뒤 세 전략의 최종 세후 자산을 보여 줍니다.</li>
+    </ol>
+
+    <h3 class="sub-h3">계산 예시 — 총급여 6,000만 원, 연 1,500만 원, 5년</h3>
+    <p class="sec-desc">총급여 6,000만 원(13.2% 구간), 청년 아님, 연 1,500만 원, 일반형 ISA, 연 5%, 5년, 올해 연금저축 기납입 200만 원으로 넣은 결과입니다.</p>
+    <div class="mini-table-wrap">
+      <table class="mini-table">
+        <thead><tr><th>연도</th><th>연금저축</th><th>IRP</th><th>ISA</th><th>세액공제</th></tr></thead>
+        <tbody>
+          <tr><td>1년차 (기납입 200만 원 반영)</td><td>400만 원</td><td>300만 원</td><td>800만 원</td><td>924,000원</td></tr>
+          <tr><td>2~5년차 (매년)</td><td>600만 원</td><td>300만 원</td><td>600만 원</td><td>1,188,000원</td></tr>
+          <tr><td><b>5년 합계</b></td><td>2,800만 원</td><td>1,500만 원</td><td>3,200만 원</td><td><b>5,676,000원</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc">5년 뒤 연금계좌 잔액은 49,664,652원이고, 연금으로 받을 때 5.5%(2,731,556원)를 뺀다고 봅니다. ISA는 원금 3,200만 원이 37,364,040원으로 불어나 이익이 5,364,040원인데, 일반형 비과세 200만 원을 넘는 3,364,040원에만 9.9%(333,040원)가 붙어 세후 37,031,000원이 남습니다.</p>
+    <div class="mini-table-wrap">
+      <table class="mini-table">
+        <thead><tr><th>5년 후 (연 5%)</th><th>일반 계좌</th><th>연금저축+IRP만</th><th>추천 분산 전략</th></tr></thead>
+        <tbody>
+          <tr><td>최종 세후 자산 (세액공제 포함)</td><td>8,507만 원</td><td>8,910만 원</td><td><b>8,964만 원</b></td></tr>
+          <tr><td>일반 계좌 대비</td><td>—</td><td>+4,026,464원</td><td><b>+4,568,490원</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc">추천 전략이 일반 계좌보다 약 457만 원 많습니다. 가장 큰 몫은 5년간 받은 세액공제 567만 6,000원이고, 연금으로 받을 때 떼는 5.5%(약 273만 원)가 그 일부를 다시 가져갑니다. 연금계좌만 쓰는 전략과의 차이(약 54만 원)는 남는 돈을 일반 계좌 대신 ISA에 둔 효과로, 3번 카드의 'ISA 절세액' 542,026원과 같은 값입니다. 만기 ISA 세후 잔액을 연금계좌로 옮기면 10%가 3,703만 원이라 상한 300만 원에 걸리고, 13.2%를 곱한 <strong>396,000원</strong>을 그해 연말정산에서 더 돌려받을 수 있습니다(비교표 합계에는 넣지 않음).</p>
+
+    <h3 class="sub-h3">계산 공식 한눈에</h3>
+    <ul class="info-list">
+      <li><strong>연금계좌 배분:</strong> 연금저축 = min(연간 금액, 600만 원 − 올해 연금저축 기납입액), IRP = min(남은 금액, 900만 원 − 기납입 합계 − 새 연금저축). 청년이면서 5,500만 원 초과 구간이면 IRP에 먼저 900만 원까지 넣습니다.</li>
+      <li><strong>세액공제:</strong> 연금저축 납입 × 공제율 + IRP 납입 × 공제율(청년 우대 시 16.5%). 환급액은 재투자하지 않고 현금으로 더합니다.</li>
+      <li><strong>일반 계좌:</strong> 매년 (잔액 + 납입) × (1 + 수익률 × (1 − 15.4%)). 수익이 날 때마다 15.4%를 떼인다고 보는 방식입니다.</li>
+      <li><strong>ISA:</strong> 계좌 안에서는 세금 없이 (잔액 + 납입) × (1 + 수익률)로 불린 뒤, 만기에 max(0, 잔액 − 원금 − 비과세 한도) × 9.9%를 뺍니다. 생산적금융 ISA는 0원으로 계산합니다. ISA 납입은 연 2,000만 원, 총 1억 원(생산적금융 ISA 2억 원)을 넘지 않게 자르고, 넘치는 돈은 일반 계좌로 보냅니다.</li>
+      <li><strong>연금계좌 인출:</strong> 만기 잔액 전체(세액공제 받은 원금 + 운용수익) × (1 − 5.5%). 세액공제를 받은 원금도 나중에 연금소득세 대상이 되기 때문입니다.</li>
+      <li><strong>ISA 연금 전환 보너스:</strong> min(ISA 세후 잔액 × 10%, 300만 원) × 기본 공제율(16.5% 또는 13.2%).</li>
+    </ul>
+
+    <h3 class="sub-h3">결과를 볼 때 주의할 점</h3>
+    <ul class="info-list">
+      <li><strong>꺼낼 수 있는 시점이 다른 돈을 한 줄에 놓았습니다.</strong> 비교표의 '최종 세후 자산'은 기간이 끝난 시점 금액이지만, 그중 연금계좌 몫은 만 55세 이후에야 연금으로 꺼낼 수 있습니다. 5년 뒤 집값이나 결혼 자금으로 쓸 돈이라면 연금계좌 비중을 줄여서 다시 계산해 보세요.</li>
+      <li><strong>연금소득세 5.5%는 만 55~69세 수령 기준입니다.</strong> 수령을 늦추면 나이에 따라 세율이 더 낮아질 수 있고, 반대로 사적연금이 연 1,500만 원을 넘으면 종합과세나 16.5% 분리과세를 골라야 해 세금이 커질 수 있습니다. 계산기는 한 가지 세율만 씁니다.</li>
+      <li><strong>세액공제는 낼 세금이 있어야 돌려받습니다.</strong> 계산기는 결정세액이 세액공제보다 크다고 가정합니다. 다른 공제가 많아 결정세액이 100만 원뿐이라면 900만 원을 채워도 그 이상은 돌려받지 못하니, 작년 원천징수영수증의 결정세액을 먼저 확인하세요.</li>
+      <li><strong>세 계좌에 같은 수익률을 씌웠습니다.</strong> 실제로는 IRP의 위험자산 한도(원칙 70%), 생산적금융 ISA의 국내 자산 제한 때문에 같은 상품을 담지 못할 수 있습니다. 계좌마다 기대 수익률이 다르다면 결과 차이도 달라집니다.</li>
+      <li><strong>DC형 퇴직연금에 본인이 더 넣은 돈도 같은 한도를 씁니다.</strong> 회사 DC형 계좌에 근로자가 추가로 납입한 금액은 IRP와 함께 연금계좌 세액공제 한도(합산 900만 원)에 들어갑니다. 그런 금액이 있다면 'IRP 기납입액' 칸에 더해 넣어야 한도가 정확히 계산됩니다.</li>
+      <li><strong>5·10년 결과는 ISA를 한 번도 해지하지 않는다는 가정입니다.</strong> 3년마다 만기 해지 후 재가입하거나 연금 전환을 반복하면 비과세 한도와 전환 보너스를 여러 번 받을 수 있어 실제 절세 효과는 더 커질 수 있습니다.</li>
+    </ul>
+  </section>
+
   <!-- ============ 관련 글·도구 ============ -->
   <section class="card" id="related" aria-labelledby="related-title">
     <div class="sec-title"><h2 id="related-title">같이 보면 좋은 글과 도구</h2></div>
@@ -1035,6 +1106,7 @@
       <a href="/guide/">이용 가이드</a>
       <a href="/about/">사이트 소개</a>
       <a href="/privacy/">개인정보처리방침</a>
+      <a href="/contact/">문의</a>
       <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">제아코 부자만들기 블로그</a>
     </span>
   </div>

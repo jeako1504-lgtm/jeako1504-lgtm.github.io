@@ -521,6 +521,14 @@
     .cmp-row.rates .cmp-key::before{content:none}
     .cmp-row.rates .cmp-new-col{background:#f3f8ff; border-radius:8px; padding:6px 8px; margin-top:3px}
   }
+  /* ---------- 사용법·계산 원리 섹션 ---------- */
+  .howto-steps{counter-reset:hs; display:flex; flex-direction:column; gap:9px; margin-top:12px; padding-left:0; list-style:none}
+  .howto-steps li{counter-increment:hs; position:relative; padding-left:30px; font-size:14px; color:var(--ink-2); line-height:1.65}
+  .howto-steps li::before{content:counter(hs); position:absolute; left:0; top:.2em; width:21px; height:21px; border-radius:7px; background:var(--brand-soft); color:var(--brand-dark); font-size:11.5px; font-weight:800; display:inline-grid; place-items:center}
+  .howto-steps li strong{color:var(--ink)}
+  .howto .mini-table-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch}
+  .howto .mini-table{min-width:520px}
+  .howto .mini-table td.txt{text-align:left}
 </style>
 <style>
 /* ---------- 7th tool additions ---------- */
@@ -1290,6 +1298,69 @@
     </div>
   </section>
 
+  <!-- ============ 8. 사용법·계산 예시 ============ -->
+  <section class="card howto" id="howto" aria-labelledby="howto-title">
+    <div class="sec-title">
+      <h2 id="howto-title"><span class="sec-num">8</span>이 계산기 사용법과 계산 예시</h2>
+      <span class="sec-sub">입력 순서 · 한 사람의 퇴직금 따라가기</span>
+    </div>
+    <p class="sec-desc">공식은 4번 표와 '계산 가정과 한계'에 모두 적어 두었으니, 여기서는 실제 퇴사를 앞둔 사람이 어떤 서류에서 어떤 숫자를 꺼내 넣는지, 결과를 어떤 순서로 확인하는지, 그리고 한 사람의 퇴직금을 처음부터 끝까지 계산기와 똑같이 따라간 예시를 정리했습니다.</p>
+
+    <h3 class="sub-h3">사용 방법</h3>
+    <ol class="howto-steps">
+      <li><strong>입사일과 퇴사일을 넣습니다.</strong> 퇴사일은 마지막으로 일한 날이 아니라 <strong>그다음 날(퇴직일)</strong>입니다. 2월 28일까지 근무했다면 3월 1일을 넣어야 재직일수와 평균임금 3개월 기간이 맞게 잡힙니다. 입력하면 바로 아래에 재직일수, 세법상 근속연수, 평균임금 산정 기간과 총일수가 표시됩니다.</li>
+      <li><strong>퇴직 전 3개월 급여를 넣습니다.</strong> 매달 같은 월급이면 '월급으로 입력', 연장·야간수당 때문에 달마다 다르면 급여명세서 3장의 세전 지급 합계를 '3개월 총액'으로 넣습니다. 회사가 매달 임금으로 지급하는 식대 같은 수당도 함께 넣는 것이 일반적입니다.</li>
+      <li><strong>상여금과 전년도 연차수당을 넣습니다.</strong> 최근 1년간 받은 정기 상여의 연간 합계, 그리고 작년에 발생해 지급된 미사용 연차수당입니다. 퇴사하면서 새로 받는 올해 연차수당은 이 칸에 넣지 않고 연차수당 탭에서 따로 계산합니다.</li>
+      <li><strong>통상임금을 넣어 바닥을 확인합니다.</strong> 기본급과 매달 고정으로 나오는 수당의 합을 월 통상임금에 넣으면, 평균임금이 그보다 낮을 때 자동으로 통상임금을 씁니다. '평균임금 비교 결과' 줄에 어느 쪽이 적용됐는지 나옵니다.</li>
+      <li><strong>결과는 세전 → 세금 → IRP 순서로 읽습니다.</strong> 세전 퇴직금, 세후 퇴직금(일시금), 실효세율이 먼저 나오고, '퇴직소득세 계산 과정' 표에서 근속연수공제부터 지방소득세까지 단계별 금액을, 그 아래 표에서 IRP 연금 수령 시 세금을 비교합니다.</li>
+      <li><strong>연차수당 탭에서 남은 연차를 정산합니다.</strong> 미사용 일수를 직접 넣거나, 이미 쓴 일수를 넣고 입사일 기준 자동 계산을 켭니다. 2번 요약에서 세후 퇴직금과 연차수당을 합친 '총 퇴사 정산금'을 확인할 수 있습니다.</li>
+    </ol>
+
+    <h3 class="sub-h3">계산 예시 — 약 8년 근무, 월급 420만 원</h3>
+    <p class="sec-desc">입사일 2019년 3월 4일, 2027년 2월 28일까지 근무(퇴사일 2027년 3월 1일), 월 세전 급여 420만 원, 연간 상여금 600만 원, 전년도 연차수당 48만 원, 월 통상임금 380만 원으로 넣은 결과입니다.</p>
+    <div class="mini-table-wrap">
+      <table class="mini-table">
+        <thead><tr><th>단계</th><th>계산</th><th>금액</th></tr></thead>
+        <tbody>
+          <tr><td>재직일수 · 근속연수</td><td class="txt">2019.3.4 ~ 2027.3.1 = 2,919일 · 근속 96개월 → 8년</td><td>2,919일</td></tr>
+          <tr><td>3개월 임금총액</td><td class="txt">420만 × 3 + 상여 600만 × 3/12 + 연차수당 48만 × 3/12</td><td>14,220,000원</td></tr>
+          <tr><td>1일 평균임금</td><td class="txt">14,220,000원 ÷ 90일 (2026.12.1 ~ 2027.2.28)</td><td>158,000원</td></tr>
+          <tr><td>1일 통상임금 (비교)</td><td class="txt">380만 ÷ 209 × 8 → 평균임금이 더 커서 평균임금 적용</td><td>145,454원</td></tr>
+          <tr><td><b>세전 퇴직금</b></td><td class="txt">158,000원 × 30 × 2,919 ÷ 365</td><td><b>37,907,013원</b></td></tr>
+          <tr><td>근속연수공제</td><td class="txt">500만 + 200만 × (8 − 5)</td><td>11,000,000원</td></tr>
+          <tr><td>환산급여</td><td class="txt">(37,907,013 − 11,000,000) ÷ 8 × 12</td><td>40,360,519원</td></tr>
+          <tr><td>환산급여공제</td><td class="txt">800만 + (40,360,519 − 800만) × 60%</td><td>27,416,311원</td></tr>
+          <tr><td>과세표준 · 환산산출세액</td><td class="txt">12,944,208원 × 6%</td><td>776,652원</td></tr>
+          <tr><td>퇴직소득세 · 지방소득세</td><td class="txt">776,652 ÷ 12 × 8 = 517,768원 · 그 10%</td><td>517,768원 · 51,776원</td></tr>
+          <tr><td><b>세후 퇴직금 (일시금)</b></td><td class="txt">37,907,013 − 569,544 · 실효세율 1.50%</td><td><b>37,337,469원</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc">퇴직금 3,790만 원에 세금이 57만 원밖에 안 붙는 이유는 연분연승 구조 때문입니다. 8년 치 퇴직금을 1년 치(환산급여 약 4,036만 원)로 바꿔 계산하고, 근속연수공제와 환산급여공제를 빼면 과세표준이 약 1,294만 원으로 가장 낮은 6% 구간에 들어갑니다. 이 퇴직금을 IRP로 옮겨 연금 1~10년차에 받으면 세금은 398,680원으로 170,864원 줄고, 21년차 이후에 받는 몫은 284,772원까지 내려갑니다.</p>
+    <p class="sec-desc">연차수당 탭에 같은 통상임금 380만 원과 미사용 7일을 넣으면 시간급 18,181원, 1일 통상임금 145,454원으로 <strong>1,018,178원</strong>(세전)이 나오고, 2번 요약의 총 퇴사 정산금은 37,337,469원 + 1,018,178원 = <strong>38,355,647원</strong>입니다. 자동 계산을 켜면 이 근속 기간(7년 이상 8년 미만)에 맞는 연차 18일이 기준으로 잡힙니다.</p>
+
+    <div class="mini-table-wrap">
+      <table class="mini-table">
+        <thead><tr><th>같은 사람, 조건을 바꾸면</th><th>1일 기준임금</th><th>세전 퇴직금</th></tr></thead>
+        <tbody>
+          <tr><td>위 예시 (평균임금 적용)</td><td>158,000원</td><td>37,907,013원</td></tr>
+          <tr><td>상여·연차수당 없음, 월급 = 통상임금 420만 원</td><td>160,765원 (통상임금 적용)</td><td>38,570,386원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc">두 번째 줄은 상여 없이 월급만 받는 경우입니다. 3개월 420만 원 × 3 ÷ 90일로 구한 평균임금은 140,000원인데, 통상임금 420만 ÷ 209 × 8 = 160,765원이 더 커서 통상임금이 적용됩니다. 통상임금 칸을 0으로 두었다면 퇴직금이 그만큼 낮게 나왔을 것입니다.</p>
+
+    <h3 class="sub-h3">결과를 볼 때 주의할 점</h3>
+    <ul class="info-list">
+      <li><strong>퇴사일을 하루만 잘못 넣어도 숫자가 바뀝니다.</strong> 마지막 근무일을 퇴사일 칸에 넣으면 재직일수가 하루 줄고 평균임금 산정 기간도 하루 앞당겨집니다. 근속이 딱 1년이나 딱 ○년에 걸린 사람은 이 하루로 퇴직금 발생 여부나 근속연수가 달라질 수 있습니다.</li>
+      <li><strong>같은 월급이어도 퇴사 시기에 따라 평균임금이 다릅니다.</strong> 3개월 총일수가 89~92일로 달라지기 때문입니다. 위 예시의 임금총액 1,422만 원을 90일로 나누면 158,000원이지만, 92일로 나누면 154,565원입니다. 31일이 많은 달이 끼는 기간일수록 1일 평균임금이 조금 낮아집니다.</li>
+      <li><strong>통상임금에 어떤 수당을 넣을지는 회사 기준을 확인하세요.</strong> 2024년 12월 대법원 전원합의체 판결로 재직 조건이 붙은 정기상여금도 통상임금에 들어갈 수 있다는 방향으로 판례가 바뀌었습니다. 회사가 통상임금을 어떻게 산정하는지에 따라 위의 '통상임금 바닥'과 연차수당이 달라질 수 있습니다.</li>
+      <li><strong>회사에서 받는 원천징수영수증과 대조하세요.</strong> 퇴직소득 원천징수영수증에는 근속연수, 환산급여, 산출세액이 칸별로 적혀 있어 이 계산기의 '퇴직소득세 계산 과정' 표와 한 줄씩 맞춰 볼 수 있습니다. IRP로 이전했다면 당장 떼인 세금이 없고 이연퇴직소득세로 기재되는 것이 정상입니다.</li>
+      <li><strong>퇴직소득은 근로소득 연말정산과 섞이지 않습니다.</strong> 퇴직금은 분류과세라 회사가 원천징수를 제대로 했다면 보통 따로 신고할 일이 없습니다. 반면 퇴사하며 받는 연차수당은 근로소득이라 퇴사월 급여와 함께 4대보험·소득세가 빠지고, 퇴사월 연말정산에서 세금이 다시 맞춰집니다.</li>
+      <li><strong>중간정산을 받았다면 입사일을 바꿔 넣어야 합니다.</strong> 퇴직금 중간정산을 받은 사람은 정산 이후부터 계속근로기간이 새로 시작되므로, 입사일 칸에 원래 입사일이 아니라 중간정산 기준일 다음 날을 넣어야 실제와 비슷한 금액이 나옵니다.</li>
+    </ul>
+  </section>
+
   <!-- ============ 관련 글·도구 ============ -->
   <section class="card" id="related" aria-labelledby="related-title">
     <div class="sec-title"><h2 id="related-title">같이 보면 좋은 글과 도구</h2></div>
@@ -1328,6 +1399,7 @@
       <a href="/guide/">이용 가이드</a>
       <a href="/about/">사이트 소개</a>
       <a href="/privacy/">개인정보처리방침</a>
+      <a href="/contact/">문의</a>
       <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">제아코 부자만들기 블로그</a>
     </span>
   </div>
