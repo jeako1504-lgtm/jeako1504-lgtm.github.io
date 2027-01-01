@@ -368,6 +368,9 @@
     .hub-card:hover{transform:none}
   }
 
+  .diagram{margin:18px 0}
+  .diagram img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+  .diagram figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center;line-height:1.6}
 </style>
 </head>
 <body>
@@ -389,6 +392,7 @@
       <a href="/guide/">가이드</a>
       <a href="/articles/" aria-current="page">아티클</a>
       <a href="/about/">소개</a>
+      <a href="/contact/">문의</a>
     </nav>
   </div>
 </header>
@@ -488,6 +492,7 @@
       </tbody>
     </table>
   </div>
+  <figure class="diagram"><img src="/assets/diagrams/dividend-ex-date-us-vs-korea.svg" alt="미국과 한국 배당락일 비교도: 미국은 T+1 결제라 배당기준일 6월 16일(수)이 곧 배당락일이고 마지막 매수일은 6월 15일(화), 한국은 T+2 결제라 기준일 3월 24일(수)의 전 영업일인 3월 23일(화)이 배당락일이고 마지막 매수일은 3월 22일(월)" width="800" height="470" loading="lazy"><figcaption>결제 주기만큼 기준일에서 거슬러 올라간 날이 매수 마감이라, 미국은 배당락일과 기준일이 같고 한국은 하루 앞섭니다.</figcaption></figure>
   <p>한국은 제도 자체도 바뀌고 있습니다. 예전에는 대부분 상장사가 12월 31일을 배당기준일로 두고, 배당 금액은 다음 해 2~3월에야 발표해 “얼마를 받을지 모른 채 사는” 구조였습니다. 금융위원회·법무부가 2023년 1월 발표한 배당절차 개선안에 따라, 정관을 바꾼 회사는 배당액을 먼저 확정하고 그 이후 날짜를 배당기준일로 정할 수 있게 되었습니다. 분기배당도 2025년 1월 공포된 자본시장법 개정으로 이사회가 배당액을 정한 뒤 기준일을 잡을 수 있게 됐습니다. 회사는 기준일을 정하면 그 2주 전에 공고해야 하므로, 전자공시(DART)에서 “현금·현물배당결정”과 기준일 공고를 확인하면 날짜를 알 수 있습니다.</p>
 
   <p>공시를 읽는 순서는 간단합니다. DART에서 종목명을 검색해 “현금ㆍ현물배당결정” 공시를 열면 1주당 배당금, 시가배당률, 배당기준일, 배당금 지급 예정일이 한 표에 나옵니다. 배당기준일이 확인되면 그 날에서 2영업일을 거슬러 올라간 날이 마지막 매수일입니다. 기준일이 월요일이면 직전 목요일까지 사야 하고, 그 사이 공휴일이 끼면 하루 더 당겨집니다. 결산배당은 주주총회 결의 뒤 1개월 안에 지급하도록 되어 있어, 기준일과 지급일 사이가 미국보다 긴 편입니다.</p>

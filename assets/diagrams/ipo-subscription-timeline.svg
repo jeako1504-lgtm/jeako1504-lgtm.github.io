@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" role="img" aria-labelledby="t d">
+<title id="t">공모주 청약부터 환불까지 일정 예시</title>
+<desc id="d">제이앤티지 2027년 1월 예정 일정: 1월 4~8일 기관 수요예측, 1월 12일 확정 공모가 공고, 1월 13일(수)~14일(목) 일반청약, 마감 후 2영업일인 1월 18일(월) 환불·납입, 그 뒤 상장. 주말이 끼어 증거금이 1월 13일부터 18일까지 묶인다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="800" height="410" fill="#ffffff"/>
+<text x="30" y="38" font-size="21" font-weight="700" fill="#0e1b33" text-anchor="start">공모주 청약 일정 한눈에 보기</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">예시: 제이앤티지 2027년 1월 예정 일정(2026년 12월 25일 기준, 바뀔 수 있음)</text>
+<rect x="31" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="50.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">4</text>
+<text x="50.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">월</text>
+<rect x="71" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="90.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">5</text>
+<text x="90.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">화</text>
+<rect x="111" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="130.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">6</text>
+<text x="130.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">수</text>
+<rect x="151" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="170.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">7</text>
+<text x="170.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">목</text>
+<rect x="191" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="210.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">8</text>
+<text x="210.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">금</text>
+<rect x="231" y="236" width="38" height="50" rx="6" fill="#e9edf3" stroke="#dfe6f1" stroke-width="1"/>
+<text x="250.0" y="258" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">9</text>
+<text x="250.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">토</text>
+<rect x="271" y="236" width="38" height="50" rx="6" fill="#e9edf3" stroke="#dfe6f1" stroke-width="1"/>
+<text x="290.0" y="258" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">10</text>
+<text x="290.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">일</text>
+<rect x="311" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="330.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">11</text>
+<text x="330.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">월</text>
+<rect x="351" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="370.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">12</text>
+<text x="370.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">화</text>
+<rect x="391" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="410.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">13</text>
+<text x="410.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">수</text>
+<rect x="431" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="450.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">14</text>
+<text x="450.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">목</text>
+<rect x="471" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="490.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">15</text>
+<text x="490.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">금</text>
+<rect x="511" y="236" width="38" height="50" rx="6" fill="#e9edf3" stroke="#dfe6f1" stroke-width="1"/>
+<text x="530.0" y="258" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">16</text>
+<text x="530.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">토</text>
+<rect x="551" y="236" width="38" height="50" rx="6" fill="#e9edf3" stroke="#dfe6f1" stroke-width="1"/>
+<text x="570.0" y="258" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">17</text>
+<text x="570.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">일</text>
+<rect x="591" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="610.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">18</text>
+<text x="610.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">월</text>
+<rect x="631" y="236" width="38" height="50" rx="6" fill="#ffffff" stroke="#dfe6f1" stroke-width="1"/>
+<text x="650.0" y="258" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">19</text>
+<text x="650.0" y="277" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">화</text>
+<text x="30" y="228" font-size="14" font-weight="700" fill="#64748b" text-anchor="start">1월</text>
+<rect x="32" y="150" width="196" height="40" rx="8" fill="#e8efff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="130.0" y="176" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">기관 수요예측</text>
+<rect x="356" y="156" width="28" height="28" rx="6" fill="#fff6e5" stroke="#b45309" stroke-width="1.5"/>
+<text x="370.0" y="116" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">확정 공모가</text>
+<text x="370.0" y="136" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">공고</text>
+<rect x="392" y="150" width="76" height="40" rx="8" fill="#1d4ed8"/>
+<text x="430" y="176" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">일반청약</text>
+<text x="430" y="136" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">2일</text>
+<rect x="592" y="150" width="36" height="40" rx="8" fill="#0f766e"/>
+<text x="610.0" y="176" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">환불</text>
+<text x="610.0" y="136" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle">납입</text>
+<line x1="370.0" y1="190" x2="370.0" y2="234" stroke="#c3cedd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="396" y1="190" x2="396" y2="234" stroke="#c3cedd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="610.0" y1="190" x2="610.0" y2="234" stroke="#c3cedd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="668" y1="170.0" x2="676" y2="170.0" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="680" y="140" width="90" height="60" rx="10" fill="#e6f7f4" stroke="#0f766e" stroke-width="1.5"/>
+<text x="725.0" y="164" font-size="16" font-weight="700" fill="#0f766e" text-anchor="middle">상장</text>
+<text x="725.0" y="186" font-size="14" font-weight="400" fill="#0f766e" text-anchor="middle">납입 후 수일</text>
+<path d="M470 300 v10 H610.0 v-10" stroke="#0f766e" stroke-width="2" fill="none"/>
+<text x="470" y="332" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start">마감(14일 목) → 2영업일 뒤 = 18일(월) 환불</text>
+<text x="470" y="352" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">토·일은 세지 않음</text>
+<rect x="392" y="372" width="236" height="14" rx="7" fill="#c7d5f7"/>
+<text x="382" y="384" font-size="14" font-weight="600" fill="#1d4ed8" text-anchor="end">증거금이 묶이는 기간(이자 없음)</text>
+</svg>

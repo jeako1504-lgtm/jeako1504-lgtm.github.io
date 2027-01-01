@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" role="img" aria-labelledby="t d">
+<title id="t">미국과 한국의 배당락일 비교</title>
+<desc id="d">미국은 T+1 결제라 배당락일이 배당기준일과 같고 기준일 전 영업일이 마지막 매수일이다(예: 기준일 6월 16일 수요일, 마지막 매수 6월 15일 화요일). 한국은 T+2 결제라 배당락일이 기준일 전 영업일이고 기준일 2영업일 전이 마지막 매수일이다(예: 기준일 3월 24일 수요일, 배당락 3월 23일, 마지막 매수 3월 22일).</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="800" height="470" fill="#ffffff"/>
+<text x="30" y="38" font-size="21" font-weight="700" fill="#0e1b33" text-anchor="start">배당락일은 결제 주기가 정합니다</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">본문 예시 일정 · 날짜는 각 나라 거래일 기준</text>
+<text x="275.0" y="98" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">기준일 2영업일 전</text>
+<text x="475.0" y="98" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">기준일 1영업일 전</text>
+<text x="675.0" y="98" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">배당기준일</text>
+<text x="30" y="156" font-size="19" font-weight="700" fill="#0e1b33" text-anchor="start">미국</text>
+<text x="30" y="182" font-size="15" font-weight="600" fill="#64748b" text-anchor="start">결제 T+1</text>
+<rect x="180" y="114" width="190" height="96" rx="12" fill="#e6f7f4" stroke="#0f766e" stroke-width="1.5"/>
+<text x="275.0" y="144" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">6/14(월)</text>
+<text x="275.0" y="170" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle">매수</text>
+<text x="275.0" y="194" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">배당 받음</text>
+<rect x="380" y="114" width="190" height="96" rx="12" fill="#e6f7f4" stroke="#0f766e" stroke-width="2.5"/>
+<text x="475.0" y="144" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">6/15(화)</text>
+<text x="475.0" y="170" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle">마지막 매수일</text>
+<text x="475.0" y="194" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">배당 받음</text>
+<rect x="580" y="114" width="190" height="96" rx="12" fill="#fff6e5" stroke="#b45309" stroke-width="2.5"/>
+<text x="675.0" y="144" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">6/16(수)</text>
+<text x="675.0" y="170" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">배당락일 = 기준일</text>
+<text x="675.0" y="194" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">이날 사면 못 받음</text>
+<path d="M475.0 214 Q575.0 254 671.0 216" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="575.0" y="260" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">결제 1영업일</text>
+<text x="30" y="324" font-size="19" font-weight="700" fill="#0e1b33" text-anchor="start">한국</text>
+<text x="30" y="350" font-size="15" font-weight="600" fill="#64748b" text-anchor="start">결제 T+2</text>
+<rect x="180" y="282" width="190" height="96" rx="12" fill="#e6f7f4" stroke="#0f766e" stroke-width="2.5"/>
+<text x="275.0" y="312" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">3/22(월)</text>
+<text x="275.0" y="338" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle">마지막 매수일</text>
+<text x="275.0" y="362" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">배당 받음</text>
+<rect x="380" y="282" width="190" height="96" rx="12" fill="#fff6e5" stroke="#b45309" stroke-width="2.5"/>
+<text x="475.0" y="312" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">3/23(화)</text>
+<text x="475.0" y="338" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">배당락일</text>
+<text x="475.0" y="362" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">이날 사면 못 받음</text>
+<rect x="580" y="282" width="190" height="96" rx="12" fill="#f2f5fb" stroke="#0e1b33" stroke-width="1.5"/>
+<text x="675.0" y="312" font-size="18" font-weight="700" fill="#0e1b33" text-anchor="middle">3/24(수)</text>
+<text x="675.0" y="338" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">배당기준일</text>
+<text x="675.0" y="362" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="middle">주주명부 확정</text>
+<path d="M275.0 382 Q475.0 432 671.0 384" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="475.0" y="428" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle">결제 2영업일</text>
+<text x="30" y="456" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">미국 정규장 마감은 한국 시간 다음 날 새벽(서머타임 5시, 그 외 6시) · 특별배당은 공시된 배당락일을 따름</text>
+</svg>

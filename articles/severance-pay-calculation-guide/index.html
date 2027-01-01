@@ -368,6 +368,9 @@
     .hub-card:hover{transform:none}
   }
 
+  .diagram{margin:18px 0}
+  .diagram img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+  .diagram figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center;line-height:1.6}
 </style>
 </head>
 <body>
@@ -389,6 +392,7 @@
       <a href="/guide/">가이드</a>
       <a href="/articles/" aria-current="page">아티클</a>
       <a href="/about/">소개</a>
+      <a href="/contact/">문의</a>
     </nav>
   </div>
 </header>
@@ -435,6 +439,7 @@
     <code>1일 통상임금 = 월 통상임금 ÷ 209시간 × 8시간</code>
     <code>퇴직금 = max(1일 평균임금, 1일 통상임금) × 30일 × 재직일수 ÷ 365</code>
   </div>
+  <figure class="diagram"><img src="/assets/diagrams/severance-pay-flow.svg" alt="퇴직금 계산 흐름도: 퇴직 전 3개월 임금총액 10,500,000원을 92일로 나눈 1일 평균임금 114,130원이 1일 통상임금 133,971원(350만 원 ÷ 209 × 8)보다 낮아 통상임금을 적용하고, 133,971원 × 30일 × 재직일수 2,190일 ÷ 365 = 퇴직금 24,114,780원이 되는 과정" width="800" height="540" loading="lazy"><figcaption>평균임금이 통상임금보다 낮으면 통상임금 바닥이 적용되어, 월 350만 원·6년 사례의 퇴직금이 3,571,302원 늘어납니다.</figcaption></figure>
   <p>지급 대상은 <strong>계속근로기간 1년(365일) 이상</strong>이면서 <strong>4주를 평균해 1주 소정근로시간이 15시간 이상</strong>인 근로자입니다. 아르바이트나 계약직도 이 두 조건을 채우면 받을 수 있고, 반대로 1년을 하루라도 못 채우면 법정 퇴직금은 0원입니다. 다만 회사가 퇴직연금(DB·DC형)을 설정했다면 1년 미만이라도 적립금을 받을 수 있으므로 급여 담당자에게 확인하는 편이 좋습니다.</p>
   <div class="info-table-wrap">
     <table class="info-table">

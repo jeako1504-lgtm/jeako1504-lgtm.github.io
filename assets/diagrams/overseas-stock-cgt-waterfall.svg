@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" role="img" aria-labelledby="t d">
+<title id="t">해외주식 양도소득세 계산 워터폴</title>
+<desc id="d">양도가액 18,200,000원에서 취득가액 13,000,000원과 필요경비 31,200원을 빼면 양도차익 5,168,800원, 기본공제 250만 원을 빼면 과세표준 2,668,800원, 여기에 22%(양도소득세 20% + 지방소득세 2%)를 곱하면 납부세액 587,136원.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="30" y="38" font-size="21" font-weight="700" fill="#0e1b33" text-anchor="start">해외주식 양도소득세는 이렇게 계산합니다</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">예시: $100에 100주 매수(환율 1,300원) → $130에 매도(환율 1,400원), 수수료 0.1% 가정</text>
+<rect x="59.0" y="118.0" width="70" height="280.0" rx="4" fill="#1d4ed8"/>
+<text x="94.0" y="108.0" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">18,200,000원</text>
+<text x="94.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">양도가액</text>
+<text x="94.0" y="446" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">매도 시 원화</text>
+<rect x="163.0" y="118.0" width="70" height="200.0" rx="4" fill="#b45309"/>
+<text x="198.0" y="108.0" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">−13,000,000원</text>
+<text x="198.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">취득가액</text>
+<text x="198.0" y="446" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">매수 시 원화</text>
+<line x1="129.0" y1="118.0" x2="163.0" y2="118.0" stroke="#9aa8bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="267.0" y="318.0" width="70" height="3" rx="4" fill="#b45309"/>
+<text x="302.0" y="308.0" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">−31,200원</text>
+<text x="302.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">필요경비</text>
+<text x="302.0" y="446" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">매매 수수료</text>
+<line x1="233.0" y1="318.0" x2="267.0" y2="318.0" stroke="#9aa8bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="371.0" y="318.5" width="70" height="79.5" rx="4" fill="#0f766e"/>
+<text x="406.0" y="308.48" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle">5,168,800원</text>
+<text x="406.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">양도차익</text>
+<line x1="337.0" y1="318.48" x2="371.0" y2="318.48" stroke="#9aa8bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="475.0" y="318.5" width="70" height="38.5" rx="4" fill="#b45309"/>
+<text x="510.0" y="308.48" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">−2,500,000원</text>
+<text x="510.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">기본공제</text>
+<text x="510.0" y="446" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">1인 연 250만</text>
+<line x1="441.0" y1="318.48" x2="475.0" y2="318.48" stroke="#9aa8bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="579.0" y="356.9" width="70" height="41.1" rx="4" fill="#1d4ed8"/>
+<text x="614.0" y="346.94153846153847" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">2,668,800원</text>
+<text x="614.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">과세표준</text>
+<line x1="545.0" y1="356.94153846153847" x2="579.0" y2="356.94153846153847" stroke="#9aa8bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="683.0" y="389.0" width="70" height="9.0" rx="4" fill="#0e1b33"/>
+<text x="718.0" y="378.96713846153847" font-size="14" font-weight="700" fill="#0e1b33" text-anchor="middle">587,136원</text>
+<text x="718.0" y="424" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="middle">납부세액</text>
+<text x="718.0" y="446" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">× 22%</text>
+<line x1="42" y1="398" x2="770" y2="398" stroke="#0e1b33" stroke-width="1.5"/>
+<text x="42" y="476" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="start">양도차익 = 양도가액 − 취득가액 − 필요경비 · 과세표준 = 연간 차익 합계 − 250만 원 · 세금 = 과세표준 × 22%</text>
+</svg>

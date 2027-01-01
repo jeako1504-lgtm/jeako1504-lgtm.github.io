@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" role="img" aria-labelledby="t d">
+<title id="t">연금계좌 재원별 인출 세금</title>
+<desc id="d">연금저축·IRP 안의 돈은 세 가지 출처로 나뉜다. 세액공제를 받지 않은 납입금은 언제 꺼내도 세금이 없고, 퇴직금이 옮겨 온 이연퇴직소득은 연금으로 받으면 퇴직소득세의 70%(1~10년차)·60%(11~20년차)·50%(21년차 이후), 연금 외로 꺼내면 100%를 낸다. 세액공제 받은 납입금과 운용수익은 연금으로 받으면 5.5%(70세 미만)·4.4%(70~79세)·3.3%(80세 이상·종신형), 연금 외로 꺼내면 기타소득세 16.5%.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="800" height="520" fill="#ffffff"/>
+<text x="30" y="38" font-size="21" font-weight="700" fill="#0e1b33" text-anchor="start">연금계좌 돈은 출처마다 세금이 다릅니다</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">연금저축·IRP 인출 시 세율(지방소득세 포함)</text>
+<rect x="176" y="84" width="196" height="74" rx="14" fill="#f2f5fb" stroke="#0e1b33" stroke-width="2"/>
+<text x="274.0" y="114" font-size="16" font-weight="700" fill="#0e1b33" text-anchor="middle">세액공제 안 받은</text>
+<text x="274.0" y="139" font-size="15" font-weight="600" fill="#0e1b33" text-anchor="middle">납입금</text>
+<rect x="384" y="84" width="196" height="74" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="482.0" y="114" font-size="16" font-weight="700" fill="#1d4ed8" text-anchor="middle">이연퇴직소득</text>
+<text x="482.0" y="139" font-size="14" font-weight="600" fill="#1d4ed8" text-anchor="middle">(퇴직금이 옮겨 온 돈)</text>
+<rect x="592" y="84" width="196" height="74" rx="14" fill="#e6f7f4" stroke="#0f766e" stroke-width="2"/>
+<text x="690.0" y="114" font-size="16" font-weight="700" fill="#0f766e" text-anchor="middle">세액공제 받은 납입금</text>
+<text x="690.0" y="139" font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle">+ 운용수익</text>
+<rect x="30" y="172" width="132" height="150" rx="10" fill="#f2f5fb"/>
+<text x="96" y="243.0" font-size="16" font-weight="700" fill="#0e1b33" text-anchor="middle">연금수령</text>
+<text x="96" y="267.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">55세 이후·한도 내</text>
+<rect x="30" y="334" width="132" height="96" rx="10" fill="#f2f5fb"/>
+<text x="96" y="378.0" font-size="16" font-weight="700" fill="#0e1b33" text-anchor="middle">연금외수령</text>
+<text x="96" y="402.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">한도 초과·중도 해지</text>
+<rect x="176" y="172" width="196" height="150" rx="12" fill="#ffffff" stroke="#0e1b33" stroke-width="1.5"/>
+<text x="274.0" y="253.0" font-size="16" font-weight="700" fill="#0e1b33" text-anchor="middle">세금 없음</text>
+<rect x="176" y="334" width="196" height="96" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+<text x="274.0" y="388.0" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">세금 없음</text>
+<rect x="384" y="172" width="196" height="150" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="482.0" y="212.5" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">퇴직소득세의</text>
+<text x="482.0" y="239.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">70% (1~10년차)</text>
+<text x="482.0" y="266.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">60% (11~20년차)</text>
+<text x="482.0" y="293.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">50% (21년차~)</text>
+<rect x="384" y="334" width="196" height="96" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+<text x="482.0" y="388.0" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">퇴직소득세 100%</text>
+<rect x="592" y="172" width="196" height="150" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="690.0" y="212.5" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle">연금소득세</text>
+<text x="690.0" y="239.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">5.5% (70세 미만)</text>
+<text x="690.0" y="266.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">4.4% (70~79세)</text>
+<text x="690.0" y="293.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">3.3% (80세 이상·종신형)</text>
+<rect x="592" y="334" width="196" height="96" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+<text x="690.0" y="374.5" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">기타소득세 16.5%</text>
+<text x="690.0" y="401.5" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="middle">분리과세</text>
+<text x="30" y="462" font-size="14" font-weight="400" fill="#0e1b33" text-anchor="start">연금수령 요건: 만 55세 이후 · 가입 5년 경과(이연퇴직소득은 예외) · 연금수령한도 이내 인출</text>
+<text x="30" y="488" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">사적연금(이연퇴직소득 제외)이 연 1,500만 원을 넘으면 종합과세 또는 16.5% 분리과세 중 선택</text>
+</svg>

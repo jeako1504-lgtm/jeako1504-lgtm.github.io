@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" role="img" aria-labelledby="t d">
+<title id="t">2027 연금저축·IRP·ISA 납입 순서</title>
+<desc id="d">1단계 연금저축 600만 원(세액공제 16.5% 또는 13.2%), 2단계 IRP 300만 원(연금저축과 합산 900만 원, 꽉 채우면 세액공제 148만 5,000원 또는 118만 8,000원), 3단계 남는 금액은 중개형 ISA(연 2,000만 원·총 1억 원, 의무 3년). ISA 만기 후 60일 이내 연금계좌로 옮기면 전환액 10%, 최대 300만 원 세액공제 한도 추가. 2027년 IRP 납입분부터 만 15~34세 청년은 16.5%.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="800" height="550" fill="#ffffff"/>
+<text x="30" y="38" font-size="21" font-weight="700" fill="#0e1b33" text-anchor="start">2027 절세 계좌, 이 순서로 채웁니다</text>
+<rect x="30" y="270" width="230" height="150" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="48" y="300" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="start">1단계</text>
+<text x="48" y="330" font-size="20" font-weight="700" fill="#0e1b33" text-anchor="start">연금저축</text>
+<text x="48" y="362" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="start">600만 원</text>
+<text x="48" y="390" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">세액공제 16.5% / 13.2%</text>
+<rect x="272" y="210" width="230" height="210" rx="14" fill="#e8efff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="290" y="240" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="start">2단계</text>
+<text x="290" y="270" font-size="20" font-weight="700" fill="#0e1b33" text-anchor="start">IRP</text>
+<text x="290" y="302" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="start">+300만 원</text>
+<text x="290" y="330" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">연금저축과 합산 900만 원</text>
+<text x="290" y="356" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">900만 원 채우면 공제</text>
+<rect x="514" y="150" width="230" height="270" rx="14" fill="#e6f7f4" stroke="#0f766e" stroke-width="2"/>
+<text x="532" y="180" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start">3단계</text>
+<text x="532" y="210" font-size="20" font-weight="700" fill="#0e1b33" text-anchor="start">중개형 ISA</text>
+<text x="532" y="242" font-size="22" font-weight="700" fill="#0f766e" text-anchor="start">남는 금액</text>
+<text x="532" y="270" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">연 2,000만 · 총 1억 원</text>
+<text x="532" y="296" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">의무 가입 3년</text>
+<text x="290" y="380" font-size="14.5" font-weight="700" fill="#1d4ed8" text-anchor="start">16.5% → 148만 5,000원</text>
+<text x="290" y="404" font-size="14.5" font-weight="700" fill="#1d4ed8" text-anchor="start">13.2% → 118만 8,000원</text>
+<text x="532" y="322" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">비과세 200만(서민형 400만),</text>
+<text x="532" y="346" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">초과분 9.9% 분리과세</text>
+<line x1="262" y1="330" x2="268" y2="330" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="504" y1="280" x2="510" y2="280" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="30" y="62" width="456" height="118" rx="14" fill="#fff6e5" stroke="#b45309" stroke-width="1.8"/>
+<text x="48" y="90" font-size="15.5" font-weight="700" fill="#b45309" text-anchor="start">보너스 · ISA 만기 후 60일 이내 연금계좌로 전환</text>
+<text x="48" y="118" font-size="14.5" font-weight="500" fill="#0e1b33" text-anchor="start">전환액의 10%(최대 300만 원)만큼 세액공제 한도 추가</text>
+<text x="48" y="144" font-size="14.5" font-weight="600" fill="#0e1b33" text-anchor="start">→ 한도 최대 1,200만 원, 추가 공제 최대 49만 5,000원</text>
+<text x="48" y="168" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">(16.5% 구간 기준)</text>
+<path d="M629.0 150 C 629.0 110, 540 110, 490 118" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+<rect x="30" y="440" width="740" height="88" rx="12" fill="#f2f5fb"/>
+<text x="48" y="468" font-size="15" font-weight="700" fill="#0e1b33" text-anchor="start">예외 · 만 15~34세 청년은 2027년 IRP 납입분부터 소득과 관계없이 16.5%</text>
+<text x="48" y="494" font-size="14.5" font-weight="400" fill="#0e1b33" text-anchor="start">총급여 5,500만 원 초과 청년은 IRP를 먼저 채워 900만 원 전체에 16.5%를 적용받는 편이</text>
+<text x="48" y="516" font-size="14.5" font-weight="400" fill="#0e1b33" text-anchor="start">유리할 수 있음 (900만 원 × 16.5% = 148만 5,000원)</text>
+</svg>
