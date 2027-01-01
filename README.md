@@ -1,4 +1,4 @@
-# 제아코 부자만들기 Tools · Free Korean Finance & Tax Calculators
+# 세금·월급 계산 연구소 (Tax & Salary Calc Lab) · Free Korean Finance & Tax Calculators
 
 **Free, sign-up-free Korean finance and tax calculators that run entirely in your browser.**
 Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth savings, tax-advantaged accounts, take-home pay, severance pay & annual leave allowance, Korea's 21% foreign-worker flat tax, and an English severance pay calculator for foreign workers — with every formula, source law, and assumption explained on the page — plus **15 in-depth articles** (`/articles/`) that walk through the formulas with verified real numbers, tables, common mistakes, and FAQs.
@@ -27,7 +27,7 @@ Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth
 
 ## In-depth articles (7)
 
-All 15 articles use the same calculation models as the live tools, quote figures verified with a Python reference script, and carry Article + BreadcrumbList + FAQPage JSON-LD plus a non-personal author/review block (`작성: 제아코 금융 도구 팀`, first published / last updated 2027-01-01).
+All 15 articles use the same calculation models as the live tools, quote figures verified with a Python reference script, and carry Article + BreadcrumbList + FAQPage JSON-LD plus a non-personal author/review block (`작성: 세금·월급 계산 연구소 편집팀`, first published / last updated 2027-01-01).
 
 | # | URL | Topic | Connected calculator |
 | --- | --- | --- | --- |
