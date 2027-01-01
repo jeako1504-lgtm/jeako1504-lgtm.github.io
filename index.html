@@ -248,8 +248,17 @@
   .foot-links{display:flex; flex-wrap:wrap; gap:14px}
   .foot-links a{color:var(--ink-2); font-weight:600; font-size:13px}
 
+  /* ---------- Article strip ---------- */
+  .article-strip{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; margin-top:14px}
+  .article-strip a{display:flex; flex-direction:column; gap:6px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:16px 18px; color:var(--ink); box-shadow:0 4px 14px rgba(16,38,96,.04)}
+  .article-strip a:hover{text-decoration:none; border-color:#b9ccff}
+  .article-strip .mini-tag{align-self:flex-start; font-size:11px; font-weight:800; color:var(--brand-dark); background:var(--brand-soft); border:1px solid #cfdcff; padding:3px 9px; border-radius:999px}
+  .article-strip strong{font-size:14.5px; line-height:1.45; letter-spacing:-.02em}
+  .article-strip small{font-size:12.5px; color:var(--muted); line-height:1.55}
+
   @media (max-width: 760px){
     .hero{padding:30px 2px 18px}
+    .article-strip{grid-template-columns:1fr}
     .head-nav a{padding:6px 8px; font-size:12.5px}
     .tool-card{padding:22px 18px 20px}
     .feat{grid-template-columns:1fr}
@@ -280,12 +289,12 @@
         <small>도구 모음</small>
       </span>
     </a>
-    <nav class="head-nav" aria-label="바로가기">
-      <a href="#tools">도구</a>
-      <a href="#upcoming">준비 중</a>
-      <a href="/guide/">이용 가이드</a>
-      <a href="/about/">사이트 소개</a>
-      <a href="/privacy/">개인정보처리방침</a>
+    <nav class="head-nav" aria-label="사이트 바로가기">
+      <a href="/" aria-current="page">홈</a>
+      <a href="#tools">계산기</a>
+      <a href="/guide/">가이드</a>
+      <a href="/articles/">아티클</a>
+      <a href="/about/">소개</a>
     </nav>
   </div>
 </header>
@@ -298,7 +307,7 @@
     <p class="lead">세금과 절세, 배당금과 연말정산, 공모주 청약 일정처럼 헷갈리는 돈 계산을 누구나 쉽게 해볼 수 있도록 만든 <strong>무료 계산 도구 모음</strong>입니다. 로그인이나 개인정보 입력 없이, 모바일과 PC 브라우저에서 바로 사용하세요.</p>
     <ul class="chips">
       <li>무료 · 회원가입 없음</li>
-      <li>2026년 12월 기준 세법 반영</li>
+      <li>2027년 1월 1일 기준 정비</li>
       <li>입력값은 브라우저에서만 계산</li>
       <li>모바일·PC 반응형</li>
     </ul>
@@ -483,6 +492,31 @@
     </div>
   </section>
 
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="sec-head">
+      <h2 id="articles-title">실전 해설 아티클 7편</h2>
+      <p>계산기 공식과 2027년 법령을 실제 숫자로 검산한 해설 글입니다. 퇴직금·4대보험·최저임금·절세 계좌까지 표와 사례로 읽어 보세요.</p>
+    </div>
+    <div class="article-strip">
+      <a href="/articles/severance-pay-calculation-guide/">
+        <span class="mini-tag">퇴직금</span>
+        <strong>퇴직금 계산법 2027, 평균임금·통상임금 바닥·퇴직소득세까지 실제 숫자로</strong>
+        <small>월 350만 원·6년 사례, 통상임금 바닥, 89일 창·퇴직소득세 검산</small>
+      </a>
+      <a href="/articles/2027-minimum-wage-take-home-pay/">
+        <span class="mini-tag">최저임금</span>
+        <strong>2027 최저임금 10,700원 월급 실수령액, 209시간·4대보험 떼고 얼마</strong>
+        <small>2,236,300원의 실수령 1,983,390원과 식대 비과세 비교</small>
+      </a>
+      <a href="/articles/isa-pension-irp-2027-order/">
+        <span class="mini-tag">절세 계좌</span>
+        <strong>2027 ISA·연금저축·IRP 세액공제 900만 원, 어떤 순서로 채워야 유리한가</strong>
+        <small>16.5%·13.2% 세액공제와 3년 시뮬레이션</small>
+      </a>
+    </div>
+    <div style="margin-top:14px"><a class="cta cta-ghost" href="/articles/">아티클 7편 전체 보기 <span aria-hidden="true">→</span></a></div>
+  </section>
+
   <section class="blog-card" id="blog" aria-labelledby="blog-title">
     <div>
       <span class="tag tag-blog">블로그</span>
@@ -538,7 +572,7 @@
 
 <footer class="site-foot">
   <div class="wrap foot-row">
-    <span>© 2026 제아코 부자만들기 · 제아코 부자만들기 도구 모음</span>
+    <span>© 2027 제아코 부자만들기 · 제아코 부자만들기 도구 모음 · 최종 업데이트: 2027-01-01</span>
     <span class="foot-links">
       <a href="https://jeako1504-lgtm.github.io/us-dividend-calculator/">배당·세금 계산기</a>
       <a href="https://jeako1504-lgtm.github.io/year-end-tax-calculator/">연말정산 소득공제 계산기</a>
@@ -550,6 +584,7 @@
       <a href="https://jeako1504-lgtm.github.io/severance-calc-2027/">퇴직금·연차수당 계산기</a>
       <a href="https://jeako1504-lgtm.github.io/korea-severance-calculator/">Severance Pay (EN)</a>
       <a href="/guide/">이용 가이드</a>
+      <a href="/articles/">실전 해설 아티클</a>
       <a href="/about/">사이트 소개</a>
       <a href="/privacy/">개인정보처리방침</a>
       <a href="https://jeako.tistory.com/" target="_blank" rel="noopener">제아코 부자만들기 블로그</a>

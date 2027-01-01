@@ -1,12 +1,13 @@
 # 제아코 부자만들기 Tools · Free Korean Finance & Tax Calculators
 
 **Free, sign-up-free Korean finance and tax calculators that run entirely in your browser.**
-Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth savings, tax-advantaged accounts, take-home pay, severance pay & annual leave allowance, Korea's 21% foreign-worker flat tax, and an English severance pay calculator for foreign workers — with every formula, source law, and assumption explained on the page.
+Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth savings, tax-advantaged accounts, take-home pay, severance pay & annual leave allowance, Korea's 21% foreign-worker flat tax, and an English severance pay calculator for foreign workers — with every formula, source law, and assumption explained on the page — plus **seven in-depth articles** (`/articles/`) that walk through the formulas with verified real numbers, tables, common mistakes, and FAQs.
 
-회원가입·로그인 없이 무료로 쓰는 한국 금융·세금 계산 도구 모음입니다. 배당·연말정산·공모주·청년미래적금·ISA·연금·연봉 실수령액·퇴직금·연차수당·외국인근로자 단일세율·영문 퇴직금까지 **라이브 도구 9종**을 운영하고 있으며, 모든 계산은 서버가 아닌 브라우저 안에서만 처리됩니다.
+회원가입·로그인 없이 무료로 쓰는 한국 금융·세금 계산 도구 모음입니다. 배당·연말정산·공모주·청년미래적금·ISA·연금·연봉 실수령액·퇴직금·연차수당·외국인근로자 단일세율·영문 퇴직금까지 **라이브 도구 9종**과, 각 계산기의 공식·2027년 법령을 실제 숫자로 검산한 **실전 해설 아티클 7편**을 운영하고 있으며, 모든 계산은 서버가 아닌 브라우저 안에서만 처리됩니다.
 
 - **Live site:** https://jeako1504-lgtm.github.io/
 - **Guide & FAQ (9 tools):** https://jeako1504-lgtm.github.io/guide/
+- **Articles (7 in-depth guides):** https://jeako1504-lgtm.github.io/articles/
 - **About / Privacy:** https://jeako1504-lgtm.github.io/about/ · https://jeako1504-lgtm.github.io/privacy/
 - **Blog (Korean):** https://jeako.tistory.com/
 
@@ -24,6 +25,20 @@ Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth
 | EN | Korea 21% Flat Tax Calculator 2027 | https://jeako1504-lgtm.github.io/korea-flat-tax-2027/ | 2027 21% flat tax (23.1% incl. local) vs 6–45% progressive vs 2026 19%, break-even salary, employer insurance add-back, E-2/E-7 options | korea flat tax 2027, foreign worker tax, expat tax calculator, 19% vs 21% |
 | EN | Korea Severance Pay Calculator 2027 | https://jeako1504-lgtm.github.io/korea-severance-calculator/ | English severance pay calculator for foreign workers (E-2/E-7/F-2/F-4/F-5/F-6): severance pay & severance income tax, 3-month average-wage window, 14-day deadline & 20% late interest, IRP transfer rules and departing-foreigner exception, E-9/H-2 departure guarantee insurance, NPS lump-sum refund comparison, optional USD view | korea severance pay calculator, severance pay Korea 2027, foreign worker severance, 퇴직금 외국인, E-7 severance |
 
+## In-depth articles (7)
+
+All seven articles use the same calculation models as the live tools, quote figures verified with a Python reference script, and carry Article + BreadcrumbList + FAQPage JSON-LD plus a non-personal author/review block (`작성: 제아코 금융 도구 팀`, first published / last updated 2027-01-01).
+
+| # | URL | Topic | Connected calculator |
+| --- | --- | --- | --- |
+| A1 | https://jeako1504-lgtm.github.io/articles/severance-pay-calculation-guide/ | 퇴직금 계산법 2027 — 평균임금·통상임금 바닥·퇴직소득세 | `/severance-calc-2027/` |
+| A2 | https://jeako1504-lgtm.github.io/articles/severance-irp-tax-saving/ | 퇴직금 IRP 세금 절세 2027 — 70%·60%·50% 감면 | `/severance-calc-2027/`, `/isa-pension-calc/` |
+| A3 | https://jeako1504-lgtm.github.io/articles/annual-leave-allowance-2027/ | 연차수당 계산법 2027 — 209시간 산식·연차 발생일수 | `/severance-calc-2027/` (연차 탭) |
+| A4 | https://jeako1504-lgtm.github.io/articles/korea-severance-pay-foreign-workers/ | Severance Pay in Korea 2027 — E-2/E-7 guide (English) | `/korea-severance-calculator/` |
+| A5 | https://jeako1504-lgtm.github.io/articles/2027-minimum-wage-take-home-pay/ | 2027 최저임금 10,700원 월급 실수령액 | `/salary-calc-2027/` |
+| A6 | https://jeako1504-lgtm.github.io/articles/2027-four-social-insurance-rates/ | 2027년 4대보험 요율 총정리 | `/salary-calc-2027/` |
+| A7 | https://jeako1504-lgtm.github.io/articles/isa-pension-irp-2027-order/ | 2027 ISA·연금저축·IRP 세액공제 900만 원 납입 순서 | `/isa-pension-calc/` |
+
 ## Repository structure
 
 | Path | Description |
@@ -39,9 +54,11 @@ Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth
 | `severance-calc-2027/index.html` | Tool 7 — severance pay, severance income tax, IRP tax saving & annual leave allowance calculator |
 | `korea-flat-tax-2027/index.html` | English tool — Korea 21% flat tax calculator 2027 |
 | `korea-severance-calculator/index.html` | English tool — Korea Severance Pay Calculator 2027 |
-| `about/index.html` | About the site and operating principles |
+| `articles/index.html` | Article hub: 7 in-depth guides with category tags, reading time, CollectionPage + ItemList JSON-LD |
+| `articles/<slug>/index.html` | Seven article pages (A1–A7), each with Article + BreadcrumbList + FAQPage JSON-LD, byline and calculator CTAs |
+| `about/index.html` | About the site and operating principles (includes content writing/review method) |
 | `privacy/index.html` | Privacy policy (local-only calculation, AdSense cookies, no GA4) |
-| `sitemap.xml` | Sitemap (13 URLs: home, 9 tools, guide, about, privacy) |
+| `sitemap.xml` | Sitemap (21 URLs: home, 9 tools, guide, about, privacy, articles hub, 7 articles) |
 | `robots.txt`, `ads.txt` | Crawling rules and Google AdSense publisher verification |
 | `google4ca083a74bf60cd1.html` | Google Search Console ownership verification file |
 
@@ -55,4 +72,4 @@ Nine live tools for dividends, year-end tax settlement, IPO subscriptions, youth
 
 ## 기준일 (Reference dates)
 
-Each tool displays its own reference date on the page. As of **January 1, 2027**: dividend / year-end tax tools reflect 2026 rules; IPO calendar reflects DART and 38 Communications data as of 2026-12-25; Youth Future Savings reflects the 2026-12-26 announcement; ISA / pension and salary tools reflect laws effective 2027-01-01; the Korean severance calculator reflects the Act on the Guarantee of Employees' Retirement Benefits (Act No. 21475, in force 2026-09-18) and Income Tax Act Articles 48 / 55(2) (reference date 2026-12-27); the English severance calculator follows the same model (reference date 2026-12-30); the English flat-tax calculator reflects Act No. 22152 in force 2027-01-01. Items not yet finalized (2027 withholding table, 3rd-round Youth Future Savings dates, confirmed IPO prices, Productive Finance ISA launch) are labeled as pending official notice.
+Each tool displays its own reference date on the page. As of **January 1, 2027**: dividend / year-end tax tools reflect 2026 rules; IPO calendar reflects DART and 38 Communications data as of 2026-12-25; Youth Future Savings reflects the 2026-12-26 announcement; ISA / pension and salary tools reflect laws effective 2027-01-01; the Korean severance calculator reflects the Act on the Guarantee of Employees' Retirement Benefits (Act No. 21475, in force 2026-09-18) and Income Tax Act Articles 48 / 55(2) (reference date 2026-12-27); the English severance calculator follows the same model (reference date 2026-12-30); the English flat-tax calculator reflects Act No. 22152 in force 2027-01-01. All seven articles are dated 2027-01-01 and cross-checked against the same calculator models. Items not yet finalized (2027 withholding table, 3rd-round Youth Future Savings dates, confirmed IPO prices, Productive Finance ISA launch) are labeled as pending official notice.
