@@ -35,7 +35,7 @@
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2027-01-01",
       "description": "Free calculator for severance pay (퇴직금) in Korea under the Act on the Guarantee of Employees' Retirement Benefits. It computes the average daily wage over the last three months (salary + 3/12 of annual bonus + 3/12 of prior-year unused-leave pay), applies the ordinary-wage floor of the Labor Standards Act Article 2(2), then calculates severance pay as average daily wage × 30 × (total employment days ÷ 365), the estimated retirement income tax including the 10% local income tax, and the net payout. It also shows the 14-day payment deadline, 20% yearly late interest, and a guide for E-2, E-7 and F-visa foreign workers comparing severance pay with the National Pension lump-sum refund.",
       "offers": {
         "@type": "Offer",
@@ -948,6 +948,63 @@
     </details>
   </section>
 
+  <!-- ============ How to use ============ -->
+  <section class="card" id="how-to-use" aria-labelledby="howto-title">
+    <div class="sec-title">
+      <h2 id="howto-title"><span class="sec-num">7</span>How to use this calculator, with worked examples</h2>
+      <span class="sec-sub">Inputs · reading the result · two 5-year examples</span>
+    </div>
+    <p class="sec-desc">Section 5 sets out the legal formula. This section shows where to find each input on your own paperwork, how to read the result, and two examples for the same worker: one where the ordinary-wage floor kicks in, and one where bonuses lift the average wage above it.</p>
+
+    <h3 class="sub-h3">Using it, step by step</h3>
+    <ul class="assump">
+      <li><strong>Enter your start date and retirement date.</strong> The retirement date is the day after your last working day. If your last day at work is March 1, enter March 2. One day can decide eligibility: 362 days of service gives no statutory severance, 365 days does.</li>
+      <li><strong>Check your weekly hours.</strong> An average of 15 hours or more a week is needed. Part-time and split contracts count if both the hours test and the one-year test are met.</li>
+      <li><strong>Enter your gross monthly salary.</strong> The 3-month total and the monthly ordinary wage follow it automatically. If the last three months included overtime, a raise or unpaid leave, overwrite the 3-month total with the real figure from your payslips.</li>
+      <li><strong>Add last year's bonuses and unused leave pay.</strong> Three-twelfths of each is added to the 3-month wage total, as the law requires. Leave them at 0 if you had none.</li>
+      <li><strong>Read the top card first.</strong> It says whether you are eligible, the gross severance pay, the retirement income tax and the net payout. Below it you will see the payment deadline, the late-payment interest and the 12-step tax table.</li>
+    </ul>
+
+    <h3 class="sub-h3">Example 1: ₩3,000,000 a month, 5 years, no bonus</h3>
+    <p class="hint">Start March 2, 2022 · retirement March 2, 2027 · 40 hours a week · ₩3,000,000 a month · no bonus or leave pay. These are the calculator's own figures for those inputs.</p>
+    <div class="table-scroll">
+      <table class="mini" aria-label="Severance worked example 1">
+        <thead><tr><th>Step</th><th>Calculation</th><th class="r">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>3-month average daily wage</td><td>₩9,000,000 ÷ 90 days (Dec 2 – Mar 1)</td><td class="r">₩100,000</td></tr>
+          <tr><td>Daily ordinary wage</td><td>₩3,000,000 ÷ 209 hours × 8</td><td class="r">₩114,832</td></tr>
+          <tr><td>Wage used</td><td>The higher of the two (ordinary-wage floor)</td><td class="r">₩114,832</td></tr>
+          <tr><td>Gross severance pay</td><td>₩114,832 × 30 × 1,826 days ÷ 365</td><td class="r">₩17,234,238</td></tr>
+          <tr><td>Retirement income tax</td><td>Income tax ₩213,621 + local ₩21,362</td><td class="r">₩234,983</td></tr>
+          <tr><td><strong>Net payout</strong></td><td>Effective tax rate 1.36%</td><td class="r"><strong>₩16,999,255</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc" style="margin-top:12px">The 3-month window runs through December, January and February, which total only 90 days, and no bonus is included. That pulls the average below the ordinary wage, so the floor is what protects the payout here. Payment is due by March 16, 2027, 14 days after retirement.</p>
+
+    <h3 class="sub-h3">Example 2: the same worker with bonuses</h3>
+    <div class="table-scroll">
+      <table class="mini" aria-label="Severance worked example 2">
+        <thead><tr><th>Same dates and salary, plus</th><th class="r">Average daily wage</th><th class="r">Gross severance</th><th class="r">Net payout</th></tr></thead>
+        <tbody>
+          <tr><td>No bonus (example 1)</td><td class="r">₩100,000 → floor ₩114,832</td><td class="r">₩17,234,238</td><td class="r">₩16,999,255</td></tr>
+          <tr><td>₩3,600,000 bonus + ₩900,000 leave pay</td><td class="r">₩112,500 → floor ₩114,832</td><td class="r">₩17,234,238</td><td class="r">₩16,999,255</td></tr>
+          <tr><td>₩6,000,000 bonus + ₩900,000 leave pay</td><td class="r">₩119,166</td><td class="r">₩17,884,794</td><td class="r">₩17,632,636</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">With a ₩6,000,000 bonus, ₩1,500,000 (3/12) and ₩225,000 of leave pay join the 3-month total of ₩10,725,000, the average passes the floor, and the payout rises by ₩633,381. A smaller bonus that leaves the average under the floor changes nothing.</p>
+
+    <h3 class="sub-h3">Before you rely on the result</h3>
+    <ul class="assump">
+      <li><strong>Use your payslips, not your contract salary.</strong> The average wage comes from what you were actually paid in the three calendar months before retirement. Unpaid leave or overtime in that window changes the answer.</li>
+      <li><strong>Add up every regular bonus.</strong> Bonuses paid regularly over the past year go in the bonus box, with quarterly bonuses added together. Unused leave pay counts only if it was accrued in the year before you retired.</li>
+      <li><strong>A pension plan changes who pays.</strong> If your employer runs a DB or DC retirement pension, the money is paid from that plan. Under a DC plan the balance depends on contributions and returns, so it can differ from this statutory figure.</li>
+      <li><strong>How you receive it depends on your plans.</strong> Workers under 55 are normally paid into an IRP account, but a foreign worker who retires and leaves Korea is exempt and can take cash.</li>
+      <li><strong>This is an estimate, not a legal claim.</strong> If the amount you receive is lower or late, the Ministry of Employment and Labor hotline 1350 (press 5 for foreign-language counseling) can help you check it with your payslips.</li>
+    </ul>
+  </section>
+
   <!-- ============ Related ============ -->
   <section class="card" id="related" aria-labelledby="related-title">
     <div class="sec-title"><h2 id="related-title">Related tools</h2></div>
@@ -973,7 +1030,7 @@
 
 <footer class="site-foot">
   <div class="wrap foot-row">
-    <span>© 2026 Tax & Salary Calc Lab (세금·월급 계산 연구소) · Korea Severance Pay Calculator 2027 · Updated Dec 30, 2026</span>
+    <span>© 2027 Tax & Salary Calc Lab (세금·월급 계산 연구소) · Korea Severance Pay Calculator 2027 · Updated Jan 1, 2027</span>
     <span class="foot-links">
       <a href="/">Hub</a>
       <a href="/guide/">Guide</a>

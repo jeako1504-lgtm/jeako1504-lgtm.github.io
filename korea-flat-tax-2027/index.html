@@ -35,7 +35,7 @@
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "datePublished": "2026-12-29",
-      "dateModified": "2026-12-29",
+      "dateModified": "2027-01-01",
       "description": "Free calculator for foreign employees in Korea that compares the 2027 flat tax rate of 21% (23.1% including the 10% local income tax, under Article 18-2 of the Restriction of Special Taxation Act as amended by Act No. 22152 on December 22, 2026), the 2026 flat rate of 19% (20.9% with local tax) and the normal 6–45% progressive income tax. It shows annual and monthly tax, take-home pay, the employer-paid insurance add-back, and the exact break-even salary.",
       "offers": {
         "@type": "Offer",
@@ -863,6 +863,75 @@
     </details>
   </section>
 
+  <!-- ============ How to use ============ -->
+  <section class="card" id="how-to-use" aria-labelledby="howto-title">
+    <div class="sec-title">
+      <h2 id="howto-title"><span class="sec-num">7</span>How to use this calculator, with a worked example</h2>
+      <span class="sec-sub">Inputs · reading the result · ₩250M example</span>
+    </div>
+    <p class="sec-desc">The calculator answers one question: for your salary and situation, does the 21% flat tax or the normal progressive tax leave you with less tax in 2027? The rules behind each number are in section 5. This section shows which inputs matter, how to read the three result cards, and one salary followed from start to finish.</p>
+
+    <h3 class="sub-h3">Using it, step by step</h3>
+    <ul class="assump">
+      <li><strong>Enter your gross annual salary in million won.</strong> Use your total pay for the year, including tax-free allowances such as meals or a car allowance. ₩85,000,000 is entered as 85.</li>
+      <li><strong>Set children and the monthly tax-free allowance.</strong> Children only affect the progressive route (child tax credit). The tax-free allowance works in opposite directions: it lowers tax on the progressive route but is added back into the flat-tax base.</li>
+      <li><strong>Leave the employer-insurance add-back on unless you know otherwise.</strong> The National Tax Service treats employer-paid health, long-term care and employment insurance as part of the flat-tax base, so the default follows that guidance. Switching it off shows what the flat tax would cost on salary alone.</li>
+      <li><strong>Add your own deductions and credits to the progressive route.</strong> The two sliders are for items you would claim in a normal year-end settlement, such as card spending, medical costs or pension-account credits. The flat tax cannot use any of them, so every won you add here makes the progressive route cheaper.</li>
+      <li><strong>Read the verdict first, then the cards.</strong> The green line at the top of section 2 names the cheaper option and the gap. The three cards show the 2027 flat tax, the 2027 progressive tax and the old 2026 flat tax side by side, and section 4 lets you click any common salary to load it.</li>
+    </ul>
+
+    <h3 class="sub-h3">Worked example: ₩250,000,000, single, default settings</h3>
+    <p class="hint">Salary 250 (million won), no children, no tax-free allowance, employer-insurance add-back on, no extra deductions. These are the same figures the calculator shows for those inputs.</p>
+    <div class="table-scroll">
+      <table class="mini" aria-label="Worked example at 250 million won">
+        <thead><tr><th>Step</th><th>2027 flat tax · 21%</th><th class="r">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Flat-tax base</td><td>Salary + employer-paid insurance (₩12,486,480)</td><td class="r">₩262,486,480</td></tr>
+          <tr><td>Income tax</td><td>Base × 21%</td><td class="r">₩55,122,160</td></tr>
+          <tr><td>Local income tax</td><td>Income tax × 10%</td><td class="r">₩5,512,210</td></tr>
+          <tr><td><strong>Total tax</strong></td><td></td><td class="r"><strong>₩60,634,370</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-scroll" style="margin-top:12px">
+      <table class="mini" aria-label="Progressive tax in the worked example">
+        <thead><tr><th>Step</th><th>2027 progressive · 6–45%</th><th class="r">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Earned income deduction</td><td>₩14,750,000 + 2% of salary over ₩100M</td><td class="r">₩17,750,000</td></tr>
+          <tr><td>Insurance deduction</td><td>Your own 2027 social insurance</td><td class="r">₩16,440,480</td></tr>
+          <tr><td>Basic deduction</td><td>Yourself only</td><td class="r">₩1,500,000</td></tr>
+          <tr><td>Taxable income</td><td>Salary − the three deductions</td><td class="r">₩214,309,520</td></tr>
+          <tr><td>Income tax after credits</td><td>38% bracket, minus the earned income tax credit</td><td class="r">₩61,297,618</td></tr>
+          <tr><td>Local income tax</td><td>Income tax × 10%</td><td class="r">₩6,129,760</td></tr>
+          <tr><td><strong>Total tax</strong></td><td></td><td class="r"><strong>₩67,427,378</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-desc" style="margin-top:12px">At this salary the flat tax is <strong>₩6,793,008 a year cheaper</strong>. The break-even salary with these settings is ₩203,500,000, so anyone earning less than that, with no other changes, pays less on the progressive route. At ₩150,000,000 the result flips: the progressive tax is ₩6,882,586 cheaper.</p>
+
+    <h3 class="sub-h3">What moves the break-even point</h3>
+    <div class="table-scroll">
+      <table class="mini" aria-label="How settings change the result at 250 million won">
+        <thead><tr><th>Same ₩250M salary, one setting changed</th><th class="r">Flat tax</th><th class="r">Flat tax saves</th><th class="r">Break-even</th></tr></thead>
+        <tbody>
+          <tr><td>Default settings (example above)</td><td class="r">₩60,634,370</td><td class="r">₩6,793,008</td><td class="r">₩203.5M</td></tr>
+          <tr><td>Employer-insurance add-back switched off</td><td class="r">₩57,750,000</td><td class="r">₩9,677,378</td><td class="r">₩188.7M</td></tr>
+          <tr><td>₩200,000 / month tax-free allowance</td><td class="r">₩60,606,670</td><td class="r">₩5,887,682</td><td class="r">₩209.7M</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">A tax-free allowance raises the break-even point because it only helps the progressive route. Extra deductions and credits on the sliders push it higher still.</p>
+
+    <h3 class="sub-h3">Before you rely on the result</h3>
+    <ul class="assump">
+      <li><strong>The flat tax is all or nothing for the year.</strong> Choosing it gives up the card-spending deduction, medical, education, rent, pension-account and child credits. If you plan to claim large credits, add them on the sliders before comparing.</li>
+      <li><strong>Check which year the pay belongs to.</strong> Pay for December 2026 work is 2026 income even when it arrives in January 2027, so it is compared at 19%, not 21%.</li>
+      <li><strong>The progressive route assumes you are a tax resident.</strong> If you were in Korea for fewer than 183 days, the deductions are smaller and the progressive figure on this page is too low.</li>
+      <li><strong>Monthly withholding is not the final bill.</strong> The choice is settled in the February year-end settlement by attaching the flat-tax application form, so compare the annual totals here, not one month's payslip.</li>
+      <li><strong>Your employer's payroll figures win.</strong> Bonuses paid in a lump, a mid-year start or a salary change during the year all shift the numbers. Use the calculator to decide which route to ask about, then confirm with payroll or the National Tax Service.</li>
+    </ul>
+  </section>
+
   <!-- ============ Related ============ -->
   <section class="card" id="related" aria-labelledby="related-title">
     <div class="sec-title"><h2 id="related-title">Related tools</h2></div>
@@ -885,7 +954,7 @@
 
 <footer class="site-foot">
   <div class="wrap foot-row">
-    <span>© 2026 Tax & Salary Calc Lab (세금·월급 계산 연구소) · Korea 21% Flat Tax Calculator 2027 · Updated Dec 29, 2026</span>
+    <span>© 2027 Tax & Salary Calc Lab (세금·월급 계산 연구소) · Korea 21% Flat Tax Calculator 2027 · Updated Jan 1, 2027</span>
     <span class="foot-links">
       <a href="/">Hub</a>
       <a href="/guide/">Guide</a>
