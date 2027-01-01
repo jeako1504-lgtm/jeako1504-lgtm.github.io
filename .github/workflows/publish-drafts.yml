@@ -1,0 +1,44 @@
+# Publishes the next queued draft article (_drafts/queue.txt) every other day
+# at 00:00 Korea time: Jan 3, 5, 7, 9, 11 and 13, 2027. When the queue is empty
+# the script prints "nothing to publish" and nothing is committed.
+name: Publish next draft article
+
+on:
+  schedule:
+    - cron: "0 15 2,4,6,8,10,12 1 *"   # 15:00 UTC = 00:00 KST the next day
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-drafts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publish the next draft
+        id: pub
+        run: |
+          out=$(python3 _tools/publish_next.py)
+          echo "$out"
+          if [ "$out" = "nothing to publish" ]; then echo "done=0" >> "$GITHUB_OUTPUT"; else echo "done=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Commit and push
+        if: steps.pub.outputs.done == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "새 글 게시 (예약)"
+          git push origin HEAD:main
+      - name: Rebuild GitHub Pages
+        if: steps.pub.outputs.done == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will rebuild"
