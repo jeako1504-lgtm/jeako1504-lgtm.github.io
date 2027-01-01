@@ -1,11 +1,13 @@
-# Publishes the next queued draft article (_drafts/queue.txt) every other day
-# at 00:00 Korea time: Jan 3, 5, 7, 9, 11 and 13, 2027. When the queue is empty
-# the script prints "nothing to publish" and nothing is committed.
+# Publishes the next queued draft article (_drafts/queue.txt), six times over
+# four days (Korea time): Jan 2 00:07 and 12:07, Jan 3 00:07 and 12:07,
+# Jan 4 00:07, Jan 5 00:07, 2027. When the queue is empty the script prints
+# "nothing to publish" and nothing is committed.
 name: Publish next draft article
 
 on:
   schedule:
-    - cron: "0 15 2,4,6,8,10,12 1 *"   # 15:00 UTC = 00:00 KST the next day
+    - cron: "7 15 1,2,3,4 1 *"   # 15:07 UTC = 00:07 KST on Jan 2, 3, 4, 5
+    - cron: "7 3 2,3 1 *"        # 03:07 UTC = 12:07 KST on Jan 2, 3
   workflow_dispatch: {}
 
 permissions:
